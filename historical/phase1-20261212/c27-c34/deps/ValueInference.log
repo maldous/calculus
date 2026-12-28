@@ -1,0 +1,19 @@
+'UIF.ValueInference.rankBound' depends on axioms: [propext, Quot.sound]
+'UIF.ValueInference.memberRankBound' depends on axioms: [propext]
+'UIF.ValueInference.invalidDominates' depends on axioms: [propext, Quot.sound]
+'UIF.ValueInference.allKnownRank' depends on axioms: [propext, Quot.sound]
+'UIF.ValueInference.knownOnlyWhenAllKnown' depends on axioms: [propext, Quot.sound]
+'UIF.ValueInference.zeroDoesNotQualify' does not depend on any axioms
+'UIF.ValueInference.conflictDoesNotQualify' does not depend on any axioms
+'UIF.ValueInference.supportNotInvolution' does not depend on any axioms
+'UIF.ValueInference.joinInflationary' depends on axioms: [propext]
+'UIF.ValueInference.setPermutation' depends on axioms: [propext]
+'UIF.ValueInference.bagPermutation' depends on axioms: [propext]
+'UIF.ValueInference.mapPermutation' depends on axioms: [propext]
+'UIF.ValueInference.mapUniquePreserved' does not depend on any axioms
+'UIF.ValueInference.bagMultiplicityDistinct' depends on axioms: [propext]
+'UIF.ValueInference.fixedPersists' depends on axioms: [propext]
+'UIF.ValueInference.rankAtNonfixed' depends on axioms: [propext, Quot.sound]
+'UIF.ValueInference.finiteHeightFixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UIF.ValueInference.iterateBelowFixed' does not depend on any axioms
+'UIF.ValueInference.finiteHeightLeastFixed' depends on axioms: [propext, Classical.choice, Quot.sound]

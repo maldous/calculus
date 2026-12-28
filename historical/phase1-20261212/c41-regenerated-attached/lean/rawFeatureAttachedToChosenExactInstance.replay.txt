@@ -1,0 +1,26 @@
+Lean default kernel rejects the solution: while replaying declaration 'UIF.C41Staged.Greenfield.Fixture.rawFeatureAttachedToChosenExactInstance':
+(kernel) application type mismatch
+  id (Eq.refl Bool.true)
+argument has type
+  Eq Bool.true Bool.true
+but function has type
+  Eq
+      (Decidable.decide
+        (And
+          (Eq
+            (Option.map UIF.C41Staged.WireRecord.carrier
+              (UIF.C41Staged.linkedAt UIF.C41Staged.Greenfield.Fixture.greenGraph
+                UIF.C41Staged.Greenfield.Fixture.expectedOwner UIF.C41Staged.Greenfield.Fixture.profile.feature))
+            (Option.some "w_S_Instance_0"))
+          (Eq (UIF.C41Staged.ownerLinks UIF.C41Staged.Greenfield.Fixture.greenGraph).length 1)))
+      Bool.true →
+    Eq
+      (Decidable.decide
+        (And
+          (Eq
+            (Option.map UIF.C41Staged.WireRecord.carrier
+              (UIF.C41Staged.linkedAt UIF.C41Staged.Greenfield.Fixture.greenGraph
+                UIF.C41Staged.Greenfield.Fixture.expectedOwner UIF.C41Staged.Greenfield.Fixture.profile.feature))
+            (Option.some "w_S_Instance_0"))
+          (Eq (UIF.C41Staged.ownerLinks UIF.C41Staged.Greenfield.Fixture.greenGraph).length 1)))
+      Bool.true

@@ -1,0 +1,33 @@
+UIF.C51FiniteJointSource.patternsEnumerateIndependentGrammar : Quot.sound, propext
+UIF.C51FiniteJointSource.enumeratesAllBinaryAssignments : propext
+UIF.C51FiniteJointSource.alternativesComplete : Quot.sound, propext
+UIF.C51FiniteJointSource.independentOrderedMarkRosterIsPreserved : propext
+UIF.C51FiniteJointSource.admittedSnapshotContainsOnlyTheHeldOrderedMarks : propext
+UIF.C51FiniteJointSource.assignmentFitsProtectedGrammar : propext
+UIF.C51FiniteJointSource.chosenSourceIsAdmissible : propext
+UIF.C51FiniteJointSource.compilationUsesExactSnapshot : propext
+UIF.C51FiniteJointSource.completeScopedClass : Quot.sound, propext
+UIF.C51FiniteJointSource.closedClassCardinality : Quot.sound, propext
+UIF.C51FiniteJointSource.aggregateCensusComplete : Quot.sound, propext
+UIF.C51FiniteJointSource.oneUninterpretableAlternativeBlocksTheWholeCensus : Quot.sound, propext
+UIF.C51FiniteJointSource.boundCurrentIsTheSelectedAlternative : Quot.sound, propext
+UIF.C51FiniteJointSource.admissibleUsesSharedDirectSource : propext
+UIF.C51FiniteJointSource.directAuthorityUsesTheCommonScope : propext
+UIF.C51FiniteJointSource.fixedRosterGivesEqualDirectInput : propext
+UIF.C51FiniteJointSource.oneWorldReadbackForExactCohort : Classical.choice, Quot.sound, propext
+UIF.C51FiniteJointSource.sourceAdmissibilityFixesScopedRows : 
+UIF.C51FiniteJointSourceControls.independentClassActuallyCompilesAndUsesExactScope : Quot.sound, propext
+UIF.C51FiniteJointSourceControls.chosenWorldsAreActuallyAdmitted : Quot.sound, propext
+UIF.C51FiniteJointSourceControls.twoExactMarksOfOneSubjectAndOptionalThird : propext
+UIF.C51FiniteJointSourceControls.selectedCohortAuthorityUsesThisCompleteClass : Quot.sound, propext
+UIF.C51FiniteJointSourceControls.sameCompleteClassRejectsTotalEvenWithExactResultPermit : Quot.sound, propext
+UIF.C51FiniteJointSourceControls.jointSnapshotViewsActuallyVerify : Quot.sound, propext
+UIF.C51FiniteJointSourceControls.sourceDerivedReadbackForEachAcceptedEntry : Classical.choice, Quot.sound, propext
+UIF.C51FiniteJointSourceControls.exactCohortAndOccurrenceJoinHidesThirdMarkInBothViews : Classical.choice, Quot.sound, propext
+UIF.C51FiniteJointSourceControls.bothPublishedViewsHaveOneIdentityAndTwoMarksNotTotalOrPayload : Quot.sound, propext
+UIF.C51FiniteJointSourceControls.legalAlternativeDoesNotReplaceTheSelectedSnapshot : propext
+UIF.C51FiniteJointSourceControls.equalAggregateAndSameIdentifiersDoNotReplaceOccurrenceAssignment : propext
+UIF.C51FiniteJointSourceControls.bothPublishedViewsCannotRecoverTheWithheldTotal : Quot.sound, propext
+UIF.C51FiniteJointSourceControls.doNotDropOneUnresolvedAlternateFromClosedCensus : Quot.sound, propext
+UIF.C51FiniteJointSourceControls.scopeOrIndependentRosterChangeDoesNotQualify : propext
+Entries audited: 32

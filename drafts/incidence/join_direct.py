@@ -1,0 +1,97 @@
+"""Check the detached join directly on the projected records."""
+import json,hashlib
+from pathlib import Path
+data=Path(__file__).with_name('direct-overlay.json').read_bytes()
+assert hashlib.sha256(data).hexdigest()=='f15f2c28d3958da7c25fbfb05072799b81e943d1e2e0481cc1dbed0a1ff0e18c'
+o=json.loads(data)
+def R(k,i=0):return (0,k,i,1)
+def key(k,r,b):
+ return dict(normative=list(R(k,r)),subject=list(R('Instance',b)),partition=list(R('Scope')),candidate=list(R('Baseline')),context=list(R('Context')),segment={'start':0,'end':{'kind':'finite','instant':1}})
+def verify(rows):
+ B={tuple(x):v for x,env,desc,v in rows}
+ assert len(B)==len(rows)==2905
+ def allof(k):return {x for x in B if x[1]==k}
+ def val(x,f):return B[x].get(x[1]+'.'+f)
+ def one(x,f):
+  v=val(x,f)
+  assert isinstance(v,list) and len(v)==1 and tuple(v[0]) in B
+  return tuple(v[0])
+ def inverse(k,f,domain):
+  m={one(x,f):x for x in allof(k)}
+  assert len(m)==len(allof(k)) and set(m)==allof(domain)
+  return m
+ C=inverse('ClaimCoverage','claim','AdmissionClaim')
+ T=inverse('CriterionCoverage','claimCoverage','ClaimCoverage')
+ U=inverse('ControlCoverage','claimCoverage','ClaimCoverage')
+ A=inverse('EvidenceApplicability','evidence','Evidence')
+ actual=[];used=set()
+ for claim,c in C.items():
+  t,u=T[c],U[c]
+  r=one(claim,'requirement');ctrl=one(u,'control')
+  assert ctrl==one(claim,'controls')==R('Control',r[2]) and one(ctrl,'requirement')==r
+  assert one(c,'attestation')==one(u,'attestation')==R('CoverageAttestation')
+  q=one(t,'criterion');a=one(t,'assessments');e=one(a,'evidence');p=A[e]
+  assert one(q,'admissionClaim')==claim and one(q,'specification')==one(t,'specification')==one(claim,'criteria')
+  assert one(one(q,'specification'),'owner')==r
+  assert q==one(a,'criterion')==one(e,'criteria')==one(p,'criterion')
+  ob=one(q,'obligation');sub=one(ob,'subject')
+  assert one(e,'subjects')==sub and one(ob,'ownerScope')==R('Scope')
+  for x in (ob,a,e,p):assert one(x,'baseline')==R('Baseline')
+  for x in (q,a,p):assert one(x,'context')==R('Context')
+  for row,source,n in [(c,claim,r),(u,u,ctrl)]:
+   w=one(row,'warrant')
+   assert one(w,'claim')==claim and one(w,'candidate')==R('Baseline') and one(w,'context')==R('Context')
+   assert val(w,'control')==([list(ctrl)] if row==u else None)
+   K=key(n[1],n[2],sub[2])
+   assert val(w,'subjectKey')==val(source,'subjectKey')==K
+   actual.append((n,sub));used.add(w)
+  used.update([q,a,e,p,ob])
+ assert len(actual)==208 and set(actual)=={(R(k,r),R('Instance',b)) for k in ['Requirement','Control'] for r in range(52) for b in range(2)}
+ assert used==set().union(*(allof(k) for k in 'Criterion Assessment Evidence EvidenceApplicability Obligation AssuranceWarrant'.split()))
+rows=o['overlay'][-1]+o['later']
+verify(rows[::-1])
+for field in 'ClaimCoverage.warrant ControlCoverage.warrant CriterionCoverage.assessments Evidence.subjects EvidenceApplicability.evidence AssuranceWarrant.subjectKey Criterion.admissionClaim'.split():
+ a,b=[v for x,en,de,v in rows if field in v][:2]
+ a[field],b[field]=b[field],a[field]
+ try:verify(rows)
+ except AssertionError:pass
+ else:raise ValueError(field)
+ a[field],b[field]=b[field],a[field]
+verify(rows)
+print('208 exact slots, reversed order, 7 rejected swaps')
+def fingerprint(x):
+ return ['SHA-256',list(hashlib.sha256(json.dumps(x,separators=(',',':'),sort_keys=True).encode()).digest())]
+def detached(records):
+ seq=sorted(records,key=lambda x:x[1]['recordedSequence'])
+ assert [x[1]['recordedSequence'] for x in seq]==list(range(1,2906))
+ early=[r for r in seq if r[1]['recordedSequence']<=2589 and r[1]['recordedAt']<=0]
+ assert len(early)==2589 and early==o['overlay'][-1]
+ assert all(en['journal']=='J-direct' for x,en,de,b in seq)
+ assert o['overlay'][2:6]==['J-direct',2589,0,0]
+ expected=dict(journal='J-direct',recordedSequence=2589,validAt=0,knownAt=0,visibleRevisions=sorted(x[0] for x in early),overlayDigest=fingerprint(o['overlay']))
+ B={tuple(x):b for x,en,de,b in early}
+ L={tuple(x):b for x,en,de,b in seq[2589:]}
+ for k in ('Acceptance','CoverageAttestation','Completeness'):
+  assert L[R(k)][k+'.view']==expected and R(k) not in B
+ assert L[R('Acceptance')]['Acceptance.coverage']==[list(R('CoverageAttestation'))]
+ reached=[]
+ for v in B:
+  if v[1]!='Verification':continue
+  i,=B[v]['Verification.integrity']
+  subject,=B[tuple(i)]['Integrity.subject']
+  assert tuple(subject) in B
+  reached.append(tuple(subject))
+ assert sorted(reached)==sorted([R('Instance')]+[R('Evidence',j) for j in range(104)])
+ for x,en,de,b in records:
+  assert fingerprint(['partial-body-v1',x,b])==en['payloadDigest']==de['digest']
+detached(rows[::-1])
+import copy
+for k in ('Acceptance','CoverageAttestation','Completeness'):
+ for field in ('knownAt','recordedSequence','visibleRevisions','journal'):
+  changed=copy.deepcopy(o['later'])
+  view=next(b[k+'.view'] for x,en,de,b in changed if x[1]==k)
+  view[field]={'knownAt':1,'recordedSequence':2590,'visibleRevisions':view['visibleRevisions'][:-1],'journal':'J-temporal'}[field]
+  try:detached(o['overlay'][-1]+changed)
+  except AssertionError:pass
+  else:raise ValueError((k,field))
+print('105 distinct direct endpoints, 3 exact views, 12 rejected detached view changes')

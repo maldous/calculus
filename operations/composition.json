@@ -1,0 +1,155 @@
+{
+  "R317.Certificate": {
+    "inputs": [
+      "R317.D1",
+      "R317.D2",
+      "R317.D3",
+      "R317.D4",
+      "R317.D5",
+      "R317.D6",
+      "R317.D7",
+      "R317.D8"
+    ],
+    "target": "R317",
+    "review": "bc3ba9a27ef59246",
+    "task": "Construct and prove the combined certificate theorem for D1–D8. Do not concatenate separate arguments. Use one key space, one history, one shared evaluation and one independently specified coverage population. Reconcile hypothesis types, source/target domains, exclusions and all quantifier orders. Construct a nontrivial jointly feasible instance of the certificate using real approved semantics, at least one SEM and one OPS parent, and show why it scales or identify the least obstruction to 52 applications. Include a falsification test that passes individual checks while failing their join. Never count a conditional certificate as a completed R317 application."
+  },
+  "R317.ReferenceModel": {
+    "inputs": [
+      "Incidence.Minimum",
+      "Incidence.Frame",
+      "Incidence.Time",
+      "Incidence.Dynamic",
+      "Incidence.Eligibility",
+      "Incidence.Packages",
+      "Incidence.Roots"
+    ],
+    "target": "R317",
+    "review": "bc3ba9a27ef59246",
+    "task": "Construct one compatible reference and root interpretation using every listed result and a single actual population. Reconcile package and scope mappings, declared and dynamic targets, nested occurrences, record and membership counts, immutable designators, frames and inverse anchor populations. Give simultaneous bindings or a minimal conflict and a source-consistent repair. Produce a checkable construction table for all 367 policies. Retain any unresolved predicates explicitly."
+  },
+  "R508.Transfer": {
+    "inputs": [
+      "R508.Source",
+      "R508.Joint"
+    ],
+    "target": "R508 P0-R10",
+    "review": "bcd6deb682955f44",
+    "task": "Join the source quantifier analysis to the proved joint observation theorem. Give a trace for every applicable obligation in the original decisions and findings to an actual theorem or demonstrable missing premise. Construct a nonempty common case with exact human wording, machine views, grant partitions, feasible alternatives, complaint counting and correction. Prove the source-specific guarantees and exhibit independent controls. Clearly distinguish the proved synthetic semantics from all missing external application qualifications."
+  },
+  "R411.Transport": {
+    "inputs": [
+      "R411.Reflection",
+      "R411.Outer"
+    ],
+    "target": "R411",
+    "review": "bcf1c3e868937f4f",
+    "task": "Build a single compositional preservation and reflection argument for selection, evaluation, outer statuses and typed values. Tie operator transport to the exact observation carrier, prove or refute each necessary compatibility equation, supply nested examples and losses, and list exact dependencies left for the 35 actual operators. Preserve disclosure as a separate obligation."
+  },
+  "Structures.AtomicFrame": {
+    "inputs": [
+      "Atoms.Coding",
+      "Atoms.Height",
+      "Incidence.Time"
+    ],
+    "target": "structures/1 structures/2 structures/3 structures/4 structures/5 structures/6",
+    "review": "bcac80615d5d224b",
+    "task": "Apply the six corrected structural proofs in a single shared exact environment. Derive all source-fixed parameters from the original declarations. Explicitly instantiate the remaining parameters as one consistent mathematical model, including exact identities and timestamps shared with the incidence proof. Prove common inhabitation, equality, arithmetic and boundary cases, and characterize precisely the difference between this existence proof and a source-mandated instance. Expose the typed interface needed by operator review bcc058a908e3874c D1."
+  },
+  "Operators.Binding": {
+    "inputs": [
+      "Structures.AtomicFrame",
+      "Atoms.Greenfield",
+      "Collection.Binding",
+      "R507.Status"
+    ],
+    "target": "operatorSignatures/1 operatorSignatures/2 operatorSignatures/3 operatorSignatures/4",
+    "review": "bcc058a908e3874c",
+    "task": "Resolve D1–D5 in the first four signatures on the shared structural interpretation. Prove a complete disjoint disposition partition for receiver-feature resolution and declared comparison, including nested unknowns. Work through one joint literal, lexical lookup, feature and equality calculation using the C41 detached occurrence with exact identities, explicitly reconciling any required embedding and visibility constraints. Establish the maximal justified source applicability, and isolate any unproved extensions of the carrier without claiming those cases."
+  },
+  "Coverage.Commitments": {
+    "inputs": [
+      "Coverage.Selection",
+      "Coverage.JointSlots",
+      "Joint.Partition",
+      "Incidence.Packages",
+      "Incidence.Time",
+      "Coverage.View",
+      "Coverage.Manifest"
+    ],
+    "target": "R317",
+    "review": "bc59bf0a5c80494b",
+    "task": "Compose the selected subjects with the exact temporal and package interpretations. Construct the explicit commitment dependency graph for the full profile, candidate, subject payloads, child specification pins, seed and detached overlay. Distinguish references by preassigned identity from digest dependencies. Supply a rank proof or isolate a necessary cycle against the actual C02 C22 C34 C44 clauses. Check the complete membership sequence, all selected package responsibilities and same-cut conditions. State limits of the constructed interpretation and do not claim authentic history."
+  },
+  "Bodies.Assembly": {
+    "inputs": [
+      "Schema.General",
+      "Schema.Journal",
+      "Schema.Guards",
+      "Bodies.Types",
+      "Bodies.Names",
+      "Bodies.Relations",
+      "Bodies.Claims",
+      "Bodies.Criteria",
+      "Bodies.Outcomes",
+      "Bodies.Proof",
+      "Bodies.Grants",
+      "Bodies.Logic",
+      "Bodies.Integrity",
+      "Bodies.Change",
+      "Bodies.Runtime"
+    ],
+    "target": "R317",
+    "review": "bc59bf0a5c80494b",
+    "task": "Reconstruct one simultaneous field assignment across all 97 families and 656 declarations using the 909-member general schema candidate. Reconcile the 12 family groups against each other, the other 17 families and conditional guards. Build a human-readable indexed assignment table including explicit absence justifications. Recompute all affected identities, selections and views. Give a proof of the full conjunction or an exact incompatibility with the smallest repair and recheck instructions. Enforce the original R317 obligations without treating the trial as historical evidence."
+  },
+  "Arithmetic.Joint": {
+    "target": "operatorSignatures/13 operatorSignatures/14 operatorSignatures/15 operatorSignatures/16",
+    "review": "bccf6fc935dbdd45",
+    "inputs": [
+      "Arithmetic.Powers",
+      "Arithmetic.Selection",
+      "Arithmetic.Bootstrap",
+      "Arithmetic.Durations",
+      "Coverage.Temporal",
+      "Arithmetic.Transport"
+    ],
+    "task": "Reconcile D1–D5 on one J-units interpretation. Give exact typed domain revisions, explicit profile and lexical frame plus terminating predicate derivations justified under the source. Require all displayed interval lengths representable as an added stress test, distinguish this from mandatory duties, and rederive the three known arithmetic tables at the revised bound. Include if with every condition status, selected-only demand and applicability evidence. Exhibit the first actual incompatible premise if the declarations cannot coexist. Preserve all unresolved dependencies."
+  },
+  "Families.DomainJoin": {
+    "target": "families/6 families/7 families/8 families/9 families/10",
+    "review": "bcb3a51ab2f19f4a",
+    "inputs": [
+      "Arithmetic.Selection",
+      "Arithmetic.Bootstrap",
+      "Identity.Domains",
+      "Identity.Membership",
+      "Identity.Census"
+    ],
+    "task": "Address sections 3–6 of review bcb3a51ab2f19f4a against the actual J-domains population. Reconcile the earlier 331-member extension with the 916-member roster by explicit restriction or precise incompatible pins. Establish the exact four-domain, attribute, unit, identity and relation interfaces jointly. Use the same typed reference and carrier choices across all obligations. Prove actual well-foundedness or isolate the least remaining premise, without treating trial assumptions as historical authority."
+  },
+  "Operators.QueryJoin": {
+    "target": "operatorSignatures/17 operatorSignatures/18 operatorSignatures/19 operatorSignatures/20",
+    "review": "bce876e5a60c6f48",
+    "inputs": [
+      "Identity.EvaluationSites",
+      "Identity.Bindings",
+      "Support.Transport",
+      "Collection.Binding",
+      "Incidence.Dynamic"
+    ],
+    "task": "Apply the corrected quantifier, lookup and support proofs to the same exact J-domains interpretation. Produce one inhabited finite closed range, one actual lookup and one support query using common exact revisions, typed lexical frame and view. Prove or falsify status and demand correspondence under both representations including unsuccessful paths. Derive necessary population extensions and separate trial semantics from trusted historical evidence."
+  },
+  "Operators.CountJoin": {
+    "target": "operatorSignatures/9 operatorSignatures/10 operatorSignatures/11 operatorSignatures/12",
+    "review": "bc94d9e10b1aa04e",
+    "inputs": [
+      "Arithmetic.Comparison",
+      "Arithmetic.Transport",
+      "Collection.CountBasis",
+      "Collection.Binding",
+      "Queries.Roster"
+    ],
+    "task": "Reconcile the four signatures on J-query. Add a governed Integer result domain and show the exact changes to selection, memberships, typed parameters, view and commitments. Work through ge and add in the common signed tenth profile, complete and unresolved member/count examples, the occurrence and typed-value interpretations and the maximal source-justified expression projections. Recheck all original review objections including nested demand. State all remaining authority and historical premises."
+  }
+}

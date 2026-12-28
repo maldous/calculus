@@ -1,0 +1,16 @@
+'UIF.C27C34ReferenceControls.sameFrameNonVacuousAllModes' depends on axioms: [propext]
+'UIF.C27C34ReferenceControls.exactHistoryAndLogicalCurrentDoNotCollapse' depends on axioms: [propext]
+'UIF.C27C34ReferenceControls.exactAndLogicalMaySelectSameEditionWithoutBecomingSameDeclaration' depends on axioms: [propext]
+'UIF.C27C34ReferenceControls.absentAndUnknownRemainDifferentEvenInSameDomain' depends on axioms: [propext]
+'UIF.C27C34ReferenceControls.missesAmbiguityAndUntrustedSubsetDoNotBecomeAbsent' depends on axioms: [propext]
+'UIF.C27C34ReferenceControls.wrongPartitionBaselineAndKnownAtDoNotFallBack' depends on axioms: [propext]
+'UIF.C27C34ReferenceControls.futureEqualTimestampExcludedByWatermarkAndOptionalArchiveVisibility' depends on axioms: [propext]
+'UIF.C27C34ReferenceControls.fixedModeAndTargetKindCannotBeChanged' depends on axioms: [propext]
+'UIF.C27C34ReferenceControls.externalLocatorsAreNeitherCanonicalNamesNorEditionPins' depends on axioms: [propext]
+'UIF.C27C34ReferenceControls.qualifiedExternalWithoutLocatorButNotWithoutExactPin' depends on axioms: [propext]
+'UIF.C27C34ReferenceControls.mixedVariantSurplusAndMissingColumnsAreRejected' does not depend on any axioms
+'UIF.C27C34ReferenceControls.sixPathKindsAndBagOrdinalsNotInterchangeable' does not depend on any axioms
+'UIF.C27C34ReferenceControls.malformedPathsAndPayloadStatusShapesRejected' depends on axioms: [propext]
+'UIF.C27C34ReferenceControls.exactRowsRejectSameShapeOtherEditionOrPath' depends on axioms: [propext]
+'UIF.C27C34ReferenceControls.suppliedSameWrongFamilyAliasesOrDuplicatePositionsDoNotQualify' depends on axioms: [propext]
+'UIF.C27C34ReferenceControls.heldOccurrenceCannotOutliveTheVisibleOwnerEdition' depends on axioms: [propext]

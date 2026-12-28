@@ -1,0 +1,129 @@
+ID,Owner scope,Meaning,Earlier scenario,Optional test module,Accepted mapping
+NDR-001,Optional,Accountable organisation identity,SC-01,,No
+NDR-002,Optional,"Units, departments, teams and functions",SC-01,,No
+NDR-003,Foundation,Arbitrary hierarchy and overlapping scopes,SC-01,,No
+NDR-004,Optional,Optional seven historical functions,,Roles,No
+NDR-005,Optional,Function independent of performer,,Roles,No
+NDR-006,Optional,Contextual architect/designer/builder/changer/worker/supporter roles,,Roles,No
+NDR-007,Foundation,Multiple compatible roles over time,,Roles,No
+NDR-008,Foundation,"Principal, unit, role and assignment distinct",SC-01,,No
+NDR-009,Optional,Internal and external participants uniformly where appropriate,,Roles,No
+NDR-010,Foundation,Recursive function and responsibility composition,,Roles,No
+NDR-011,Optional,Products including composition,,Processes,No
+NDR-012,Optional,Product feature distinct from data attribute,,Processes,No
+NDR-013,Foundation,Product-feature composition applicable to exact revisions,,Processes,No
+NDR-014,Optional,Supplier as contextual role,SC-08,,No
+NDR-015,Optional,Customer and user as distinct contextual roles,,Processes,No
+NDR-016,Optional,Supply relationships,,Processes,No
+NDR-017,Optional,"Services, provider, consumer, capability and outcome",SC-06,,No
+NDR-018,Foundation,Service obligations and measurable commitments,SC-06 SC-11,,No
+NDR-019,Foundation,Business dependencies beyond artifacts,SC-11,,No
+NDR-020,Foundation,Historical company-product-feature-supplier-resource-process-service-user-customer proposition,,Processes,No
+NDR-021,Optional,Participant as customer and supplier in different relations,,Roles,No
+NDR-022,Foundation,Requirements between participants,SC-14,,No
+NDR-023,Foundation,Delivery commitments responding to requirements,SC-08,,No
+NDR-024,Foundation,Competent receiving acceptance,SC-08,,No
+NDR-025,Foundation,Responsibility across subcontracting,SC-08,,No
+NDR-026,Optional,Service composition across suppliers,SC-06 SC-11,,No
+NDR-027,Foundation,Alternatives and capability substitution preserving outcomes,,Roles,No
+NDR-028,Foundation,"Feedback creates observations, gaps and requirements",SC-10,,No
+NDR-029,Foundation,Recursive organisation without circular authority or justification,,Roles,No
+NDR-030,Foundation,Separate dependency cycles by semantic kind,,Roles,No
+NDR-031,Optional,General business/engineering decision,,Alternatives,No
+NDR-032,Foundation,Motivating objectives and requirements,SC-03 SC-17,,No
+NDR-033,Optional,Multiple alternatives,,Alternatives,No
+NDR-034,Foundation,Independent complete alternative population,,Alternatives,No
+NDR-035,Foundation,"Selection criteria, constraints and policies",SC-03 SC-09,,No
+NDR-036,Foundation,Evidence for and against alternatives,,Alternatives,No
+NDR-037,Optional,Selected/rejected/deferred/unresolved alternatives,,Alternatives,No
+NDR-038,Optional,"Decision rationale, assumptions and limitations",SC-09,,No
+NDR-039,Foundation,Competent decision authority and accountability,SC-02,,No
+NDR-040,Foundation,"Decision scope, baseline, context and validity",SC-14,,No
+NDR-041,Foundation,Supersession/withdrawal without rewriting decisions,SC-16 SC-17,,No
+NDR-042,Foundation,Instructions and obligations derived from decisions,,Alternatives,No
+NDR-043,Foundation,Authorisation distinct from technical/commercial suitability,SC-02,,No
+NDR-044,Foundation,Justified decisions with uncertainty and conflict,SC-17,,No
+NDR-045,Foundation,Unsupported decision cannot imply truth or acceptance,,Alternatives,No
+NDR-046,Optional,Governed instruction,,Instructions,No
+NDR-047,Foundation,"Instruction issuer, recipient and authority",,Instructions,No
+NDR-048,Foundation,Instruction origin decision/requirement/obligation,,Instructions,No
+NDR-049,Foundation,"Instruction subject, outcome and applicability",SC-14,,No
+NDR-050,Foundation,"Prerequisites, constraints and capabilities",,Instructions,No
+NDR-051,Foundation,Measurable completion and acceptance,SC-03,,No
+NDR-052,Optional,"Receipt, acknowledgement and acceptance of instruction",SC-12,,No
+NDR-053,Optional,Responsibility/accountability transfer,SC-12,,No
+NDR-054,Foundation,Responsibility distinct from authority delegation,SC-02 SC-12,,No
+NDR-055,Optional,Reject/defer/cancel/supersede instructions,SC-16,,No
+NDR-056,Foundation,Instruction decomposition,,Instructions,No
+NDR-057,Foundation,Decision-instruction-execution-outcome trace,SC-07,,No
+NDR-058,Foundation,Completion not automatic satisfaction,,Instructions,No
+NDR-059,Foundation,Desired capability or requirement,,Outcomes,No
+NDR-060,Foundation,Available candidate capabilities,,Outcomes,No
+NDR-061,Foundation,Independently selected required outcomes,,Outcomes,No
+NDR-062,Optional,Capability satisfaction relation,SC-06,,No
+NDR-063,Optional,Full/partial/zero functional coverage distinct from assurance,,Outcomes,No
+NDR-064,Foundation,Unknown/incomplete/conflict/inapplicable distinct from zero,SC-17,,No
+NDR-065,Optional,Selection/reuse of existing capabilities,,Outcomes,No
+NDR-066,Foundation,Capabilities jointly satisfy outcomes,SC-06,,No
+NDR-067,Foundation,Overlap without double-counting,SC-06,,No
+NDR-068,Foundation,Incompatibility of capabilities,,Outcomes,No
+NDR-069,Optional,Derive residual unmet requirements,,Outcomes,No
+NDR-070,Optional,Acquisition/substitution/development/retirement alternatives,,Outcomes,No
+NDR-071,Foundation,"Trace requirement, reuse and new work",,Outcomes,No
+NDR-072,Foundation,Evidence/warrants for capability satisfaction,,Outcomes,No
+NDR-073,Foundation,Distinguish functional/implementation/criterion/control/evidence coverage,,Outcomes,No
+NDR-074,Foundation,Partial functional coverage cannot imply complete satisfaction,SC-06,,No
+NDR-075,Optional,Business processes composed of governed transformations,,Processes,No
+NDR-076,Foundation,Process inputs/outputs/participants/roles,,Processes,No
+NDR-077,Foundation,Process prerequisites/dependencies,,Processes,No
+NDR-078,Optional,Sequential/conditional/concurrent/iterative process structures,,Processes,No
+NDR-079,Foundation,Alternative paths and exceptions,SC-16,,No
+NDR-080,Foundation,Independent lifecycle dimensions,SC-10,,No
+NDR-081,Foundation,Process invariants/pre/postconditions,,Processes,No
+NDR-082,Optional,Work packages of related obligations,,Processes,No
+NDR-083,Foundation,Work assignment/reassignment,SC-05,,No
+NDR-084,Optional,Schedule/milestones/temporal commitments,SC-05 SC-11,,No
+NDR-085,Optional,Partial completion/blocked/cancelled work,,Processes,No
+NDR-086,Foundation,Completion/effect/satisfaction/closure distinct,SC-10,,No
+NDR-087,Foundation,Corrective/compensating work,SC-10 SC-11 SC-16,,No
+NDR-088,Foundation,Governed changes to products/resources/processes/services,SC-07,,No
+NDR-089,Optional,Budget/funding allocation/financial constraints,SC-04,,No
+NDR-090,Optional,Scoped funding codes/cost centres,SC-04,,No
+NDR-091,Optional,Currency and valuation context,SC-04,,No
+NDR-092,Optional,Estimated/committed/observed expenditure,SC-04,,No
+NDR-093,Foundation,Resource capacity/allocation,SC-05,,No
+NDR-094,Optional,Staff effort/estimated and actual hours,SC-05,,No
+NDR-095,Optional,Elapsed duration distinct from person-effort,SC-05,,No
+NDR-096,Foundation,Consumption distinct from availability,SC-05,,No
+NDR-097,Optional,Commercial commitments/contractual obligations,SC-08,,No
+NDR-098,Optional,Procurement requests/orders/supplier commitments,SC-08,,No
+NDR-099,Optional,Business value/benefits/measurable outcomes,SC-03,,No
+NDR-100,Foundation,Evaluate alternatives by cost/effort/time/risk/benefit,SC-09,,No
+NDR-101,Foundation,Financial versus technical authorisation,SC-04,,No
+NDR-102,Foundation,Financial/operational accountability and evidence,SC-04,,No
+NDR-103,Foundation,Authority at every organisational layer,SC-02,,No
+NDR-104,Foundation,Governance across functions,,Instructions,No
+NDR-105,Foundation,Layer-specific and cross-layer controls/obligations,SC-14,,No
+NDR-106,Foundation,Criteria/assessment/evidence per requirement at every layer,SC-13,,No
+NDR-107,Foundation,Required role independence,SC-07 SC-13,,No
+NDR-108,Foundation,Qualified subordinate-to-parent warrant,SC-13,,No
+NDR-109,Foundation,Local acceptance not enterprise acceptance,SC-13,,No
+NDR-110,Foundation,Provenance/integrity across handovers,SC-07 SC-12 SC-15,,No
+NDR-111,Foundation,Temporal/revocation/supersession for organisational relations,SC-01 SC-12 SC-16,,No
+NDR-112,Foundation,Observer disclosure of existence/identity/relations/decisions/evidence/outcomes,SC-15,,No
+NDR-113,Foundation,Composition cannot weaken authority/evidence/assurance,,Instructions,No
+NDR-114,Foundation,Conflict/exception/escalation distinct from success,SC-09 SC-14 SC-16,,No
+NDR-115,Optional,Human-facing organisational vocabulary,,Views,No
+NDR-116,Foundation,Canonical familiar-to-formal mapping,,Views,No
+NDR-117,Foundation,Synonyms/contextual meanings/distinct concepts,SC-17,,No
+NDR-118,Foundation,Preserve identity/meaning across vocabulary,,Views,No
+NDR-119,Foundation,Diagrams as qualified formal projections,,Views,No
+NDR-120,Foundation,Illustration distinct from normative specification and authority,,Views,No
+NDR-121,Foundation,Detailed and executive views of same semantics,,Views,No
+NDR-122,Foundation,Explicit omissions and abstraction boundaries,SC-15,,No
+NDR-123,Foundation,Preserve material distinctions/relationships/qualifications,SC-15,,No
+NDR-124,Foundation,Summary cannot overstate satisfaction/authority/assurance,,Views,No
+NDR-125,Foundation,Human concept to definition/contracts traceability,,Views,No
+NDR-126,Foundation,Standards projections without redefining business meaning,,Views,No
+NDR-127,Foundation,Formal and implementation semantic correspondence,,Views,No
+NDR-128,Foundation,Observer-specific human and machine disclosure,SC-15,,No

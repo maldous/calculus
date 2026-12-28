@@ -1,0 +1,38 @@
+Lean default kernel rejects the solution: while replaying declaration 'UIF.C41Staged.Greenfield.Fixture.differentOwnerRevisionOrEnvelopeTypeCannotQualify':
+(kernel) application type mismatch
+  id (Eq.refl Bool.true)
+argument has type
+  Eq Bool.true Bool.true
+but function has type
+  Eq
+      (Decidable.decide
+        (And
+          (Eq
+            (UIF.C41Staged.Greenfield.qualification
+              (UIF.C41Staged.Greenfield.Fixture.replaceSlot UIF.C41Staged.Greenfield.Fixture.greenGraph
+                "R_Envelope__revisionId" (UIF.C41Staged.Token.ident 96))
+              UIF.C41Staged.Greenfield.Fixture.profile)
+            Option.none)
+          (Eq
+            (UIF.C41Staged.Greenfield.qualification
+              (UIF.C41Staged.Greenfield.Fixture.replaceSlot UIF.C41Staged.Greenfield.Fixture.greenGraph
+                "R_Envelope__kind" (UIF.C41Staged.Token.kind 7))
+              UIF.C41Staged.Greenfield.Fixture.profile)
+            Option.none)))
+      Bool.true →
+    Eq
+      (Decidable.decide
+        (And
+          (Eq
+            (UIF.C41Staged.Greenfield.qualification
+              (UIF.C41Staged.Greenfield.Fixture.replaceSlot UIF.C41Staged.Greenfield.Fixture.greenGraph
+                "R_Envelope__revisionId" (UIF.C41Staged.Token.ident 96))
+              UIF.C41Staged.Greenfield.Fixture.profile)
+            Option.none)
+          (Eq
+            (UIF.C41Staged.Greenfield.qualification
+              (UIF.C41Staged.Greenfield.Fixture.replaceSlot UIF.C41Staged.Greenfield.Fixture.greenGraph
+                "R_Envelope__kind" (UIF.C41Staged.Token.kind 7))
+              UIF.C41Staged.Greenfield.Fixture.profile)
+            Option.none)))
+      Bool.true

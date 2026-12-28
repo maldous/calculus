@@ -1,0 +1,52 @@
+'UIF.Phase1SEM003GOV001Readback.seededScopedWarrantAuthority' depends on axioms: [propext, Quot.sound]
+'UIF.Phase1SEM003GOV001Readback.derivedInputHasNoCandidateReceipt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.Phase1SEM003GOV001Readback.originalWarrantConsumerReadsTheDerivedExactBody' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.Phase1SEM003GOV001Readback.legacyConsumptionImpliesExactCheckedTruthAndCurrentQualification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.Phase1SEM003GOV001Readback.legacyAssessmentTableIsReadBackAtThatSameCut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.Phase1SEM003GOV001Readback.consumedPredicateIsExactRequirementDesired' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.Phase1SEM003GOV001Readback.packageOrAuthorityCannotBeSubstituted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.Phase1SEM003GOV001ReadbackWitnesses.legacyProspectiveConsumesExactProspectiveWarrant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.Phase1SEM003GOV001ReadbackWitnesses.sameDerivedViewWithoutWarrantCannotPass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.Phase1SEM003GOV001ReadbackWitnesses.derivedLegacyWarrantReadbackUsesIndependentExactRef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.Phase1SEM003GOV001ReadbackWitnesses.acceptanceUsesWarrantAuthorityButNeverIssue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.Phase1SEM003GOV001ReadbackWitnesses.knownIdAloneCannotReachConsumer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.Phase1SEM003GOV001ReadbackWitnesses.samePackageRefCannotSubstituteBody' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.Phase1SEM003GOV001ReadbackWitnesses.coReplacedGrantWithSameIdStillCannotReachWarrantConsumer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.Phase1SEM003GOV001ReadbackWitnesses.assessmentPermitCannotSubstituteWarrantPermit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.Phase1SEM003GOV001ReadbackWitnesses.sameWarrantIdAtDifferentRevisionCannotSubstitute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.Phase1SEM003GOV001ReadbackWitnesses.exactAuthorityAndAttachmentCannotRepairStaleEvidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.Phase1SEM003GOV001ReadbackWitnesses.staleCannotChangeExactSemanticTruth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

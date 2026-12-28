@@ -1,0 +1,23 @@
+# Phase 1: Existing GOV001 readback for selected SEM-003/C25/C50
+
+This source-only proof uses the exact previously replayed C25/C50 source (Phase1SEM003CurrentEvidence.lean and its witness) and the byte-pinned published dependency modules at UIF commit 37d94f81ea9bda17f3ef81fc20d1107b5f42197c, RC4.2 blob 5536de6da12f7cb0d86d8ce1dbf2e33ea11dd3e0. These are detached mathematical results; no service, catalogue, branch, deployed configuration or warrant was modified or issued.
+
+The existing GOV001 consumer is unchanged. It already reads an exact WarrantReceipt row, but it does not know how that row was produced. The new pure project uses no caller-supplied Trusted receipt table. It produces an ephemeral, one-scope consumer input only after all of these checks:
+
+1. The offer selects the separately designated exact warrant attachment. Its complete body is checked against the independently fixed warrant and package revision, package fingerprint metadata, theory and result pins, observed stamp, exact C25 binding, authority decision view, complete grant body, verifier, and current evidence cut. The package is selected by the pinned source catalogue/seed scope. Actual attachment and code decoding and authenticity remain external premises.
+2. The closed typed authorization evaluation yields the exact .warrant decision for the same subject, candidate, context, partition, verifier and independent authority cut. Exact visible authority member roster, exact selected policy and rule rows, derived permit and independently seeded competence are all used. The permit cannot be borrowed from the existing assess or verify action. The same authorization proof proves .issue is not a permitted grant action. This is not a verification of historical warrant issuance or cryptographic authorization.
+3. The exact C25 mathematical binder and all-five C50 typed current obligations pass; actual effective assessments, applicable evidence, exact observed predicate and current verifier remain required. The original assessment consumer produces assessment/applicability rows; no candidate Boolean replaces them. Only then is the one designated warrant body projected into the old consumer's mathematical input.
+
+consumedPredicateIsExactRequirementDesired proves that the result reaches both the unchanged GOV001 prospective and warrantOK checks for the exact required desired expression; legacyAssessmentTableIsReadBackAtThatSameCut identifies the unchanged current assessment receipt readback; and legacyConsumptionImpliesExactCheckedTruthAndCurrentQualification makes the one-way guarantee to checked mathematics, current evidence and competent warrant authority explicit. The result is not an issued AssuranceWarrant or admission.
+
+## Nonvacuity and negative controls
+
+The three-role, four-binding, five-criterion witness passes the unchanged GOV001 consumer at evidence time 3. Deleting just the derived warrant receipt from that exact view fails while the rest of the same current evidence remains available. It is not enough to present the same warrant ID without the attachment (or a different revision of that ID). A same-reference changed package body fails. A same-ID replacement grant, with matching seed and still-passing C50 assessment, fails both with the original and co-repinned delivered authority body. Removing only the warrant action blocks authorization without disturbing existing assessment/verification authorities.
+
+At evidence time 4 the selected attachment, exact package and scoped warrant authorization still pass. Current verification of the typed-participant criterion has expired, so no consumer view is produced and GOV001 fails. The exact same semantic proposition remains known true. Thus semantic truth, a qualified witness at a current cut, and an actual warrant issuance/admission are three separate claims.
+
+## Limits and verification
+
+Only the selected prospective, single-claim, five-applicable-criterion, no-control case is represented; no broad GOV001 or SEM-003 completeness, authentication, multi-warrant/full-lifecycle theorem, actual approval, source publication, deployment or phase promotion. The exact package and grant selection/facts come from independently decoded inputs, never from self-assertion by a candidate, and their underlying external provenance is not established by the theorem.
+
+Lean 4.36.0 is pinned. The 18 new named statements have strict warning-as-error and exact axiom allowlist audit; direct and fresh kernel replay are logged. The separate 14-case executable matrix distinguishes the original consumer outcome from mathematics, the independently designated attachment, scoped authority and underlying C50. See the manifest for hashes and exact status.

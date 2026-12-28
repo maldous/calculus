@@ -1,0 +1,27 @@
+'UIF.C41Staged.Synthetic.keyWireRoundTrip' does not depend on any axioms
+'UIF.C41Staged.Synthetic.cutWireRoundTrip' does not depend on any axioms
+'UIF.C41Staged.Synthetic.wireWithoutOwnerEdgeCannotDecodeAttachedPacket' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41Staged.Synthetic.fullCurrentAttachmentPacketRoundTrip' depends on axioms: [propext]
+'UIF.C41Staged.Synthetic.fullHistoricalAttachmentPacketRoundTrip' depends on axioms: [propext]
+'UIF.C41Staged.Synthetic.noFrontEndDenotationDriftOnTheCurrentFixture' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41Staged.Synthetic.scopedInstanceListAttachmentAfterWireDecode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41Staged.Synthetic.scopedRelationBagAttachmentAfterWireDecode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41Staged.Synthetic.historicalValueAttachesAtOriginalCutButNotUnselectedCurrentCut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41Staged.Synthetic.exactPacketRoundTripAfterPhysicalRowReorder' depends on axioms: [propext]
+'UIF.C41Staged.Synthetic.samePayloadOnWrongOwnerOrWrongCutCannotQualify' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41Staged.Synthetic.alternateNestedRevisionIsWellTypedButDifferentPacket' depends on axioms: [propext]
+'UIF.C41Staged.Synthetic.equalLengthDifferentExactNestedRevisionDoesNotQualify' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

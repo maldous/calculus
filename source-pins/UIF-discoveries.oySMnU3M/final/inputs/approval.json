@@ -1,0 +1,826 @@
+{
+  "base": "24cdda8bc28b087978d4e9c63d4a68834c0786b1",
+  "owner": "Matthew Aldous",
+  "dateMelbourne": "2026-12-13",
+  "decision": "approved, continue",
+  "phase1": "HOLD",
+  "exceptions": [],
+  "approvalSha256": "049ca88a0016d1aa2e2fea3506b396c01157a0549ef531a5fec853d9b2965439",
+  "priorSha256": {
+    "docs/semantic-authority/00-program/organisational-decisions.md": "54469213339d940bb0fe2cc006320b335fa50e44d93b99f663db6959a226a61b",
+    "docs/semantic-authority/00-program/requirements.md": "1c3d3f0e20a8bd1bf7c84723eff291f3bb598fba6226379ffb6f837b625eecb5",
+    "docs/semantic-authority/00-program/owner-decisions.md": "e5509f7aa82598c09334af8792947ad64d2b20ba8a2a27332d3ef2f549f11f1a",
+    "docs/semantic-authority/01-semantics/specification/rc4.2-proposed-catalogue.json": "3c8144460b1c25ca09c83be0b297163541d54be4bb0c718f51184ea3ce70a41c",
+    "docs/semantic-authority/01-semantics/qualification/rc4.2-obligation-disposition.json": "53dad9016f325e6e3703cda568459f0df927f874b017408159491230b13fa130",
+    "docs/semantic-authority/01-semantics/qualification/e67-normative-coverage-register.json": "d9c928c558ca36588756e84a05b053c0879f31aa3d150f094211e7698028723b",
+    "docs/semantic-authority/01-semantics/qualification/organisational-discovery/discovery-register.json": "f423b783b77c5d5474fcea2c4217483a2cbd2f265920510d883c826de02b9dbe",
+    "docs/semantic-authority/01-semantics/qualification/organisational-discovery/adversarial-register.json": "c3e166585a70b887a9fe6abe99d7d0a336142dbe6dd20dd6593c5a1d2cb13a6c",
+    "docs/semantic-authority/01-semantics/qualification/organisational-discovery/contract-review.json": "d0e87ae00934dfde3239bc620d8f4befe5316871f17cbb5d97a3cef99069edfb"
+  },
+  "scope": {
+    "foundation": 86,
+    "domainPackage": 42,
+    "admittedByThisReview": 0
+  },
+  "audiences": [
+    "decision maker",
+    "authorised reviewer",
+    "restricted reader or machine"
+  ],
+  "disclosure": "P0-DISC-001 retained, C51 supplements NDR-112 and NDR-128",
+  "cost": "Any positive overrun on a qualified common basis. No currency default or tolerance.",
+  "ops008": {
+    "exactParentClaim": "Resource policies can express capacity and lifetime, with explicit units and scoped lease quantities; economic budgets require explicit value domain and contract.",
+    "negativeObligation": "Overcapacity or expired lifetime must fail; cost budget needs a qualified measurement and constraint, not a provider label.",
+    "requiredContracts": [
+      "C03",
+      "C11",
+      "C12"
+    ]
+  },
+  "scenarios": 30,
+  "scenarioRows": 54,
+  "namedFalsifiers": 74,
+  "fullyQualifiedScenarios": 0,
+  "dispositions": {
+    "NDR-001": [
+      "Optional",
+      [
+        "F001"
+      ]
+    ],
+    "NDR-002": [
+      "Optional",
+      [
+        "F002"
+      ]
+    ],
+    "NDR-003": [
+      "Foundation",
+      [
+        "F003"
+      ]
+    ],
+    "NDR-004": [
+      "Optional",
+      [
+        "ADV-B29",
+        "ADV-B30"
+      ]
+    ],
+    "NDR-005": [
+      "Optional",
+      [
+        "F005"
+      ]
+    ],
+    "NDR-006": [
+      "Optional",
+      [
+        "ADV-B25"
+      ]
+    ],
+    "NDR-007": [
+      "Foundation",
+      [
+        "ADV-B01"
+      ]
+    ],
+    "NDR-008": [
+      "Foundation",
+      [
+        "ADV-B01"
+      ]
+    ],
+    "NDR-009": [
+      "Optional",
+      [
+        "F009"
+      ]
+    ],
+    "NDR-010": [
+      "Foundation",
+      [
+        "F010"
+      ]
+    ],
+    "NDR-011": [
+      "Optional",
+      [
+        "F011"
+      ]
+    ],
+    "NDR-012": [
+      "Optional",
+      [
+        "F012"
+      ]
+    ],
+    "NDR-013": [
+      "Foundation",
+      [
+        "F013"
+      ]
+    ],
+    "NDR-014": [
+      "Optional",
+      [
+        "F014"
+      ]
+    ],
+    "NDR-015": [
+      "Optional",
+      [
+        "F015"
+      ]
+    ],
+    "NDR-016": [
+      "Optional",
+      [
+        "ADV-B02"
+      ]
+    ],
+    "NDR-017": [
+      "Optional",
+      [
+        "F017"
+      ]
+    ],
+    "NDR-018": [
+      "Foundation",
+      [
+        "F018"
+      ]
+    ],
+    "NDR-019": [
+      "Foundation",
+      [
+        "F019"
+      ]
+    ],
+    "NDR-020": [
+      "Foundation",
+      [
+        "F020"
+      ]
+    ],
+    "NDR-021": [
+      "Optional",
+      [
+        "F021"
+      ]
+    ],
+    "NDR-022": [
+      "Foundation",
+      [
+        "F022"
+      ]
+    ],
+    "NDR-023": [
+      "Foundation",
+      [
+        "F023"
+      ]
+    ],
+    "NDR-024": [
+      "Foundation",
+      [
+        "F024"
+      ]
+    ],
+    "NDR-025": [
+      "Foundation",
+      [
+        "F025"
+      ]
+    ],
+    "NDR-026": [
+      "Optional",
+      [
+        "F026"
+      ]
+    ],
+    "NDR-027": [
+      "Foundation",
+      [
+        "ADV-B15"
+      ]
+    ],
+    "NDR-028": [
+      "Foundation",
+      [
+        "F028"
+      ]
+    ],
+    "NDR-029": [
+      "Foundation",
+      [
+        "ADV-B03"
+      ]
+    ],
+    "NDR-030": [
+      "Foundation",
+      [
+        "ADV-B03"
+      ]
+    ],
+    "NDR-031": [
+      "Optional",
+      [
+        "F031"
+      ]
+    ],
+    "NDR-032": [
+      "Foundation",
+      [
+        "F032"
+      ]
+    ],
+    "NDR-033": [
+      "Optional",
+      [
+        "F033"
+      ]
+    ],
+    "NDR-034": [
+      "Foundation",
+      [
+        "ADV-B05",
+        "ADV-B27"
+      ]
+    ],
+    "NDR-035": [
+      "Foundation",
+      [
+        "F035"
+      ]
+    ],
+    "NDR-036": [
+      "Foundation",
+      [
+        "ADV-B05"
+      ]
+    ],
+    "NDR-037": [
+      "Optional",
+      [
+        "F037"
+      ]
+    ],
+    "NDR-038": [
+      "Optional",
+      [
+        "F038"
+      ]
+    ],
+    "NDR-039": [
+      "Foundation",
+      [
+        "ADV-B02",
+        "ADV-B04",
+        "ADV-B27"
+      ]
+    ],
+    "NDR-040": [
+      "Foundation",
+      [
+        "ADV-B16"
+      ]
+    ],
+    "NDR-041": [
+      "Foundation",
+      [
+        "ADV-B04",
+        "ADV-B17"
+      ]
+    ],
+    "NDR-042": [
+      "Foundation",
+      [
+        "F042"
+      ]
+    ],
+    "NDR-043": [
+      "Foundation",
+      [
+        "F043"
+      ]
+    ],
+    "NDR-044": [
+      "Foundation",
+      [
+        "ADV-B05"
+      ]
+    ],
+    "NDR-045": [
+      "Foundation",
+      [
+        "F045"
+      ]
+    ],
+    "NDR-046": [
+      "Optional",
+      [
+        "ADV-B06"
+      ]
+    ],
+    "NDR-047": [
+      "Foundation",
+      [
+        "F047"
+      ]
+    ],
+    "NDR-048": [
+      "Foundation",
+      [
+        "ADV-B06"
+      ]
+    ],
+    "NDR-049": [
+      "Foundation",
+      [
+        "F049"
+      ]
+    ],
+    "NDR-050": [
+      "Foundation",
+      [
+        "F050"
+      ]
+    ],
+    "NDR-051": [
+      "Foundation",
+      [
+        "F051"
+      ]
+    ],
+    "NDR-052": [
+      "Optional",
+      [
+        "F052"
+      ]
+    ],
+    "NDR-053": [
+      "Optional",
+      [
+        "ADV-B07"
+      ]
+    ],
+    "NDR-054": [
+      "Foundation",
+      [
+        "ADV-B07"
+      ]
+    ],
+    "NDR-055": [
+      "Optional",
+      [
+        "F055"
+      ]
+    ],
+    "NDR-056": [
+      "Foundation",
+      [
+        "F056"
+      ]
+    ],
+    "NDR-057": [
+      "Foundation",
+      [
+        "ADV-B08"
+      ]
+    ],
+    "NDR-058": [
+      "Foundation",
+      [
+        "ADV-B08"
+      ]
+    ],
+    "NDR-059": [
+      "Foundation",
+      [
+        "F059"
+      ]
+    ],
+    "NDR-060": [
+      "Foundation",
+      [
+        "ADV-B10"
+      ]
+    ],
+    "NDR-061": [
+      "Foundation",
+      [
+        "ADV-B11"
+      ]
+    ],
+    "NDR-062": [
+      "Optional",
+      [
+        "F062"
+      ]
+    ],
+    "NDR-063": [
+      "Optional",
+      [
+        "ADV-B09"
+      ]
+    ],
+    "NDR-064": [
+      "Foundation",
+      [
+        "ADV-B10",
+        "ADV-B11"
+      ]
+    ],
+    "NDR-065": [
+      "Optional",
+      [
+        "ADV-B16"
+      ]
+    ],
+    "NDR-066": [
+      "Foundation",
+      [
+        "ADV-B12",
+        "ADV-B13"
+      ]
+    ],
+    "NDR-067": [
+      "Foundation",
+      [
+        "ADV-B12"
+      ]
+    ],
+    "NDR-068": [
+      "Foundation",
+      [
+        "ADV-B13"
+      ]
+    ],
+    "NDR-069": [
+      "Optional",
+      [
+        "ADV-B14"
+      ]
+    ],
+    "NDR-070": [
+      "Optional",
+      [
+        "ADV-B15"
+      ]
+    ],
+    "NDR-071": [
+      "Foundation",
+      [
+        "ADV-B14"
+      ]
+    ],
+    "NDR-072": [
+      "Foundation",
+      [
+        "ADV-B27"
+      ]
+    ],
+    "NDR-073": [
+      "Foundation",
+      [
+        "F073"
+      ]
+    ],
+    "NDR-074": [
+      "Foundation",
+      [
+        "ADV-B09"
+      ]
+    ],
+    "NDR-075": [
+      "Optional",
+      [
+        "F075"
+      ]
+    ],
+    "NDR-076": [
+      "Foundation",
+      [
+        "F076"
+      ]
+    ],
+    "NDR-077": [
+      "Foundation",
+      [
+        "F077"
+      ]
+    ],
+    "NDR-078": [
+      "Optional",
+      [
+        "F078"
+      ]
+    ],
+    "NDR-079": [
+      "Foundation",
+      [
+        "F079"
+      ]
+    ],
+    "NDR-080": [
+      "Foundation",
+      [
+        "F080"
+      ]
+    ],
+    "NDR-081": [
+      "Foundation",
+      [
+        "F081"
+      ]
+    ],
+    "NDR-082": [
+      "Optional",
+      [
+        "F082"
+      ]
+    ],
+    "NDR-083": [
+      "Foundation",
+      [
+        "F083"
+      ]
+    ],
+    "NDR-084": [
+      "Optional",
+      [
+        "F084"
+      ]
+    ],
+    "NDR-085": [
+      "Optional",
+      [
+        "F085"
+      ]
+    ],
+    "NDR-086": [
+      "Foundation",
+      [
+        "ADV-B08"
+      ]
+    ],
+    "NDR-087": [
+      "Foundation",
+      [
+        "F087"
+      ]
+    ],
+    "NDR-088": [
+      "Foundation",
+      [
+        "F088"
+      ]
+    ],
+    "NDR-089": [
+      "Optional",
+      [
+        "F089"
+      ]
+    ],
+    "NDR-090": [
+      "Optional",
+      [
+        "F090"
+      ]
+    ],
+    "NDR-091": [
+      "Optional",
+      [
+        "ADV-B20"
+      ]
+    ],
+    "NDR-092": [
+      "Optional",
+      [
+        "F092"
+      ]
+    ],
+    "NDR-093": [
+      "Foundation",
+      [
+        "ADV-B21"
+      ]
+    ],
+    "NDR-094": [
+      "Optional",
+      [
+        "ADV-B20"
+      ]
+    ],
+    "NDR-095": [
+      "Optional",
+      [
+        "ADV-B20"
+      ]
+    ],
+    "NDR-096": [
+      "Foundation",
+      [
+        "ADV-B21"
+      ]
+    ],
+    "NDR-097": [
+      "Optional",
+      [
+        "F097"
+      ]
+    ],
+    "NDR-098": [
+      "Optional",
+      [
+        "F098"
+      ]
+    ],
+    "NDR-099": [
+      "Optional",
+      [
+        "F099"
+      ]
+    ],
+    "NDR-100": [
+      "Foundation",
+      [
+        "F100"
+      ]
+    ],
+    "NDR-101": [
+      "Foundation",
+      [
+        "ADV-B19"
+      ]
+    ],
+    "NDR-102": [
+      "Foundation",
+      [
+        "F102"
+      ]
+    ],
+    "NDR-103": [
+      "Foundation",
+      [
+        "ADV-B02"
+      ]
+    ],
+    "NDR-104": [
+      "Foundation",
+      [
+        "F104"
+      ]
+    ],
+    "NDR-105": [
+      "Foundation",
+      [
+        "F105"
+      ]
+    ],
+    "NDR-106": [
+      "Foundation",
+      [
+        "F106"
+      ]
+    ],
+    "NDR-107": [
+      "Foundation",
+      [
+        "F107"
+      ]
+    ],
+    "NDR-108": [
+      "Foundation",
+      [
+        "F108"
+      ]
+    ],
+    "NDR-109": [
+      "Foundation",
+      [
+        "ADV-B18"
+      ]
+    ],
+    "NDR-110": [
+      "Foundation",
+      [
+        "F110"
+      ]
+    ],
+    "NDR-111": [
+      "Foundation",
+      [
+        "ADV-B17"
+      ]
+    ],
+    "NDR-112": [
+      "Foundation",
+      [
+        "ADV-B23"
+      ]
+    ],
+    "NDR-113": [
+      "Foundation",
+      [
+        "ADV-B25"
+      ]
+    ],
+    "NDR-114": [
+      "Foundation",
+      [
+        "F114"
+      ]
+    ],
+    "NDR-115": [
+      "Optional",
+      [
+        "F115"
+      ]
+    ],
+    "NDR-116": [
+      "Foundation",
+      [
+        "ADV-B28"
+      ]
+    ],
+    "NDR-117": [
+      "Foundation",
+      [
+        "F117"
+      ]
+    ],
+    "NDR-118": [
+      "Foundation",
+      [
+        "ADV-B24"
+      ]
+    ],
+    "NDR-119": [
+      "Foundation",
+      [
+        "ADV-B24"
+      ]
+    ],
+    "NDR-120": [
+      "Foundation",
+      [
+        "F120"
+      ]
+    ],
+    "NDR-121": [
+      "Foundation",
+      [
+        "ADV-B22",
+        "ADV-B30"
+      ]
+    ],
+    "NDR-122": [
+      "Foundation",
+      [
+        "F122"
+      ]
+    ],
+    "NDR-123": [
+      "Foundation",
+      [
+        "ADV-B22"
+      ]
+    ],
+    "NDR-124": [
+      "Foundation",
+      [
+        "ADV-B22"
+      ]
+    ],
+    "NDR-125": [
+      "Foundation",
+      [
+        "F125"
+      ]
+    ],
+    "NDR-126": [
+      "Foundation",
+      [
+        "ADV-B28"
+      ]
+    ],
+    "NDR-127": [
+      "Foundation",
+      [
+        "ADV-B24",
+        "ADV-B25",
+        "ADV-B26",
+        "ADV-B29"
+      ]
+    ],
+    "NDR-128": [
+      "Foundation",
+      [
+        "ADV-B23"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+'UIF.C41Staged.chooseRawUnique' depends on axioms: [propext]
+'UIF.C41Staged.exactArchiveDecodingKeepsAllCoordinates' depends on axioms: [propext]
+'UIF.C41Staged.readCellsExactOrdinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UIF.C41Staged.knownStageReadContainsPinnedDomainAndOrderedPositions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41Staged.unknownStageHasNoSequencePayload' depends on axioms: [propext]
+'UIF.C41Staged.anchorChecksExactProjection' depends on axioms: [propext, Quot.sound]
+'UIF.C41Staged.missingOwnerEdgesCannotAttach' depends on axioms: [propext, Classical.choice, Quot.sound]

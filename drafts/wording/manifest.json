@@ -1,0 +1,24 @@
+{
+  "status": "Detached comparison only. No adoption, freeze, acceptance or substitution for the pinned catalogue. Source metadata is inherited.",
+  "base": "/home/user/Documents/UIF-discoveries.oySMnU3M/final/inputs/catalogue.json",
+  "base_sha256": "3c8144460b1c25ca09c83be0b297163541d54be4bb0c718f51184ea3ce70a41c",
+  "comparison_sha256": "b06b51dcda26e7ca0a46f4b05dd2308f9dfe7049b13d378ae4f96ee220fe23b5",
+  "edits": {
+    "/operators/9/contract": [
+      "unknown condition unresolved unless branches equal",
+      "Known Boolean selects branch only; nonknown condition reduces by C31; no equal-branch shortcut."
+    ],
+    "/enumerations/126/binding": [
+      "PolicyRule.decision",
+      "policyDecision result"
+    ],
+    "/enumerations/127/binding": [
+      "PolicyRule.decision",
+      "policyDecision result"
+    ],
+    "/fields/32/meaning": [
+      "derived collection interpretation consistent with sort: list, set or map; absent for noncollection sorts",
+      "derived collection interpretation consistent with sort: list, set, bag or map; absent for noncollection sorts"
+    ]
+  }
+}

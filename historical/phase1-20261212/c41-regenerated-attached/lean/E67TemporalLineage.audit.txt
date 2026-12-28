@@ -1,0 +1,16 @@
+'UIF.E67TemporalLineage.delegationVisibleOfChild' depends on axioms: [propext]
+'UIF.E67TemporalLineage.noPermitBlocks' does not depend on any axioms
+'UIF.E67TemporalLineage.priorPopulationAppendStable' depends on axioms: [propext]
+'UIF.E67TemporalLineage.halfOpenEnd' depends on axioms: [propext]
+'UIF.E67TemporalLineage.watermarkExcludes' does not depend on any axioms
+'UIF.E67TemporalLineage.futureKnowledgeExcludes' depends on axioms: [propext]
+'UIF.E67TemporalLineage.priorIrreflexive' does not depend on any axioms
+'UIF.E67TemporalLineage.priorPopulationEarlier' depends on axioms: [propext]
+'UIF.E67TemporalLineage.ownEffectNotInPriorPopulation' depends on axioms: [propext]
+'UIF.E67TemporalLineage.futureEffectNotInPriorPopulation' depends on axioms: [propext]
+'UIF.E67TemporalLineage.ancestorActions' depends on axioms: [propext]
+'UIF.E67TemporalLineage.ancestorScopes' depends on axioms: [propext]
+'UIF.E67TemporalLineage.ancestorSequence' depends on axioms: [propext]
+'UIF.E67TemporalLineage.priorAncestorStrict' depends on axioms: [propext]
+'UIF.E67TemporalLineage.revokedAncestorBlocks' does not depend on any axioms
+'UIF.E67TemporalLineage.futureRevocationNotEffective' depends on axioms: [propext]

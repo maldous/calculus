@@ -1,0 +1,14 @@
+C25 mathematical check = true
+C50 exact typed current check = true
+independent scoped warrant authority = true
+raw prior GOV001 prospectivity reads derived view = true
+same prior GOV001 input with only its warrant readback emptied = false
+exact requested warrant reference with no attachment = false
+same package reference with different body = false
+same authority ID / scope-body repin still passes C50 = true
+same authority ID / different source grant = false
+same authority ID changed in both source and delivered body = false
+assessment actions but no warrant action = false
+same warrant logical ID with wrong revision = false
+warrant attachment and authority at evidence time 4 = true
+legacy GOV001 qualification at time 4 with stale verifier = false

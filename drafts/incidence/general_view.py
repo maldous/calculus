@@ -1,0 +1,111 @@
+"""New trial journal and exact projected commitment inputs for the general schema variant."""
+from incidence import cat,fields,root
+from collections import defaultdict,Counter
+import json,hashlib,sys,copy,csv,io
+here=root/'drafts/incidence'
+raw=(here/'general.json').read_bytes()
+assert hashlib.sha256(raw).hexdigest()=='ca3dbeb04d8991121aee6a58b11a042f3d6dfaa00f09be0a3e4dbe4299058424'
+w=json.loads(raw)
+def enc(x):return json.dumps(x,sort_keys=True,separators=(',',':'),ensure_ascii=True).encode()
+def fp(x):return ['SHA-256',list(hashlib.sha256(enc(x)).digest())]
+def ref(x):return [0,*x,1]
+def rec(k,i):return ref((k,i))
+types={x['name'] for x in cat['families']}-{'Envelope','Revision'}
+counts=dict.fromkeys(types,1)
+for group,n in [('AdmissionClaim ClaimCoverage ControlCoverage CriterionCoverage Criterion Obligation OriginBinding',104),('Control CriterionSpecification Requirement',52),('Authority Instance RoleBinding RoleDefinition Scope State',2),('Package',8),('Principal',3),('Schema',96),('Term TypeDefinition',98),('BaselineMember',909)]:
+ for k in group.split():counts[k]=n
+late='Completeness Rule CoverageAttestation ClaimCoverage CriterionCoverage ControlCoverage Acceptance'.split()
+order=sorted(((k,i) for k,n in counts.items() for i in range(n)),key=lambda x:(1+late.index(x[0]) if x[0] in late else 0,x))
+cut=order.index(('Completeness',0))
+clock={x:[i,int(i>=cut)] for i,x in enumerate(order,1)}
+assert len(order)==2181 and cut==1865
+visible={x for x,(s,t) in clock.items() if s<=cut and t<=1}
+assert visible=={x for x in order if x[0] not in late}
+def build(t):
+ objs=list(map(tuple,t['orderedObjects']))
+ assert len(objs)==len(set(objs)) and set(objs)==set(order)
+ members=list(map(tuple,t['orderedMembers']))
+ assert len(members)==len(set(members))==909 and set(members)<=visible
+ assert all(x[0] not in ('Baseline','BaselineMember') for x in members)
+ edge=defaultdict(lambda:defaultdict(list))
+ for k,l in (t['fixedEdges']|t['dynamicEdges']).items():
+  r=fields[k]
+  for item in l:
+   i=item[0];s=r['record']
+   x=objs[i] if s in ('Envelope','Revision') else (s,i)
+   target,j=(item[1],item[2]) if len(item)==3 else (r['target'].split('/')[0],item[1])
+   y=objs[j] if target=='Revision' else (target,j)
+   assert x in clock and y in clock and (x not in visible or y in visible)
+   edge[x][k].append(ref(y))
+ body={}
+ for x in order:
+  k,i=x
+  fs={name:sorted(v) for name,v in edge[x].items() if not name.startswith(('Envelope.','Revision.'))}
+  if k=='Schema' and t['schemaKinds'][i] is not None:fs['Schema.recordKind']=t['schemaKinds'][i]
+  if k=='AdmissionClaim':fs['AdmissionClaim.subjectKey']=t['claimKeys'][i]
+  if k=='ControlCoverage':fs['ControlCoverage.subjectKey']=t['controlKeys'][i]
+  if k=='AdmissionProfile':fs['AdmissionProfile.requiredSubjects']=sorted(sum(t['requiredSubjects'].values(),[]),key=enc)
+  body[x]=fs
+ assert set(edge['Baseline',0]['Baseline.packages'][i][2] for i in range(8))==set(range(8))
+ trial=['general-schema-v1','5536de6da12f7cb0d86d8ce1dbf2e33ea11dd3e0',t['packageLabels'],t['requirementEditions']]
+ profile=['population-v1',trial,['indices',0,51],['Instance',0,1],body['AdmissionProfile',0]['AdmissionProfile.requiredSubjects'],[[ref(x),body[x]] for x in sorted(members) if x[0] in ('AdmissionClaim','Control','CriterionSpecification','Requirement')]]
+ body['AdmissionProfile',0]['AdmissionProfile.populationManifest']=fp(profile)
+ def payload(x):return fp(['partial-body-v1',ref(x),body[x]])
+ selected=[]
+ for i,x in enumerate(members):
+  m=body['BaselineMember',i]
+  assert m['BaselineMember.revision']==[ref(x)] and m['BaselineMember.baseline']==[rec('Baseline',0)] and m['BaselineMember.partition']==[rec('Scope',0)]
+  selected.append([rec('Scope',0),ref(x),payload(x)])
+ selection=['selection-v1',trial,sorted(body['Baseline',0]['Baseline.packages']),sorted(selected)]
+ body['Baseline',0]['Baseline.selectionDigest']=fp(selection)
+ def row(x):
+  k,i=x;seq,time=clock[x];d=payload(x)
+  env={name:sorted(v) for name,v in edge[x].items() if name.startswith('Envelope.')}
+  env.update(logicalId=i,revisionId=1,kind=k,recordedAt=time,journal='J-general',recordedSequence=seq,payloadDigest=d)
+  desc={name:sorted(v) for name,v in edge[x].items() if name.startswith('Revision.')}
+  desc.update(subjectId=i,edition=1,kind=k,digest=d)
+  return [ref(x),env,desc,body[x]]
+ rows=[row(x) for x in order]
+ overlay=['overlay-v1',trial,'J-general',cut,1,0,rows[:cut]]
+ return dict(profile=profile,selection=selection,overlay=overlay,overlayDigest=fp(overlay),later=rows[cut:])
+out=build(w)
+assert len(out['later'])==316
+def check_change(t,keys):
+ b=build(t)
+ assert {k for k in b if enc(out[k])!=enc(b[k])}==set(keys)
+a=copy.deepcopy(w)
+for l in (a['fixedEdges']|a['dynamicEdges']).values():l.reverse()
+check_change(a,[])
+a=copy.deepcopy(w);a['controlKeys'][0]=a['controlKeys'][1]
+check_change(a,['later'])
+a=copy.deepcopy(w);a['claimKeys'][0]=a['claimKeys'][1]
+check_change(a,['profile','selection','overlay','overlayDigest'])
+a=copy.deepcopy(w);a['schemaKinds'][95]='Acceptance'
+check_change(a,['selection','overlay','overlayDigest'])
+a=copy.deepcopy(w);a['fixedEdges']['BaselineMember.partition'][17][1]=1
+try:build(a)
+except AssertionError:pass
+else:raise AssertionError('partition')
+buf=io.StringIO();writer=csv.writer(buf,lineterminator='\n')
+writer.writerow(['field','target','multiplicity','anchors','represented','required_without_value','scope'])
+tot=Counter()
+for f in cat['fields']:
+ k=f['record'];name=f['field'];key=k+'.'+name
+ rows=out['overlay'][-1]+out['later']
+ if k in ('Envelope','Revision'):
+  idx=1 if k=='Envelope' else 2
+  supplied=sum(name in r[idx] or key in r[idx] for r in rows)
+ else:supplied=sum(r[0][1]==k and key in r[3] for r in rows)
+ n=w['sizes'][k];gap=(n-supplied) if f['forward'].startswith('1') else 0
+ scope='edge' if key in fields else 'projected digest' if f['target']=='Digest' and supplied else 'value'
+ assert 0<=supplied<=n
+ if key in fields:assert not gap
+ tot['anchors']+=n;tot['represented']+=supplied;tot['missing']+=gap;tot['incomplete_fields']+=int(gap>0)
+ writer.writerow([key,f['target'],f['forward'],n,supplied,gap,scope])
+for name,data in [('general-overlay.json',enc(out)+b'\n'),('general-fields.csv',buf.getvalue().encode())]:
+ path=here/name
+ if sys.argv[1:]==['emit']:
+  with path.open('xb') as f:f.write(data)
+ assert path.read_bytes()==data
+ print(name,len(data),hashlib.sha256(data).hexdigest())
+print(tot)

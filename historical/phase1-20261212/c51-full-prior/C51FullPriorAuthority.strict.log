@@ -1,0 +1,5 @@
+'UIF.C51FullPriorAuthority.pinsPreventRetaggedDecision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UIF.C51FullPriorAuthority.oldGateUsesItsOwnStrictPrior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UIF.C51FullPriorAuthority.successHasExactPriorDecision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UIF.C51FullPriorAuthority.wrongObservedCutCannotUseApproval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UIF.C51FullPriorAuthority.unheldDecisionCannotUseApproval' depends on axioms: [propext, Classical.choice, Quot.sound]

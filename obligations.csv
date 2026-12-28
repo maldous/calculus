@@ -1,0 +1,258 @@
+ID,Phase,Stage,Meaning,Scope or contracts,Next test
+NDR-001,0,optional,Accountable organisation identity,Optional,['F001']
+NDR-002,0,optional,"Units, departments, teams and functions",Optional,['F002']
+NDR-003,0,1.10,Arbitrary hierarchy and overlapping scopes,Foundation,['F003']
+NDR-004,0,optional,Optional seven historical functions,Optional,"['ADV-B29', 'ADV-B30']"
+NDR-005,0,optional,Function independent of performer,Optional,['F005']
+NDR-006,0,optional,Contextual architect/designer/builder/changer/worker/supporter roles,Optional,['ADV-B25']
+NDR-007,0,1.10,Multiple compatible roles over time,Foundation,['ADV-B01']
+NDR-008,0,1.10,"Principal, unit, role and assignment distinct",Foundation,['ADV-B01']
+NDR-009,0,optional,Internal and external participants uniformly where appropriate,Optional,['F009']
+NDR-010,0,1.10,Recursive function and responsibility composition,Foundation,['F010']
+NDR-011,0,optional,Products including composition,Optional,['F011']
+NDR-012,0,optional,Product feature distinct from data attribute,Optional,['F012']
+NDR-013,0,1.10,Product-feature composition applicable to exact revisions,Foundation,['F013']
+NDR-014,0,optional,Supplier as contextual role,Optional,['F014']
+NDR-015,0,optional,Customer and user as distinct contextual roles,Optional,['F015']
+NDR-016,0,optional,Supply relationships,Optional,['ADV-B02']
+NDR-017,0,optional,"Services, provider, consumer, capability and outcome",Optional,['F017']
+NDR-018,0,1.10,Service obligations and measurable commitments,Foundation,['F018']
+NDR-019,0,1.10,Business dependencies beyond artifacts,Foundation,['F019']
+NDR-020,0,1.10,Historical company-product-feature-supplier-resource-process-service-user-customer proposition,Foundation,['F020']
+NDR-021,0,optional,Participant as customer and supplier in different relations,Optional,['F021']
+NDR-022,0,1.10,Requirements between participants,Foundation,['F022']
+NDR-023,0,1.10,Delivery commitments responding to requirements,Foundation,['F023']
+NDR-024,0,1.10,Competent receiving acceptance,Foundation,['F024']
+NDR-025,0,1.10,Responsibility across subcontracting,Foundation,['F025']
+NDR-026,0,optional,Service composition across suppliers,Optional,['F026']
+NDR-027,0,1.10,Alternatives and capability substitution preserving outcomes,Foundation,['ADV-B15']
+NDR-028,0,1.10,"Feedback creates observations, gaps and requirements",Foundation,['F028']
+NDR-029,0,1.10,Recursive organisation without circular authority or justification,Foundation,['ADV-B03']
+NDR-030,0,1.10,Separate dependency cycles by semantic kind,Foundation,['ADV-B03']
+NDR-031,0,optional,General business/engineering decision,Optional,['F031']
+NDR-032,0,1.10,Motivating objectives and requirements,Foundation,['F032']
+NDR-033,0,optional,Multiple alternatives,Optional,['F033']
+NDR-034,0,1.10,Independent complete alternative population,Foundation,"['ADV-B05', 'ADV-B27']"
+NDR-035,0,1.10,"Selection criteria, constraints and policies",Foundation,['F035']
+NDR-036,0,1.10,Evidence for and against alternatives,Foundation,['ADV-B05']
+NDR-037,0,optional,Selected/rejected/deferred/unresolved alternatives,Optional,['F037']
+NDR-038,0,optional,"Decision rationale, assumptions and limitations",Optional,['F038']
+NDR-039,0,1.10,Competent decision authority and accountability,Foundation,"['ADV-B02', 'ADV-B04', 'ADV-B27']"
+NDR-040,0,1.10,"Decision scope, baseline, context and validity",Foundation,['ADV-B16']
+NDR-041,0,1.10,Supersession/withdrawal without rewriting decisions,Foundation,"['ADV-B04', 'ADV-B17']"
+NDR-042,0,1.10,Instructions and obligations derived from decisions,Foundation,['F042']
+NDR-043,0,1.10,Authorisation distinct from technical/commercial suitability,Foundation,['F043']
+NDR-044,0,1.10,Justified decisions with uncertainty and conflict,Foundation,['ADV-B05']
+NDR-045,0,1.10,Unsupported decision cannot imply truth or acceptance,Foundation,['F045']
+NDR-046,0,optional,Governed instruction,Optional,['ADV-B06']
+NDR-047,0,1.10,"Instruction issuer, recipient and authority",Foundation,['F047']
+NDR-048,0,1.10,Instruction origin decision/requirement/obligation,Foundation,['ADV-B06']
+NDR-049,0,1.10,"Instruction subject, outcome and applicability",Foundation,['F049']
+NDR-050,0,1.10,"Prerequisites, constraints and capabilities",Foundation,['F050']
+NDR-051,0,1.10,Measurable completion and acceptance,Foundation,['F051']
+NDR-052,0,optional,"Receipt, acknowledgement and acceptance of instruction",Optional,['F052']
+NDR-053,0,optional,Responsibility/accountability transfer,Optional,['ADV-B07']
+NDR-054,0,1.10,Responsibility distinct from authority delegation,Foundation,['ADV-B07']
+NDR-055,0,optional,Reject/defer/cancel/supersede instructions,Optional,['F055']
+NDR-056,0,1.10,Instruction decomposition,Foundation,['F056']
+NDR-057,0,1.10,Decision-instruction-execution-outcome trace,Foundation,['ADV-B08']
+NDR-058,0,1.10,Completion not automatic satisfaction,Foundation,['ADV-B08']
+NDR-059,0,1.10,Desired capability or requirement,Foundation,['F059']
+NDR-060,0,1.10,Available candidate capabilities,Foundation,['ADV-B10']
+NDR-061,0,1.10,Independently selected required outcomes,Foundation,['ADV-B11']
+NDR-062,0,optional,Capability satisfaction relation,Optional,['F062']
+NDR-063,0,optional,Full/partial/zero functional coverage distinct from assurance,Optional,['ADV-B09']
+NDR-064,0,1.10,Unknown/incomplete/conflict/inapplicable distinct from zero,Foundation,"['ADV-B10', 'ADV-B11']"
+NDR-065,0,optional,Selection/reuse of existing capabilities,Optional,['ADV-B16']
+NDR-066,0,1.10,Capabilities jointly satisfy outcomes,Foundation,"['ADV-B12', 'ADV-B13']"
+NDR-067,0,1.10,Overlap without double-counting,Foundation,['ADV-B12']
+NDR-068,0,1.10,Incompatibility of capabilities,Foundation,['ADV-B13']
+NDR-069,0,optional,Derive residual unmet requirements,Optional,['ADV-B14']
+NDR-070,0,optional,Acquisition/substitution/development/retirement alternatives,Optional,['ADV-B15']
+NDR-071,0,1.10,"Trace requirement, reuse and new work",Foundation,['ADV-B14']
+NDR-072,0,1.10,Evidence/warrants for capability satisfaction,Foundation,['ADV-B27']
+NDR-073,0,1.10,Distinguish functional/implementation/criterion/control/evidence coverage,Foundation,['F073']
+NDR-074,0,1.10,Partial functional coverage cannot imply complete satisfaction,Foundation,['ADV-B09']
+NDR-075,0,optional,Business processes composed of governed transformations,Optional,['F075']
+NDR-076,0,1.10,Process inputs/outputs/participants/roles,Foundation,['F076']
+NDR-077,0,1.10,Process prerequisites/dependencies,Foundation,['F077']
+NDR-078,0,optional,Sequential/conditional/concurrent/iterative process structures,Optional,['F078']
+NDR-079,0,1.10,Alternative paths and exceptions,Foundation,['F079']
+NDR-080,0,1.10,Independent lifecycle dimensions,Foundation,['F080']
+NDR-081,0,1.10,Process invariants/pre/postconditions,Foundation,['F081']
+NDR-082,0,optional,Work packages of related obligations,Optional,['F082']
+NDR-083,0,1.10,Work assignment/reassignment,Foundation,['F083']
+NDR-084,0,optional,Schedule/milestones/temporal commitments,Optional,['F084']
+NDR-085,0,optional,Partial completion/blocked/cancelled work,Optional,['F085']
+NDR-086,0,1.10,Completion/effect/satisfaction/closure distinct,Foundation,['ADV-B08']
+NDR-087,0,1.10,Corrective/compensating work,Foundation,['F087']
+NDR-088,0,1.10,Governed changes to products/resources/processes/services,Foundation,['F088']
+NDR-089,0,optional,Budget/funding allocation/financial constraints,Optional,['F089']
+NDR-090,0,optional,Scoped funding codes/cost centres,Optional,['F090']
+NDR-091,0,optional,Currency and valuation context,Optional,['ADV-B20']
+NDR-092,0,optional,Estimated/committed/observed expenditure,Optional,['F092']
+NDR-093,0,1.10,Resource capacity/allocation,Foundation,['ADV-B21']
+NDR-094,0,optional,Staff effort/estimated and actual hours,Optional,['ADV-B20']
+NDR-095,0,optional,Elapsed duration distinct from person-effort,Optional,['ADV-B20']
+NDR-096,0,1.10,Consumption distinct from availability,Foundation,['ADV-B21']
+NDR-097,0,optional,Commercial commitments/contractual obligations,Optional,['F097']
+NDR-098,0,optional,Procurement requests/orders/supplier commitments,Optional,['F098']
+NDR-099,0,optional,Business value/benefits/measurable outcomes,Optional,['F099']
+NDR-100,0,1.10,Evaluate alternatives by cost/effort/time/risk/benefit,Foundation,['F100']
+NDR-101,0,1.10,Financial versus technical authorisation,Foundation,['ADV-B19']
+NDR-102,0,1.10,Financial/operational accountability and evidence,Foundation,['F102']
+NDR-103,0,1.10,Authority at every organisational layer,Foundation,['ADV-B02']
+NDR-104,0,1.10,Governance across functions,Foundation,['F104']
+NDR-105,0,1.10,Layer-specific and cross-layer controls/obligations,Foundation,['F105']
+NDR-106,0,1.10,Criteria/assessment/evidence per requirement at every layer,Foundation,['F106']
+NDR-107,0,1.10,Required role independence,Foundation,['F107']
+NDR-108,0,1.10,Qualified subordinate-to-parent warrant,Foundation,['F108']
+NDR-109,0,1.10,Local acceptance not enterprise acceptance,Foundation,['ADV-B18']
+NDR-110,0,1.10,Provenance/integrity across handovers,Foundation,['F110']
+NDR-111,0,1.10,Temporal/revocation/supersession for organisational relations,Foundation,['ADV-B17']
+NDR-112,0,1.10,Observer disclosure of existence/identity/relations/decisions/evidence/outcomes,Foundation,['ADV-B23']
+NDR-113,0,1.10,Composition cannot weaken authority/evidence/assurance,Foundation,['ADV-B25']
+NDR-114,0,1.10,Conflict/exception/escalation distinct from success,Foundation,['F114']
+NDR-115,0,optional,Human-facing organisational vocabulary,Optional,['F115']
+NDR-116,0,1.10,Canonical familiar-to-formal mapping,Foundation,['ADV-B28']
+NDR-117,0,1.10,Synonyms/contextual meanings/distinct concepts,Foundation,['F117']
+NDR-118,0,1.10,Preserve identity/meaning across vocabulary,Foundation,['ADV-B24']
+NDR-119,0,1.10,Diagrams as qualified formal projections,Foundation,['ADV-B24']
+NDR-120,0,1.10,Illustration distinct from normative specification and authority,Foundation,['F120']
+NDR-121,0,1.10,Detailed and executive views of same semantics,Foundation,"['ADV-B22', 'ADV-B30']"
+NDR-122,0,1.10,Explicit omissions and abstraction boundaries,Foundation,['F122']
+NDR-123,0,1.10,Preserve material distinctions/relationships/qualifications,Foundation,['ADV-B22']
+NDR-124,0,1.10,Summary cannot overstate satisfaction/authority/assurance,Foundation,['ADV-B22']
+NDR-125,0,1.10,Human concept to definition/contracts traceability,Foundation,['F125']
+NDR-126,0,1.10,Standards projections without redefining business meaning,Foundation,['ADV-B28']
+NDR-127,0,1.10,Formal and implementation semantic correspondence,Foundation,"['ADV-B24', 'ADV-B25', 'ADV-B26', 'ADV-B29']"
+NDR-128,0,1.10,Observer-specific human and machine disclosure,Foundation,['ADV-B23']
+SEM-001,0→1,2.2,"Every record revision has stable logical identity, exact edition and declaring namespace; locators never substitute for identity.",C01 C02 C21 C23 C26 C32 C34 C41 C49,Two distinct revisions of the same logical subject must not collapse; one logical identity cannot be independently assigned two meanings.
+SEM-002,0→1,2.2,"Feature domains, applicability and both bounds are expressible; reference values identify their exact permitted type.",C03 C04 C05 C21 C27 C28 C29 C31 C32 C35 C36 C41 C43 C46,"An absent mandatory attribute or out-of-domain value is rejected, not coerced."
+SEM-003,0→1,2.2,"Relation identity, role identity, participant type and order are preserved jointly.",C05 C06 C20 C21 C26 C28,Distinct populations of ternary relations must remain distinguishable even if all three labelled pair projections are identical.
+SEM-004,0→1,2.2,"Definition, assertion and observation are separately typed; provenance and contextual pinning prevent conflation.",C01 C06 C15 C26 C30 C39,A claim about a subject cannot by itself redefine the subject or constitute a measured observation.
+SEM-005,0→1,2.2,"Absence, unknown, false, conflict, invalidity and inapplicability remain distinct; only supported and uncontradicted truth can qualify.",C03 C18 C27 C28 C29 C30 C31 C39 C40 C41 C48,No evidence does not become false; conflicting support does not qualify.
+SEM-006,0→1,2.2,Package imports pin exact editions and compatibility/extension boundaries are explicit.,C01 C14 C16 C27,An extension may not change a prior term's meaning without qualified migration.
+SEM-007,0→1,2.2,"Inputs, interpretation and package editions can be pinned; deterministic compilation requires same canonical output for equivalent inputs.",C01 C02 C12 C27,Equivalent input permutations must not change canonical identity; differing pinned inputs must be distinguished.
+SEM-008,0→1,2.2,"Rules have typed interpretation, finite input/completeness scope, stratum and budget; inference is not mutation.",C08 C18 C29 C30 C31 C40 C48,An incomplete dataset cannot justify negation by absence; cyclic unsupported conclusions must not qualify.
+SEM-009,0→1,2.2,"Completeness is a scoped, time-bound attestation with explicit coverage and evidence.",C08 C17 C24 C30 C40 C44 C47 C48 C50,Omitting a known conflicting assessment cannot turn a closed population into a pass.
+SEM-010,0→1,2.2,Exact revision membership and context survive later changes or retirement.,C02 C15 C20 C24 C28 C34 C36 C38 C44 C50,A historical reference cannot resolve silently to the latest revision.
+MUT-001,0→1,2.2,"A transformation declares subject type, source, target, action and intended effect independently of a particular execution.",C08 C10 ,An undefined transformation cannot authorise a write.
+MUT-002,0→1,2.2,"Preconditions, invariants and outcomes are explicit; state dimension membership constrains transitions.",C07 C10 C19 C23,A transition to a state in another dimension or a change violating an invariant cannot commit.
+MUT-003,0→1,2.2,"After bootstrap an admission must bind prior authority, exact profile, independent assessor and trust root; seed scope is bounded.",C08 C13 C17 C38 C47,A candidate grant or broadening of a seed grant cannot confer admission authority.
+MUT-004,0→1,2.2,"Mutation has expected baseline, protected read sets/predicates, write intent, fencing and exact authority.",C10 C11 C33 C42,Concurrent stale or unauthorised write sets cannot both be admitted where they conflict.
+MUT-005,0→1,2.2,"Receipt identifies attempt, commit disposition, before/after baseline, admitted revisions and detached integrity.",C02 C10 C33 C42,A rejected or unsettled operation cannot manufacture a successful commit receipt.
+MUT-006,0→1,2.2,Semantic commitment and external effect outcome are distinct and independently recorded.,C10 C33,An unknown external effect cannot be equated with a successful semantic commit.
+MUT-007,0→1,2.2,"Recovery retains original operation/attempt, bounded retry policy, compensation link and known accepted baseline.",C10 C13 C42,Uncertain effect cannot be retried as if absent; compensation does not erase original outcome.
+MUT-008,0→1,2.2,"No candidate chooses its own profile, trust root or authority; bootstrap exception is fixed outside the candidate.",C13 C17 ,Candidate-selected profile or delegated bootstrap authority is rejected.
+WR-001,0→1,2.2,"A reconstruction pins baseline, environment profile, entrypoint and complete input set.",C12 C13 ,A required tool or configuration absent from the closed input set blocks acceptance.
+WR-002,0→1,2.2,Transitive mandatory artifact dependencies must be covered without undeclared deployed state.,C12 ,A hidden pre-existing deployment dependency cannot count as a complete bootstrap.
+WR-003,0→1,2.2,Artifacts have immutable digest and exact dependency references; locators are not authority.,C02 C12 C20 ,Changed content at same locator is not the same pinned artifact.
+WR-004,0→1,2.2,Environment and scope have explicit isolation and applicable cross-scope access contracts.,C04 C12 C20 ,Scope overlap or containment alone does not permit access.
+WR-005,0→1,2.2,Data policies and authority express approved data use without storing raw secret values.,C08 C12 ,A synthetic environment cannot be qualified with disallowed production data or secret contents.
+WR-006,0→1,2.2,Adapter capabilities and implementation mappings are explicit and provider-neutral.,C12 C16 ,A second conforming implementation must not require redefining the kernel.
+WR-007,0→1,2.2,"Fidelity requires exact profile, preserved properties, deviations and applicable evidence.",C09 C12 C17 ,A label or integrity alone cannot qualify fidelity.
+WR-008,0→1,2.2,Lease and capacity contract allows finite allocation and teardown without assuming a permanent worker.,C11 C12 ,Overlapping allocations beyond capacity or unbounded resource retention do not qualify.
+WR-009,0→1,2.2,Teardown and historical retention are independently represented; evidence remains exact and verifiable.,C09 C12 C20 ,Deleting an artifact must not silently leave a retained reference unresolved.
+WR-010,0→1,2.2,"UIF's own baseline can be the subject of reconstruction, acceptance and recovery without prior deployment.",C02 C12 C13 ,A candidate cannot rely on its own unadmitted execution authority to bootstrap itself.
+DEL-001,0→1,2.2,"A derived obligation retains typed origin, target, baseline and stable key.",C08 C09 C14 ,Duplicate or untraceable work cannot satisfy distinct normative obligations.
+DEL-002,0→1,2.2,"Criteria are typed predicates, owned by obligation and optionally exact reusable specification; procedure and applicability pinned.",C09 C17 C22 C37 C45,A missing or incorrectly instantiated mandatory criterion prevents qualification.
+DEL-003,0→1,2.2,Stable external projection key is scoped by exact target system and source revision; external ID may be initially absent.,C14 ,Two unrelated sources cannot resolve to one external work identity by collision.
+DEL-004,0→1,2.2,Logical operation idempotency and projection uniqueness retain input identity.,C10 C14 C33 C42,"Same operation key with changed input is a conflict, not replay success."
+DEL-005,0→1,2.2,"Evidence reuse requires exact applicable context, baseline, criterion, time, integrity and qualified determination.",C09 C17 C18 C24 C50,A stale or conflicting result cannot be credited merely because its work item is closed.
+DEL-006,0→1,2.2,Delivery baseline selects exact source editions and artifacts independently of mutable branch names.,C02 C12 C14 ,Branch head movement cannot change the subject of previous qualification.
+DEL-007,0→1,2.2,"Promotion is a new exact candidate admission under trusted prior authority, except the initial seed case.",C13 C17 ,Successful work without valid admission cannot promote candidate authority.
+DEL-008,0→1,2.2,"Execution harness has declared capability, transformation, logical operation and observation contracts; no provider grants inherent authority.",C10 C12 C16 ,A harness capability does not grant permission to mutate or publish.
+GOV-001,0→1,2.2,"Assurance controls, requirements, specifications and admission claims are first-class typed subjects.",C09 C16 C17 C22 C45,An applicable control cannot be omitted because no evidence was submitted.
+GOV-002,0→1,2.2,Control-origin relationship preserves traceable obligations and qualification specifications.,C09 C17 C22 C37 C45,An unrelated criterion cannot substitute for a control's required condition.
+GOV-003,0→1,2.2,"Evidence has provenance, executor, exact baseline, digest, validity and independent verification.",C02 C09 C15 C25 C37 C46 C49,An artifact signature alone does not prove the evidence fits the required claim.
+GOV-004,0→1,2.2,"Admission requires independently fixed claims, nonempty applicable criteria, effective assessments, justified warrant and complete coverage.",C09 C13 C17 C18 C22 C24 C25 C29 C36 C37 C39 C45 C46 C47 C50,"Missing, expired, conflicting or circular support cannot qualify."
+GOV-005,0→1,2.2,Migration or changed baseline requires applicability review and requalification of affected criteria; old evidence retained.,C09 C14 C15 C18 C24 C50,A new baseline cannot silently inherit evidence qualified only for an old baseline.
+GOV-006,0→1,2.2,"Isolated qualification replica has explicit isolation, scoped authority and fidelity preservation/deviation conditions.",C08 C12 ,An isolated replica with inadequate representation or absent authority cannot qualify.
+GOV-007,0→1,2.2,"Non-applicability and exception are distinct; exclusion needs evidence and authority, residual failure remains recorded.",C09 C17 C18 C22 C45,Applicable failure cannot be relabelled non-applicable to make an admission pass.
+GOV-008,0→1,2.2,Governance artifacts are subject to the same baseline and acceptance mechanism as other realisations.,C13 C16 C17 ,A governance package cannot approve itself merely because it defines an admission policy.
+OPS-001,0→1,2.2,"Observations pin measured property, subject, observer, context, time and baseline; independence can be required.",C09 C15 C26 C39 C49,A desired state or inferred claim cannot replace an independently required observation.
+OPS-002,0→1,2.2,"A gap distinguishes missing information, drift and missing capability and ties them to expected predicates and observations.",C07 C12 C15 C16 ,Unknown observed state cannot be classified as established drift or missing capability.
+OPS-003,0→1,2.2,Remediation is an authorised transformation responding to a scoped obligation and bounded by conditions.,C08 C10 C20 ,An out-of-scope change cannot be admitted even when the outcome is desirable.
+OPS-004,0→1,2.2,"Exceptions have explicit subject, authority, rationale and validity; closure does not erase noncompliance.",C09 C15 C17 ,Expired or out-of-scope exception cannot stand in for a valid pass.
+OPS-005,0→1,2.2,"Trust anchor is independently selected and recovery pins accepted baseline, manifest and qualification criteria.",C02 C13 ,Restoration from corrupted or unqualified inputs must not establish trusted authority.
+OPS-006,0→1,2.2,"Provider/adapter capability explicitly declares input/output and conditions, with implementation binding and mapped properties.",C12 C16 ,A provider that cannot preserve required properties cannot be considered interchangeable.
+OPS-007,0→1,2.2,"Delegation pins parent and child grant, actor, validity, subset restrictions and revocation.",C08 C13 C20 C38 C47,A nondelegable or revoked grant cannot authorise a derived grant.
+OPS-008,0→1,2.2,"Resource policies can express capacity and lifetime, with explicit units and scoped lease quantities; economic budgets require explicit value domain and contract.",C03 C11 C12 ,"Overcapacity or expired lifetime must fail; cost budget needs a qualified measurement and constraint, not a provider label."
+P0-DISC-001,0→1,1.8,": Observer-scoped disclosure
+
+**Phase 0 requirement, approved 12 December 2026.** UIF must distinguish what is true internally from what each observer is authorised to learn for the action and scope in question. Across human and machine views, information that the observer is not authorised to learn must not change what they can observe or infer. This includes existence, identity, content, status, counts, provenance, relationships, metadata and derived results. An unknown, missing, conflicting or incomplete permission does not authorise release. A withheld result is not evidence of absence.
+
+A specifically and independently authorised release may reveal the exact fact or aggregate covered by that permission. It does not by itself release underlying records, identities, unrelated metadata or other results. The combined visible outputs still must not disclose additional withheld facts.
+
+**Business checks:** With no relevant release permission, adding a confidential record must not change the observer's visible count, status or result. If the exact count is authorised, the count may change, but the record's identity and other unauthorised details must remain withheld. See [cases D01–D03](scope-review.md#phase-0-scope-review-distinctions-uif-must-preserve).
+
+**Phase 1 handoff:** Formalise and prove the observation boundary, exact authorised releases, and preservation across derived results and human and machine views under C51. The organisational links are NDR-112 and NDR-128. Proof status: open. This requirement selects no schema, language or runtime mechanism and makes no claim about implementation channels.", C51,Prove approved meaning and reject falsifier
+P0-R01,0→1,1.10,One worker must satisfy staffing and reference rules.,C06,"Qualify the independent role roster, admitted subtype edges and registry at the cut."
+P0-R02,0→1,1.10,An approval may require several competent officers.,C38 C47,Verify trusted seat and officer records for each specification. Check distinct people only where required.
+P0-R03,0→1,1.10,Preserve an uncertain approval.,C38 C47,Retain the adopted native uncertain-policy semantics through any required translation.
+P0-R04,0→1,1.10,Never certify health or completion prematurely.,C39,Validate the certified lifecycle facts and their correspondence to the applicable completion population.
+P0-R05,0→1,1.10,Retain material objections when weighing a claim.,C17 C25,Qualify the selected sign-specific sufficiency rules and held population. A receipt alone no longer qualifies an active specification.
+P0-R06,0→1,1.10,"Preserve repeated participation, order and role correlation.",C05 C06 C26,Fix which roles count tuples or occurrences and verify source completeness for their scope.
+P0-R07,0→1,1.10,Admit mutually referring declarations atomically without circular support.,C20 C33 C36,Cover remaining applicable body and import forms using a qualified declaration registry.
+P0-R08,0→1,1.10,Reproduce approvals after a later correction.,C44,Qualify both prefix custodians where used. Replay the pinned original approval and its separate revised cut.
+P0-R09,0→1,1.10,Preserve conflict during inference.,C18 C40 C48,Check the ground translation and completeness from the approved rule and atom inventory.
+P0-R10,0→1,1.8,Release only agreed observations.,C51,Verify the source binding of the approved outcome text and authorised total with R508. No new disclosure channel is assumed.
+P0-R11,0→1,1.10,Integrate claims without empty common worlds.,C09 C17 C25,"Supply the specific semantic leaf proofs, external assumptions and local rule implications for outstanding parent meanings."
+P0-R12,0→1,1.10,Preserve the status and evaluation of an unresolved conditional.,C31,Confirm the proposed C31 alignment. The detailed signature governs this replay.
+R317,1,2.2,Joint formal qualification,C01–C40,Apply the ranked lifting theorem to each outstanding parent on the complete C01–C40 interpretation.
+R411,1,3.2,Complete static theory and warranted projections,Full RC4.2,Complete remaining observation mappings in both directions for the exact C01–C51 target.
+R506,1,1.6,Policy effect declarations,C38 C47,Confirm both declaration binding edits for the candidate. Computed outcomes remain distinct.
+R507,1,1.5,Collection meaning,C27 C28 C41,Confirm field 32 wording and the selected semantic element equality.
+R508,1,1.8,Exact disclosure carrier and trust binding,C51,"Check the authorised outcome text and summary binding against actual inputs. Qualify the independently fixed domains, feasibility, grants and permitted-information relation."
+C01,1,2.1,Identity and package, ,"Independent completeness of package membership, all import forms and historical alias migration."
+C02,1,2.1,Bootstrap and digest, ,"This homogeneous declaration model uses exact structural payloads and a single unchanged profile population. General envelope exemptions, dependencies on historical selections and changed profiles remain open."
+C03,1,2.1,Typed values, ,"One pressure family. The full domain registry, enum alternatives and binding to every ReferenceContract remain open."
+C04,1,2.1,Reference/ownership, ,"Derive the ownership union from all fixed fields and dynamic reference contracts. Extend across modes, scope crossings and every temporal segment."
+C05,1,2.1,Cardinality, ,"Independent all-segment target selection, alternate grouping and logical counting policies, and authorised migration."
+C06,1,2.1,Relations and propositions, ,"Complete signature and qualifier typing, special nullable positions and assertion semantics outside this profile."
+C07,1,2.1,State, ,The applicable key roster is external. Arbitrary interval partitioning and nonobserved views remain open.
+C08,1,2.1,Rules and authority, ,"Grounding, explicit variable domains, expression type checking and evidence for negative closure are prerequisites to the inference layer."
+C09,1,2.1,Evidence, ,Effective assessments and governing source completeness are assumed by the inherited record model. No general C24 history normalisation is proved here.
+C10,1,2.1,Operations, ,One new admission slot and the underlying mutation attempt are checked together. Arbitrary histories of interleaved retries and their receipt reconciliation remain open.
+C11,1,2.1,Allocation, ,One complete held domain and snapshot of effective statuses per application. Establish authority over that history and compatibility of other units. Expiry has no destructive transition here.
+C12,1,2.1,Realisation, ,The dependency register and declared adapter class are inputs. Broader provider and fidelity profiles and proof that the selected dependency inventory covers every applicable source remain open.
+C13,1,2.1,Recursive acceptance, ,"The model uses the same grant for all initial powers and one profile. External trust, general chains of narrower grants and complete reconciliation across outstanding effects remain open."
+C14,1,2.1,Projection/migration, ,The case accepts established lossless migrations. Acceptance with declared material loss and the history across reallocations remain open.
+C15,1,2.1,Temporal, ,"The assessment dimension is modeled here. Occurrence, commit and admission clocks and other dimensions need separate bindings."
+C16,1,2.1,Minimality, ,"The syntax restricts extensions to type, feature, relation and constraint forms. Full semantic checking of their contents and sufficiency for every intended domain remain open."
+C17,1,2.1,Closed assurance and entailment, ,This is a prior-authority profile with one mandatory specification per origin. Establish general multi-specification decompositions and independently authenticated source inventories.
+C18,1,2.1,Logical sorts and effective assessments, ,Uses an independently selected effective overlay. Full supersession and exclusion history plus the full quantifier language remain open.
+C19,1,2.1,Lifecycle templates, ,Enumeration and anchor declarations use the five fixed standard templates. Independent template edition registration and applicability selection remain open.
+C20,1,2.1,Fixed and dynamic reference policies, ,"Connect each fixed and dynamic policy to the complete field registry, establish all dependent retirements, mode-specific resolution and separate purge authority."
+C21,1,2.1,"Type ontology, identity and admissible instantiation", ,"Authenticity of assignments, complete type declarations, representation kinds, identity schemes, rigidity, unity and inheritance beyond the supplied registry."
+C22,1,2.1,Closed control population and exact criterion instantiation, ,Paired controls use the same underlying origin and one exact criterion instance. Other responsibility mappings and arbitrary control outcomes remain open.
+C23,1,2.1,Contextual lifecycle subjects, ,The anchor kind and qualifier identifiers are supplied. Resolve these against the external type catalogue and ground every selected snapshot roster independently.
+C24,1,2.1,Assessment replacement and no resurrection, ,Independent complete assessments and competent endorsements are external. Validation conservatively rejects the whole selected book for an invalid visible edge.
+C25,1,2.1,Qualified warrant proof binding, ,"The deductive goals concern effective agreement and backed controls. Full parent predicates, every dependency's applicability and proof artifact provenance require further qualification."
+C26,1,2.1,"Identity, symmetric association and observational occurrence", ,"Complete contextual occurrence identity, symmetric scope assertions, contradictory evidence and independent role evolution."
+C27,1,2.1,Interpretation closure and semantic projection, ,"The argument uses established element equality and one lossless tuple format. Other packages, text and numeric profiles, conversions and authorised lossy mappings remain open."
+C28,1,2.1,Nested structural semantics and instantiation closure, ,"The evidence tree supports typed path traversal. The remaining structures, type hierarchy, rigidity, unity and instantiation conditions require their own correspondence."
+C29,1,2.1,Operator and proof obligation closure, ,"The finite range uses exact ordered enumeration. Full signature coverage, unsupported-expression rejection and proof binding to each warrant remain open."
+C30,1,2.1,Closed declarative evaluation environment and rule binding, ,This fragment handles proposition formation and admitted ground rules. Full expression translation and nested refinement evaluation with exact nonknown status propagation remain open.
+C31,1,2.1,Total typed operator carriers and statuses, ,"The inherited typed fragment covers Boolean and integer conditionals. Arithmetic bounds, reference alternatives, applicability, support and all other operators require broader interpretation."
+C32,1,2.1,"Feature identity, multiplicity and inheritance", ,"One effective family with supplied ancestry. General name ambiguity, map key domains, nested types and population derivation remain open."
+C33,1,2.1,Selection deltas and commitment, ,One exact partition at a time is checked with a full snapshot fence. A shared receipt across multiple simultaneous partitions and a general history of concurrent commits remain open.
+C34,1,2.1,Partition-qualified identity and selection, ,"Qualification of the complete manifest, normalization and digest exclusions, historical lookup and cross-cut selection."
+C35,1,2.1,Well-founded metamathematics and units, ,"External profile selection, Unicode and digest declarations require independent qualification. This fragment handles final integer grids, without validating the entire precision language."
+C36,1,2.1,Recursive reference traversal and well-founded assurance, ,"General collection and type-specific traversal, direct policy enforcement and extraction of all assurance dependencies beyond the held write graph."
+C37,1,2.1,Subject-qualified coverage and proof binding, ,Only the displayed deductive profile is exercised. External binding of the checker and theory identifiers to their actual artifacts is assumed. Other proof methods remain separate.
+C38,1,2.1,"Bitemporal selection, policy and authority chains", ,The live chain uses one delegation. Arbitrary paths assume held issuances and a complete withdrawal population. Recursive root qualification and general rule-condition evaluation remain external.
+C39,1,2.1,Total lifecycle classification, ,The independent source roster and authority for each snapshot are inputs. The proof uses all completions and keeps incompatible completions uncertain.
+C40,1,2.1,Finite stratified denotational inference, ,Grounding and input completeness come from the selected source. The budget reserves two rounds per atom in each stratum. Translation from the whole expression language remains open.
+C41,1,2.1,Stable feature declaration identity and occurrence representation, ,"The rule owners and binding of the family to an authorised hierarchy are supplied. General owner checks, migration and root ownership across all families remain open."
+C42,1,2.1,Exact write targets and replay response, ,"Namespace and subject are carried per change. Partition, scope and kind are common to the whole batch. Cross-partition aliases and lookup across an arbitrary settled-operation archive remain open."
+C43,1,2.1,Explicit dimensional and affine quantity interpretation, ,Explicit result unit is supplied. Establish registry completeness and the mapping of every admitted unit and decimal profile. Zero exponent denotes absence.
+C44,1,2.1,Bitemporal journal watermark and complete overlay manifest, ,The single authoritative journal and exact structured contents are supplied. Digest implementation and cross-journal ordering are outside this result.
+C45,1,2.1,Exact assurance-instance responsibility and exclusion, ,The trusted selector supplies applicability and criterion bindings. This does not independently establish the policy justification for all excluded instances.
+C46,1,2.1,Typed nested occurrence paths and assurance dependency inventory, ,"This covers assessment-to-evidence links. Independent structural path sources, derivation of unique segment labels and the full justification-rule graph and trust leaves remain open."
+C47,1,2.1,Complete policy selection and composition, ,The source of trusted policy texts and completeness is external. The model conservatively compares exact lists and implements the core profile only.
+C48,1,2.1,Knowledge monotonicity and safe stratification, ,Applies to the exact signed ground fragment with absence and qualification tests. Other expression operators require verified monotonicity or conservative dependency classification.
+C49,1,2.1,Bound authenticity and observed verification, ,"Verification results and key competence are external records. No cryptographic algorithm, collision-resistance guarantee or real signature verification is established."
+C50,1,2.1,Closed determination populations and historical replacement, ,"The trusted assessment register and its endorsements are supplied separately from the approval journal. Independent source coverage, trust establishment and other procedure profiles remain open."
+C51,1,2.1,Observer-scoped disclosure and semantic noninterference, ,"Trusted registers, inspection facts and coverage must be independently selected. Confirm the complete authorised interface and any additional derived results before admission."

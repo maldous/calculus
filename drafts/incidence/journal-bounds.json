@@ -1,0 +1,49 @@
+[
+  {
+    "amountTicks": 130,
+    "files": {
+      "count-overlay.json": "219e597fd78c3730da6321eba2f6e7a59c904f55592a24cd557912cb280b4732"
+    },
+    "integer": [
+      -2929,
+      2929
+    ],
+    "journal": "J-count"
+  },
+  {
+    "amountTicks": 130,
+    "files": {
+      "grant-count.json": "1941878f8d030c3d339903c8c008d2d56dfddbce338b6f7cc77dab950e3d0b13"
+    },
+    "integer": [
+      -2931,
+      2931
+    ],
+    "journal": "J-count-grants"
+  },
+  {
+    "amountTicks": 130,
+    "files": {
+      "scheduling-cut.json": "8daf0f5223f36027598e7b478901d229cc224c5b18a52326770f32fa407760c0"
+    },
+    "integer": [
+      -2931,
+      2931
+    ],
+    "journal": "J-scheduling"
+  },
+  {
+    "amountTicks": 130,
+    "files": {
+      "recovery-cuts.json": "0a414012f26c0268d5119af14cefa3c10a38d0f3df80e455ad3ee9a51ead6f11",
+      "recovery_cut.py": "f4191e22f2ed98129de44dabd36758f91fc46edde66ad24c0c838addbe4751de",
+      "scheduling-cut.json": "8daf0f5223f36027598e7b478901d229cc224c5b18a52326770f32fa407760c0"
+    },
+    "integer": [
+      -2931,
+      2931
+    ],
+    "journal": "J-recovery-ms",
+    "precision": "millisecond"
+  }
+]

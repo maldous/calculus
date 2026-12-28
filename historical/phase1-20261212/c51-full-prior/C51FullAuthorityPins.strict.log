@@ -1,0 +1,4 @@
+'UIF.C51FullAuthorityPins.unpackManyRoundtrip' depends on axioms: [propext]
+'UIF.C51FullAuthorityPins.pinsRecover' depends on axioms: [propext]
+'UIF.C51FullAuthorityPins.pinsExact' depends on axioms: [propext]
+'UIF.C51FullAuthorityPins.pinFamiliesCannotAlias' depends on axioms: [propext]

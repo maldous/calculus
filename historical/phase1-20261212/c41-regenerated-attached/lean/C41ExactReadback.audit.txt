@@ -1,0 +1,15 @@
+'UIF.C41ExactReadback.exactReferenceKeepsAllFourCoordinates' depends on axioms: [propext]
+'UIF.C41ExactReadback.referenceElementRequiresExactScopedArchive' depends on axioms: [propext]
+'UIF.C41ExactReadback.falseApplicabilityIgnoresOwnBounds' depends on axioms: [propext]
+'UIF.C41ExactReadback.unresolvedApplicabilityCannotEstablishBound' depends on axioms: [propext]
+'UIF.C41ExactReadback.gatherPreservesLength' depends on axioms: [propext, Quot.sound]
+'UIF.C41ExactReadback.gatherPreservesExactOrdinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UIF.C41ExactReadback.decodedRowsGivesOrdinalAndTyping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UIF.C41ExactReadback.readbackKeepsDeclaredResultDomain' depends on axioms: [propext]
+'UIF.C41ExactReadback.wrongOrMissingOccurrenceDomainInvalid' depends on axioms: [propext]
+'UIF.C41ExactReadback.mismatchedSourceOrFrameInvalid' depends on axioms: [propext]
+'UIF.C41ExactReadback.knownReadbackExactTypedPayload' depends on axioms: [propext]
+'UIF.C41ExactReadback.nonknownPopulationDoesNotReconstructTypedPayload' depends on axioms: [propext]
+'UIF.C41ExactReadback.orderedReadbackRequiresExactOrder' does not depend on any axioms
+'UIF.C41ExactReadback.bagReadbackRequiresMultiplicity' does not depend on any axioms
+'UIF.C41ExactReadback.bagReadbackIgnoresStorageOrder' does not depend on any axioms

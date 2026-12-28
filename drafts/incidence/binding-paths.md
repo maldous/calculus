@@ -1,0 +1,19 @@
+# Exact selectors for the criterion expressions
+
+Review bcb57bb6cba05a47 §7 shows why a common domain cannot distinguish the two lexical parameters of an independence test. This construction gives paths for the proposed Bodies.Criteria expressions on the 909-member general display. It also checks the requirement, specification, claim, origin and subject links before assigning the root names. It leaves the author's responsibility-based stable key proposal intact.
+
+## Three domain roles
+
+Take D to denote the trial Boolean domain at ValueDomain zero. Reserve ValueDomain one for I of identifier sort with exact scoped identifier equality and ValueDomain two for P of reference sort admitting Procedure and Action through recordKinds, without recordType. The latter two revisions are absent from this display. These are proposed domain bindings subject to admission, not claims that the display already resolves them. All three require exact admissible predicates, language, context and resolution. D also needs selection or qualified external resolution.
+
+Use one stipulated lexical namespace. Give distinct names to each p_j, a_j, r_i and s_i by its letter and canonical unsigned decimal index. Treat each resulting designation as an opaque scoped Identifier. Within a parameter set, use the known Value of I with that exact identifier as payload. Each parameter name must be unique within its root. Therefore two declaration keys agree precisely when the declarations in that set are the same element. For the exact matching frame use the same rule on ParameterBinding names. A name cannot select two separate values in the same well-formed frame. Different roots and different frames remain separate, and no cross-frame equality of values follows from equal names.
+
+For a Procedure reference use a known Value of P whose payload is the exactRevision variant with namespace, kind, logical identifier and revision. Equality in this stipulated domain compares all four components. It reflects and preserves equality of the targeted exact references. This construction uses separate domain sorts for the two selector types. It makes no minimality claim over all possible encodings.
+
+## Occurrence accounting
+
+The [path table](selector-paths.json) uses a compact owner tuple, an ordered list of typed segments and an exact target. Field designations stand for their declared scoped identities. The [checker](binding_paths.py) treats the 416 single-variable roots as one result-domain and one declaration-domain path each. Each of 104 independence roots has three result domains, including ordered operand indices zero and one, and two declaration domains. The closed constraint has three result domains and two literal Value domains. This gives 832 + 520 + 5 = 1,357. The 104 criterion procedure sets each add one reference. All 52 optional specification procedure sets are empty. This accounts for 1,461 record paths in this scope.
+
+There are 624 additional parameter-value domain path templates for one frame per root. The owner and root field identify the intended evaluation site in this template. A materialized frame still requires its actual containing occurrence and evaluation identity, especially when one specification is evaluated for several subjects. These are neither 624 additional record references in the current projection nor a census of every frame field.
+
+The ordered list selectors distinguish sibling operands. The two lexical identifiers distinguish siblings even with identical target D. Reversing declaration enumeration leaves the same path set. Removing set keys collapses one pair for each independence predicate. C46 excludes derived path metadata from further traversal. These paths do not generate participant edges. Full ReferenceOccurrence records still require actual role assignments and validated owners, domains and targets. No procedure result, independence fact or complete admission is inferred.

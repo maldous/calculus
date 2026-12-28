@@ -1,0 +1,4 @@
+'UIF.E67ScalarStatusCorrespondence.strictOneStatus' depends on axioms: [propext]
+'UIF.E67ScalarStatusCorrespondence.strictTwoStatus' depends on axioms: [propext]
+'UIF.E67ScalarStatusCorrespondence.conditionalStatus' depends on axioms: [propext]
+'UIF.E67ScalarStatusCorrespondence.binaryKnownRequiresBoth' depends on axioms: [propext]

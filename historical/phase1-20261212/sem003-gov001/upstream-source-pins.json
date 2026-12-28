@@ -1,0 +1,165 @@
+{
+  "sources": {
+    "ApplicabilityReplacementWitnesses": {
+      "sha256": "b68dcf786e2cb69b2db4d54325dd61d1f476f2b54cf5c86dccff34e3c4f04df4",
+      "source": "assessment/ApplicabilityReplacementWitnesses.lean"
+    },
+    "AssessmentConsumerBridge": {
+      "sha256": "ad892a0891510c72a9720b56cbdb274e09d60cd145fab28258bd3ea7a642695e",
+      "source": "assessment/AssessmentConsumerBridge.lean"
+    },
+    "AuthorityOperatorWitnesses": {
+      "sha256": "9fe4209f536c8e4e3e04e06b22e0ebd9bbf7f7b6fa49cbd85d6b491dec536c3a",
+      "source": "assessment/AuthorityOperatorWitnesses.lean"
+    },
+    "AuthorityOperators": {
+      "sha256": "d54e01cd8e7750c86f88e4fb27ea55ac625db25a596008a11c3d685f22a0af2b",
+      "source": "assessment/AuthorityOperators.lean"
+    },
+    "BootstrapProspective": {
+      "sha256": "5935047ab2b7ee72c579ebfee012b3beb7a91e9c34146a0fd03a488e273d0f58",
+      "source": "assessment/BootstrapProspective.lean"
+    },
+    "BootstrapTrust": {
+      "sha256": "04ac32e9fdcc193ff47b10796cedf9eff6961652fd3c0357e8b013a56305820f",
+      "source": "assessment/BootstrapTrust.lean"
+    },
+    "DisclosureDenotation": {
+      "sha256": "7711d0f50b143d7ab845860439b23289cb849e493d35908f2083eeada68f92a0",
+      "source": "assessment/DisclosureDenotation.lean"
+    },
+    "E67Policy": {
+      "sha256": "0455f45161e0a2287777957e0b37c376531d0f59e2293b94246258864aa3e260",
+      "source": "assessment/E67Policy.lean"
+    },
+    "E67ReferenceDenotation": {
+      "sha256": "b7532d44617f303f94f95c5b0430157e1f1684b24d5a6d9a289b9c3d1b5a9a99",
+      "source": "warrant/E67ReferenceDenotation.lean"
+    },
+    "E67RelationPopulation": {
+      "sha256": "58663d16cc164496c76498089c8c16064a3325af3269e0bc6e659a447a67f985",
+      "source": "warrant/E67RelationPopulation.lean"
+    },
+    "E67ScalarClosure": {
+      "sha256": "79d116a81bb74e255db0d737c43dd5bfc5849baf087430da2acc878f68f3938e",
+      "source": "assessment/E67ScalarClosure.lean"
+    },
+    "E67TemporalLineage": {
+      "sha256": "141eb405484904c2b44865e4419ae70d9bd28c1177bf6b50c26b90dbf935fe61",
+      "source": "warrant/E67TemporalLineage.lean"
+    },
+    "E67TypedScalar": {
+      "sha256": "8fa1ec4fb3ee60f8261bd818c48847dfdceb6bed494d0c7783c38505b17c2c9a",
+      "source": "assessment/E67TypedScalar.lean"
+    },
+    "ExactAssessmentJoin": {
+      "sha256": "c8f2856ff8bf8f24ff61ace4cea81ca241c6d6f6aa47519bdb171d7b17ce6b56",
+      "source": "assessment/ExactAssessmentJoin.lean"
+    },
+    "ExactAssessmentJoinWitnesses": {
+      "sha256": "262cc9f034c9f41fad7fdebf764d4cfa8bb0744fb3c4a6404987b0fad766a6ce",
+      "source": "assessment/ExactAssessmentJoinWitnesses.lean"
+    },
+    "ExactJoinedManifest": {
+      "sha256": "d15b47a38df2f98fcebe03d47d5b5d0b278181ff13227107317b86c1329dcc3b",
+      "source": "assessment/ExactJoinedManifest.lean"
+    },
+    "ExactPopulationBijection": {
+      "sha256": "87c4a5a65012b225c9a6848ef31d942283c7bbfff48af7e79b9ad23537937340",
+      "source": "assessment/ExactPopulationBijection.lean"
+    },
+    "FeatureContracts": {
+      "sha256": "16bf8551aa5e0baa7ad26b9bf558e4b703a724069435fccfe2b86a8ed21fb116",
+      "source": "warrant/FeatureContracts.lean"
+    },
+    "FreshDetermination": {
+      "sha256": "55c402cee165f0d982c378902aceb003b301025f586e9556e1e2f9ebf5bd8064",
+      "source": "assessment/FreshDetermination.lean"
+    },
+    "FreshDeterminationWitnesses": {
+      "sha256": "33da6198687bb09266ea07744e4ea3eee3b276ae6a52e4586852cc3e971504d7",
+      "source": "assessment/FreshDeterminationWitnesses.lean"
+    },
+    "GOV001Greenfield": {
+      "sha256": "309752eda795e4aabba0793f0ed7c620344602c25b4af57d5b1b16f76308a35d",
+      "source": "assessment/GOV001Greenfield.lean"
+    },
+    "GreenfieldCapacity": {
+      "sha256": "fb179fb0ef981da5c5b8a7f073fc905b2ba38817c1b44dac275ff722a8eb5981",
+      "source": "assessment/GreenfieldCapacity.lean"
+    },
+    "GreenfieldIntegratedWorld": {
+      "sha256": "ab68a9d1746e01a238a1375eefeb93dd3e96fa958e760a09f285dea4ebd46329",
+      "source": "assessment/GreenfieldIntegratedWorld.lean"
+    },
+    "GreenfieldJointWitness": {
+      "sha256": "81de1fb3def071bb318ee302591cff5eaf452d3d8fe0e1cefa5a2b54fc24fcef",
+      "source": "assessment/GreenfieldJointWitness.lean"
+    },
+    "LogicalWarrant": {
+      "sha256": "afdc5b93728da5f53c676a4ffd5eb4d200689d098087da80f5505c66a8fe331c",
+      "source": "assessment/LogicalWarrant.lean"
+    },
+    "Phase1SEM003C25": {
+      "sha256": "6889fb359db9324f3299024b0a13c3be353c1ab0edd6e1db86a432b128a3c83b",
+      "source": "warrant/Phase1SEM003C25.lean"
+    },
+    "Phase1SEM003C25Witnesses": {
+      "sha256": "6690ee43d6b97f82672c469e45eb1013e8aca0dbcae29d517d66a151b3d71b8e",
+      "source": "warrant/Phase1SEM003C25Witnesses.lean"
+    },
+    "Phase1TypedRoleSeam": {
+      "sha256": "9e34dbb5c3fb46ca32caf473d4f1f6da98682d7b90df5db9bd9913406131f5bd",
+      "source": "warrant/Phase1TypedRoleSeam.lean"
+    },
+    "Phase1TypedRoleSeamWitnesses": {
+      "sha256": "413784a59573fc30abe19298daf8590647679a63317d49ba1c536fd8496cbb84",
+      "source": "warrant/Phase1TypedRoleSeamWitnesses.lean"
+    },
+    "ProtectedCutComposition": {
+      "sha256": "a9a37488d34c5ece7756f31096413ea86492a5fa804cf1a6f8a53f5d603c3e6a",
+      "source": "assessment/ProtectedCutComposition.lean"
+    },
+    "ProtectedCutWitnesses": {
+      "sha256": "4ba943216121d0df890f2b342115f50f4f7adce961540dec8f0067c224970246",
+      "source": "assessment/ProtectedCutWitnesses.lean"
+    },
+    "SEM001CanonicalWarrant": {
+      "sha256": "def59e60dec99510314e7dfd185bc83101502018500dc3a0e9d0cbf01003feeb",
+      "source": "warrant/SEM001CanonicalWarrant.lean"
+    },
+    "SEM001CataloguePins": {
+      "sha256": "df825c54586868d440c817405e6fe9a9bf2d626d05b2240566ca033944e54601",
+      "source": "warrant/SEM001CataloguePins.lean"
+    },
+    "SEM002CataloguePins": {
+      "sha256": "2bc80dada45fbd7ebac8a5af75c918a847fca6788f6432374200b7fe4b6918b6",
+      "source": "warrant/SEM002CataloguePins.lean"
+    },
+    "SEM002GroundedFeature": {
+      "sha256": "40e30100520c796fa51c8166353fd7c8f79c2fc9b4cc1677d00e79b72bbadb81",
+      "source": "warrant/SEM002GroundedFeature.lean"
+    },
+    "SEM003CataloguePins": {
+      "sha256": "9e2e02b4e86ad1a0a82189c282de574743b86ca758ca8654aa6eaf77aac0ef75",
+      "source": "warrant/SEM003CataloguePins.lean"
+    },
+    "SEM003GroundedRelation": {
+      "sha256": "ea14ad24b23f5398041eccbb7d1bde53a43acfdc2d07114caee277c68534ab9c",
+      "source": "warrant/SEM003GroundedRelation.lean"
+    },
+    "SEM003ProspectiveBinding": {
+      "sha256": "ecd5b9142396eb769d384e5cec0401910e444712c60e6c04a172914ee9c64e7a",
+      "source": "warrant/SEM003ProspectiveBinding.lean"
+    },
+    "SEM005CensusReplay": {
+      "sha256": "11b06c7d1cb93f31bb3ece4fe9fa8db95cd13a2e9ae13a8f3abdecf9f3eb7cfd",
+      "source": "assessment/SEM005CensusReplay.lean"
+    },
+    "ValueInference": {
+      "sha256": "3c63bdd9570998d058964a8e3e2d5bfe0742421f7d4946e4fb9e0495a05079a6",
+      "source": "assessment/ValueInference.lean"
+    }
+  },
+  "tree": "37d94f81ea9bda17f3ef81fc20d1107b5f42197c"
+}

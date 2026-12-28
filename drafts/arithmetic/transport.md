@@ -1,0 +1,25 @@
+# Which evaluations survive a change of arithmetic bound?
+
+The [duration test](durations.md) suggests increasing the magnitude bound from 99 to 130 integer tenths. This note tests the resulting preservation claim. It concerns denotations of expressions under two declared trial profiles. It grants no authority to change a historical profile.
+
+## Common observations and fragment
+
+Identify corresponding known values by signed tick count, exact unit, difference kind and declared domain correspondence. Identify nonknown values by exact status within that correspondence. Ignore the distinct profile identifiers for this comparison only. Raw declaration identity is not preserved. Compare expressions valid under both static signatures. Take common leaf outcomes and unchanged qualification premises, including independent evidence for selected absence and non-applicability. Internal nodes are strict subtraction, multiplication and division with the same declared unit maps in both profiles, and conditionals with unchanged Boolean condition observations. Exclude status inspection, changed comparisons, effects and any other consumer that can inspect invalidity. Require no additional bound-sensitive refinements. Assume both profiles use exact rounding and the same tenth grid.
+
+For known operands x and y in ticks, compute x−y, xy/10 or 10x/y as appropriate. Zero division and nonintegral tick results are invalid in both profiles. The only primitive change on common inputs occurs for integral output magnitude from 100 through 130 inclusive. The old result is invalid and the new one is known. This follows by splitting the exact rational result at the two closed bounds. For nonknown operands C31 precedence is unchanged. The table reports ordered cases for two time differences, with subtraction in time, product in squared time and quotient dimensionless.
+
+| Operator | Known outputs at 99 | Known outputs at 130 | Changed on common inputs | Known outputs on newly admitted input pairs |
+|---|---:|---:|---:|---:|
+| Subtraction | 29,701 | 51,091 | 5,208 | 16,182 |
+| Multiplication | 3,569 | 5,109 | 648 | 892 |
+| Division | 3,370 | 4,848 | 224 | 1,254 |
+
+For each operator the last column subtracts both the former known count and the changed count from the new known count. These are counts of ordered pairs, not distinct result values. The [checker](transport.py) independently compares rational and integer calculations on all 204² old and 266² new pairs per operator including the five nonknown statuses. For each of seven condition observations it checks every ordered pair of 266 branch outcomes. A selected established branch returns its outcome unchanged. Neither branch is demanded for a nonknown condition. These tests do not establish the source evidence for any particular absence.
+
+## Preservation theorem and exact test
+
+For every common expression in this fragment, a non-invalid old result implies the identical corresponding new result. Prove this by structural induction. Leaves agree by hypothesis. A strict parent with non-invalid old result has no invalid operand, since invalid dominates every other operand status. The induction hypothesis therefore gives equal operands. The primitive bound argument preserves their non-invalid result. A conditional with nonknown condition reduces identically without using a branch. With a known condition the same branch is selected, and the old branch result is non-invalid, so induction applies. Static checks on both branches remain prerequisites.
+
+Consequently a changed root must have been invalid. Every changed root has a demanded arithmetic descendant, possibly itself, whose inputs agree and whose exact output crosses the old bound into the new range. To see this, descend through a changed demanded child whenever one exists. The finite descent cannot end at a common leaf or a conditional with identical demanded inputs. The primitive characterization applies at the stopping arithmetic node. Conversely such a descendant alone does not guarantee a changed root. For an exact test, mark these first changes bottom up. At each strict ancestor with a changed child, evaluate the new result and propagate the mark precisely if that result is non-invalid, since the old child and hence the old parent were invalid. At a conditional propagate the selected mark only. With unchanged children, use the primitive test. This gives exact change detection by the same induction.
+
+For example, u = 9.9 − (−0.1) changes from invalid to 10.0. Then u − 0.1 changes from invalid to 9.9, inside the old range. A final-range test misses this divergence. Subtracting a withheld operand from u changes invalid to withheld. Subtracting an independently invalid operand leaves the result invalid. These witnesses explain why preservation of known outputs alone does not give R411 reflection of failures. A general language extension needs separate proofs for observations of status, condition changes, additional domain checks and historical identity.

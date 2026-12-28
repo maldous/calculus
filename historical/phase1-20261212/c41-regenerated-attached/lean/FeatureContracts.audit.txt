@@ -1,0 +1,16 @@
+'UIF.FeatureContracts.scalarZeroAbsent' does not depend on any axioms
+'UIF.FeatureContracts.scalarOnePreserved' does not depend on any axioms
+'UIF.FeatureContracts.scalarMultipleInvalid' does not depend on any axioms
+'UIF.FeatureContracts.narrowedListRemainsList' does not depend on any axioms
+'UIF.FeatureContracts.knownEmptyCollection' depends on axioms: [propext]
+'UIF.FeatureContracts.unresolvedNeverKnown' does not depend on any axioms
+'UIF.FeatureContracts.zeroVersusOneEmptyNested' does not depend on any axioms
+'UIF.FeatureContracts.everyInheritedContract' does not depend on any axioms
+'UIF.FeatureContracts.unresolvedApplicabilityBlocks' does not depend on any axioms
+'UIF.FeatureContracts.incompletePopulationBlocks' does not depend on any axioms
+'UIF.FeatureContracts.conflictingBoundsInfeasible' depends on axioms: [propext, Quot.sound]
+'UIF.FeatureContracts.addingRefinementCannotWeaken' does not depend on any axioms
+'UIF.FeatureContracts.representationCannotChange' does not depend on any axioms
+'UIF.FeatureContracts.unknownDistinctnessRejected' does not depend on any axioms
+'UIF.FeatureContracts.scalarBoundEnforced' does not depend on any axioms
+'UIF.FeatureContracts.inheritedListWitness' depends on axioms: [propext, Quot.sound]

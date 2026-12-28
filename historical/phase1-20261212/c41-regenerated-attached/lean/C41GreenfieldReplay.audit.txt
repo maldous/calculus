@@ -1,0 +1,25 @@
+'UIF.C41Staged.Greenfield.Fixture.boundedCandidateReconstructsIndependentExactRoster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41Staged.Greenfield.Fixture.exactGreenfieldOwnerReadbackQualifies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41Staged.Greenfield.Fixture.rawFeatureAttachedToChosenExactInstance' depends on axioms: [propext]
+'UIF.C41Staged.Greenfield.Fixture.missingOwnerMemberOrVisibleRevisionCannotQualify' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41Staged.Greenfield.Fixture.differentOwnerRevisionOrEnvelopeTypeCannotQualify' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41Staged.Greenfield.Fixture.changedRecordedWatermarkAndJournalCannotQualify' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41Staged.Greenfield.Fixture.absentOrUnresolvedApplicabilityDoesNotQualify' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41Staged.Greenfield.Fixture.sameSizeAndSupportButDifferentBagCountCannotQualify' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41Staged.Greenfield.Fixture.sameSortButWrongPinnedOccurrenceDomainCannotQualify' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,14 @@
+'UIF.E67Policy.emptyNeverPermits' does not depend on any axioms
+'UIF.E67Policy.denyDominates' depends on axioms: [propext]
+'UIF.E67Policy.unresolvedBlocks' depends on axioms: [propext]
+'UIF.E67Policy.permitCharacterisation' depends on axioms: [propext]
+'UIF.E67Policy.corePermitCharacterisation' depends on axioms: [propext]
+'UIF.E67Policy.allPermitAgrees' does not depend on any axioms
+'UIF.E67Policy.threatBlocks' depends on axioms: [propext]
+'UIF.E67Policy.priorityPermitCharacterisation' depends on axioms: [propext, Quot.sound]
+'UIF.E67Policy.unknownOnly' does not depend on any axioms
+'UIF.E67Policy.lowerUnknownIgnored' does not depend on any axioms
+'UIF.E67Policy.tiedUnknownBlocks' does not depend on any axioms
+'UIF.E67Policy.tiedDenyDominates' does not depend on any axioms
+'UIF.E67Policy.higherPermitWins' does not depend on any axioms
+'UIF.E67Policy.crossPolicyDeny' does not depend on any axioms

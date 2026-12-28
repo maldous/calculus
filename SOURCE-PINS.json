@@ -1,0 +1,132 @@
+[
+  {
+    "original_path": "/home/user/Documents/UIF-C51-records.oxWoTFb7/c41-handoff/C41_GREENFIELD_JOIN_INPUTS.json",
+    "repository_path": "source-pins/UIF-C51-records.oxWoTFb7/c41-handoff/C41_GREENFIELD_JOIN_INPUTS.json",
+    "sha256": "6456b64983b3c90c51a362c8760f0ea73abd62965f49c5d8bd5ae2e50d6ced8b"
+  },
+  {
+    "original_path": "/home/user/Documents/UIF-C51-records.oxWoTFb7/c41-handoff/greenfield-policy.json",
+    "repository_path": "source-pins/UIF-C51-records.oxWoTFb7/c41-handoff/greenfield-policy.json",
+    "sha256": "285a9eda4066ae84be8abd0b494464809c3a399ebcd28c6dc0019c61f2454082"
+  },
+  {
+    "original_path": "/home/user/Documents/UIF-authority.UkUvwgDV/final/BUSINESS.md",
+    "repository_path": "source-pins/UIF-authority.UkUvwgDV/final/BUSINESS.md",
+    "sha256": "c994024a37ce50f88352e5fafa05b98b8f40483a73b804a36ee565ed233bbe74"
+  },
+  {
+    "original_path": "/home/user/Documents/UIF-authority.UkUvwgDV/final/JournalSeal.md",
+    "repository_path": "source-pins/UIF-authority.UkUvwgDV/final/JournalSeal.md",
+    "sha256": "105f29519d61cc49e971e7c5c154d86032a555ba94d3253694ea9add203b8bdf"
+  },
+  {
+    "original_path": "/home/user/Documents/UIF-authority.UkUvwgDV/inherited/DecisionApproval.md",
+    "repository_path": "source-pins/UIF-authority.UkUvwgDV/inherited/DecisionApproval.md",
+    "sha256": "3b3fe15b236a766abfa0de8c237cad6e6fc9322ed5e9965108b8b1d55fb28dae"
+  },
+  {
+    "original_path": "/home/user/Documents/UIF-discoveries.oySMnU3M/final/discoveries.csv",
+    "repository_path": "source-pins/UIF-discoveries.oySMnU3M/final/discoveries.csv",
+    "sha256": "2b7bc22303aeec59141c218900444155be89be28006474f33e405fd0b113a237"
+  },
+  {
+    "original_path": "/home/user/Documents/UIF-discoveries.oySMnU3M/final/inputs/approval.json",
+    "repository_path": "source-pins/UIF-discoveries.oySMnU3M/final/inputs/approval.json",
+    "sha256": "e126fbd3b1e0ceed7dc20f925c2aeed0c0f9cb6072ce0cdbdb70213b87182cbe"
+  },
+  {
+    "original_path": "/home/user/Documents/UIF-discoveries.oySMnU3M/final/inputs/approved-decisions.md",
+    "repository_path": "source-pins/UIF-discoveries.oySMnU3M/final/inputs/approved-decisions.md",
+    "sha256": "049ca88a0016d1aa2e2fea3506b396c01157a0549ef531a5fec853d9b2965439"
+  },
+  {
+    "original_path": "/home/user/Documents/UIF-discoveries.oySMnU3M/final/inputs/approved-scope.md",
+    "repository_path": "source-pins/UIF-discoveries.oySMnU3M/final/inputs/approved-scope.md",
+    "sha256": "076793e850a771d78323367be21783fe2580b7772d0fcf50ade9b9bdc54c0463"
+  },
+  {
+    "original_path": "/home/user/Documents/UIF-discoveries.oySMnU3M/final/inputs/catalogue.json",
+    "repository_path": "source-pins/UIF-discoveries.oySMnU3M/final/inputs/catalogue.json",
+    "sha256": "3c8144460b1c25ca09c83be0b297163541d54be4bb0c718f51184ea3ce70a41c"
+  },
+  {
+    "original_path": "/home/user/Documents/UIF-discoveries.oySMnU3M/final/inputs/handoff.md",
+    "repository_path": "source-pins/UIF-discoveries.oySMnU3M/final/inputs/handoff.md",
+    "sha256": "541dcb8ae260d8221889d4d2e60625476fe09eabd2d59e1043bdbd1be111fe5e"
+  },
+  {
+    "original_path": "/home/user/Documents/UIF-discoveries.oySMnU3M/final/inputs/ledger.json",
+    "repository_path": "source-pins/UIF-discoveries.oySMnU3M/final/inputs/ledger.json",
+    "sha256": "9e68084f0d47c37755be67d5ad5e4a4e2e174566db1291f5820089ac5595b9ed"
+  },
+  {
+    "original_path": "/home/user/Documents/UIF-discoveries.oySMnU3M/final/inputs/requirements.md",
+    "repository_path": "source-pins/UIF-discoveries.oySMnU3M/final/inputs/requirements.md",
+    "sha256": "1c3d3f0e20a8bd1bf7c84723eff291f3bb598fba6226379ffb6f837b625eecb5"
+  },
+  {
+    "original_path": "/home/user/Documents/UIF-proof-suspension.BDJNGIfQ/docs/semantic-authority/01-semantics/qualification/work-in-progress/2026-12-14-phase-0-1/README.md",
+    "repository_path": "source-pins/UIF-proof-suspension.BDJNGIfQ/docs/semantic-authority/01-semantics/qualification/work-in-progress/2026-12-14-phase-0-1/README.md",
+    "sha256": "f97c7e022cb690af26633fb40e8d6be3c3597e7f94f75d5a04843049688145fe"
+  },
+  {
+    "original_path": "/home/user/Documents/UIF-proof-suspension.BDJNGIfQ/docs/semantic-authority/01-semantics/qualification/work-in-progress/2026-12-14-phase-0-1/SHA256SUMS",
+    "repository_path": "source-pins/UIF-proof-suspension.BDJNGIfQ/docs/semantic-authority/01-semantics/qualification/work-in-progress/2026-12-14-phase-0-1/SHA256SUMS",
+    "sha256": "d4c6f52ec491f743075bef984e87d65a909126ae4e11028a0938d60ec3d0d113"
+  },
+  {
+    "original_path": "/home/user/Documents/UIF-views23.U8PeM6hm/UIF-D31-clean-replay.log",
+    "repository_path": "source-pins/UIF-views23.U8PeM6hm/UIF-D31-clean-replay.log",
+    "sha256": "e8558cee01b504cdc88f3d565dae7808f405f4369163b35b70d45fbad0ce30fd"
+  },
+  {
+    "original_path": "/home/user/Documents/UIF-views23.U8PeM6hm/actions.csv",
+    "repository_path": "source-pins/UIF-views23.U8PeM6hm/actions.csv",
+    "sha256": "27cfb8dd019bf2e3896ae0a9397aecb8c02259119b07211c5a84bc0e0d88e56a"
+  },
+  {
+    "original_path": "/home/user/Documents/UIF-views23.U8PeM6hm/catalogue.csv",
+    "repository_path": "source-pins/UIF-views23.U8PeM6hm/catalogue.csv",
+    "sha256": "8cd5c05db5649af37e20f0f0a93be829f0d799958ede402774c7367cf90fec78"
+  },
+  {
+    "original_path": "/home/user/Documents/UIF-views23.U8PeM6hm/final31/Result31.lean",
+    "repository_path": "source-pins/UIF-views23.U8PeM6hm/final31/Result31.lean",
+    "sha256": "6467f745862d20752c14f5b6e50d94beedb119b126aaba6dd81b64c596054ed3"
+  },
+  {
+    "original_path": "/home/user/Documents/UIF-views23.U8PeM6hm/final31/SHA256SUMS",
+    "repository_path": "source-pins/UIF-views23.U8PeM6hm/final31/SHA256SUMS",
+    "sha256": "8e69855bae979e10f988c3cdc7fcde8f56728e10a730c77007fd29f261348fad"
+  },
+  {
+    "original_path": "/home/user/Documents/UIF-views23.U8PeM6hm/final31/UIF-D31.md",
+    "repository_path": "source-pins/UIF-views23.U8PeM6hm/final31/UIF-D31.md",
+    "sha256": "75f9abb6766474a8b9f6b7d362ee6e5424c7cbaaacc45cc4958e43d74c812894"
+  },
+  {
+    "original_path": "/home/user/Documents/UIF-views23.U8PeM6hm/final50/UIF-Status.md",
+    "repository_path": "source-pins/UIF-views23.U8PeM6hm/final50/UIF-Status.md",
+    "sha256": "4f3e0d8381101288eade6928538c0e94447924a991cab2a1ddabf53c0f3e9508"
+  },
+  {
+    "original_path": "/home/user/Documents/UIF-views23.U8PeM6hm/links.csv",
+    "repository_path": "source-pins/UIF-views23.U8PeM6hm/links.csv",
+    "sha256": "2b0af6699032c31c3d3cade07d836c728f3822fc6bfeb18ef7d9da135f5238f9"
+  },
+  {
+    "original_path": "/home/user/Documents/UIF-views23.U8PeM6hm/parents.csv",
+    "repository_path": "source-pins/UIF-views23.U8PeM6hm/parents.csv",
+    "sha256": "2f2aa8f838a61a151479d0cc1b174c57524bbf1ac5a6341f7fea8ed43d411d33"
+  },
+  {
+    "original_path": "/home/user/Documents/UIF-views23.U8PeM6hm/review.csv",
+    "repository_path": "source-pins/UIF-views23.U8PeM6hm/review.csv",
+    "sha256": "3f4934a83f918ce1285b9a031472da2c6c78d0ac23d44d0c865677b56f05aedb"
+  },
+  {
+    "original_path": "/home/user/Documents/UIF-views23.U8PeM6hm/work31/UIF-D31-Projection.zip",
+    "repository_path": "source-pins/UIF-views23.U8PeM6hm/work31/UIF-D31-Projection.zip",
+    "sha256": "10600c06d36a3c880b7fa8787830eed1504ef5b2450d83a6611aebd267de0d7f"
+  }
+]

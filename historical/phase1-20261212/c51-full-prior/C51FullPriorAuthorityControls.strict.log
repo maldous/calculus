@@ -1,0 +1,21 @@
+'UIF.C51FullPriorAuthorityControls.positiveSeparateJournalsAndCurrentEndpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C51FullPriorAuthorityControls.sameProjectedKeySameWireCannotBorrowPrior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C51FullPriorAuthorityControls.statusAndRetaggedBodyNotRestoredByGenuineOldGate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C51FullPriorAuthorityControls.wrongJournalCutOverlayAndCensusBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C51FullPriorAuthorityControls.selfLabelMissingAndConflictDoNotSupplyHistoricalQualification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C51FullPriorAuthorityControls.declaredBasisSelectedWithWholeKey' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C51FullPriorAuthorityControls.declaredCannotBorrowAuthorityForSameOutputAndDeclaredIdentity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

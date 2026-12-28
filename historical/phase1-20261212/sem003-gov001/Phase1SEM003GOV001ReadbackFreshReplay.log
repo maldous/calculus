@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+e27e16fdd9786eef6601bf63de03f41d5bc3138186255bfa79ad2bac2ad578f8  Phase1SEM003GOV001Readback.lean
+8986c7507b5bcb51e16b78f19f75ac9a6823d348cbfb72ac56492b1614ead682  Phase1SEM003GOV001ReadbackWitnesses.lean
+replaying Phase1SEM003GOV001ReadbackWitnesses with --fresh
+replaying Phase1SEM003GOV001ReadbackWitnesses with --fresh
+PHASE1_SEM003_GOV001_FRESH_KERNEL_REPLAY_PASS

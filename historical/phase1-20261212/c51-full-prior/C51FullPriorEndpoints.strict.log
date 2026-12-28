@@ -1,0 +1,7 @@
+'UIF.C51FullPriorEndpoints.actualRequestCannotBorrowPrior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UIF.C51FullPriorEndpoints.necessaryButNotSubstituteForCurrentViews' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C51FullPriorEndpoints.declaredSelectionPinsWholeRelativeBasis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

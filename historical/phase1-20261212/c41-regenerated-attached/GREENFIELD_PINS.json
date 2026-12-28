@@ -1,0 +1,26 @@
+{
+  "codeSha256": {
+    "check-greenfield-projection.py": "44bb041a749666c15b3293fc5ee7857d3a88068eba225eed7a9f740cc5e9f42f",
+    "greenfield-witness.mjs": "2beb6b28b46ad715bf60f748ac4fd6f206f7baac98a5b9711d830421527575d2"
+  },
+  "generated": {
+    "model-witness.json": "042ba8d1a6a8dfec7bdf9198c8a45e3e0443a935559c315d83071d30ab5dd5ea",
+    "projection-results.json": "e8a0bf503e8553ff3167ddec31a6c8816c1a00b6440dc19576d5b6c9895170f5",
+    "typed-graph.json": "93df557ef144c2cadecccba6ca0c9082d8f06eaac697cd55e8083f655b0d0605",
+    "variant.sat.smt2": "35582e62825133a9b7e4f96c9858129ec505567e3a872bb69540cac0d9eb144c"
+  },
+  "independentPolicySha256": "285a9eda4066ae84be8abd0b494464809c3a399ebcd28c6dc0019c61f2454082",
+  "pin": "c40ce8c99cc0a26760b797936cb96607db685fd6",
+  "pinnedCodeBlobs": {
+    "catalogue-occurrence-projection-witness.mjs": "fec38cdc1a40d8ecbe3ef474cfd04ca32cb389ae",
+    "catalogue-signature-manifest.json": "aa957efce1c9ba1a70d836f8ad42cb351e674d40",
+    "catalogue-signature.smt2": "c04c7abbf13f7f48a8f2121f1b9b261ea6f0550c",
+    "check_occurrence_projection.py": "0fb2ae56ddbe2c4729f610f93502c025738515c7"
+  },
+  "pinnedInputsSha256": {
+    "catalogue.json": "3c8144460b1c25ca09c83be0b297163541d54be4bb0c718f51184ea3ce70a41c",
+    "original-typed-graph.json": "1757e9f8835177b4a0deb065101232d2cef2a4029dfff94824272091b82cfb07",
+    "original-variant.sat.smt2": "efbb7e18000079c4bc29930231cb80666a562acaab849ecd4bca87540ce384ba"
+  },
+  "sourceBoundary": "Detached greenfield variant; original absence verified from unchanged raw graph. Graph round trip is not evidence of full solver SAT or universal correspondence."
+}

@@ -1,0 +1,54 @@
+'UIF.C41RecordAttachment.Witnesses.exactAttachedInstancePositive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41RecordAttachment.Witnesses.exactAttachedRelationPositive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41RecordAttachment.Witnesses.realHistoricalAttachmentWorksAtItsOwnCut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41RecordAttachment.Witnesses.differentValidPeerCanHaveEqualPayload' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41RecordAttachment.Witnesses.completeRosterPhysicalReorderPreservesKnownAccess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41RecordAttachment.Witnesses.replacingRequestedOwnerByValidPeerDisallowed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41RecordAttachment.Witnesses.visibleArchivedOwnerAndSamePayloadStillNotAnchoredNow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41RecordAttachment.Witnesses.exactCurrentOwnerCannotReadOldFramePacket' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41RecordAttachment.Witnesses.detachedCompositeCannotInventOuterAttachment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41RecordAttachment.Witnesses.peerIdenticalItemsCannotStandInForRequestedOwnerOccurrence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41RecordAttachment.Witnesses.framePinDifferenceNotHiddenByPayload' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41RecordAttachment.Witnesses.noLatestWinsAcrossTwoSelectedMembersSameLogicalOwner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41RecordAttachment.Witnesses.wrongScopeOrBeyondWatermarkCannotQualify' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41RecordAttachment.Witnesses.schemaKindAndIndependentlyProvedRootAdmissionRequired' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41RecordAttachment.Witnesses.relationCannotUseInstanceConcreteType' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41RecordAttachment.Witnesses.exactDeclarationAndStableRootRepresentationRequired' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41RecordAttachment.Witnesses.exactPathAndUniqueEmbeddedRootRequired' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41RecordAttachment.Witnesses.exactOccurrenceDomainAndIndexedPopulationRequired' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

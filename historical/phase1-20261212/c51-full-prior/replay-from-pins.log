@@ -1,0 +1,9 @@
+Replay artifacts: /tmp/uif-c51-full-prior-replay.IhjDuc6b
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+C51FullAuthorityPins.lean: OK
+C51FullPriorAuthority.lean: OK
+C51FullPriorAuthorityControls.lean: OK
+C51FullPriorEndpoints.lean: OK
+audit.txt: OK
+42 exact/pinned source modules strict replay PASS
+C51_FULL_PRIOR_AUTHORITY_TRANSITIVE_KERNEL_REPLAY PASS

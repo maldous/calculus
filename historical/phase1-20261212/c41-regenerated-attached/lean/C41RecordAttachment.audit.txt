@@ -1,0 +1,23 @@
+'UIF.C41RecordAttachment.selectedMemberAndMatch' depends on axioms: [propext]
+'UIF.C41RecordAttachment.qualify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UIF.C41RecordAttachment.attachmentHasActuallyEmbeddedSlot' depends on axioms: [propext]
+'UIF.C41RecordAttachment.attachmentAtIndependentlySelectedCut' depends on axioms: [propext]
+'UIF.C41RecordAttachment.exactSelectedDescriptorCorrelatesOwner' depends on axioms: [propext]
+'UIF.C41RecordAttachment.noEmbeddedSlotCannotBeFilledByDetachedPayload' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41RecordAttachment.completeRosterCannotOmitRequestedOwner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41RecordAttachment.unanchoredHistoricalArchiveRevisionCannotQualify' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41RecordAttachment.changedOwnerRowCannotRetainQualifiedRoster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UIF.C41RecordAttachment.historicalPacketAtOtherCutCannotBeThisAttachedPayload' depends on axioms: [propext]
+'UIF.C41RecordAttachment.samePayloadCannotSubstituteOtherOwner' depends on axioms: [propext]
+'UIF.C41RecordAttachment.attachedKnownValueUsesExactDeclaredDomain' depends on axioms: [propext]
+'UIF.C41RecordAttachment.attachedPayloadRetainsExactOrdinalClosure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

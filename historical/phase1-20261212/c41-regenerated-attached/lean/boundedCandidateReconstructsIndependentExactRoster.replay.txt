@@ -1,0 +1,24 @@
+Lean default kernel rejects the solution: while replaying declaration 'UIF.C41Staged.Greenfield.Fixture.boundedCandidateReconstructsIndependentExactRoster':
+(kernel) application type mismatch
+  id (Eq.refl Bool.true)
+argument has type
+  Eq Bool.true Bool.true
+but function has type
+  Eq
+      (Decidable.decide
+        (Eq
+          (Option.map
+            (fun x => Decidable.decide (UIF.C41RecordAttachment.agrees UIF.C41Staged.Greenfield.Fixture.approved x.fst))
+            (UIF.C41Staged.Greenfield.candidate UIF.C41Staged.Greenfield.Fixture.greenGraph
+              UIF.C41Staged.Greenfield.Fixture.profile))
+          (Option.some Bool.true)))
+      Bool.true →
+    Eq
+      (Decidable.decide
+        (Eq
+          (Option.map
+            (fun x => Decidable.decide (UIF.C41RecordAttachment.agrees UIF.C41Staged.Greenfield.Fixture.approved x.fst))
+            (UIF.C41Staged.Greenfield.candidate UIF.C41Staged.Greenfield.Fixture.greenGraph
+              UIF.C41Staged.Greenfield.Fixture.profile))
+          (Option.some Bool.true)))
+      Bool.true

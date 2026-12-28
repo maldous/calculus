@@ -1,0 +1,5 @@
+C51FullAuthorityPins: 4/4 strict build + axiom audit PASS
+C51FullPriorAuthority: 5/5 strict build + axiom audit PASS
+C51FullPriorEndpoints: 3/3 strict build + axiom audit PASS
+C51FullPriorAuthorityControls: 7/7 strict build + axiom audit PASS
+19/19 foundational only; no sorryAx, custom axioms or native_decide

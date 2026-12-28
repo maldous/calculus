@@ -1,0 +1,31 @@
+# Transfer of the 52 scoped warrant queries
+
+The [edition comparison](transfer.csv) is a derived reading aid, with SHA-256 a8b327697c1b86f723a26d71606d3a9409cafa355ec5472a3449418534486931. The [checker](census.py) reads the two preserved historical files under /home/user/Documents/UIF-C51-joint.7oOMbICw and the current pinned parents and links under /home/user/Documents/UIF-views23.U8PeM6hm. It compares data only. No historical execution is repeated.
+
+## Exact correspondence and its limits
+
+The historical register and query file have 52 distinct identical IDs. Removing only P0-DISC-001 from the later register gives exactly these IDs. For each ID, the query digest is recomputed over sorted compact UTF-8 JSON and compared with the historical register. The latter's claim and falsifier match the later approved columns. Every current link for that ID has the same edition and claim as the historical register. Comparing the sorted role and contract pairs with multiplicity gives 231 governing and 15 supporting links. The remaining link of the full 247 belongs to the separate disclosure requirement. No supporting link is thereby promoted. SEM-003/C41 and GOV-007/C39 are recorded rejections, outside the governing rows.
+
+The query's original contract set matches the earlier required links. The governing sets also include 99 additional links. The two historical change columns record 116 changed-contract incidences and 33 beyond the earlier range. Their union touches 44 parents. These columns are historical classifications, not fresh semantic equivalence proofs. Even the other eight rows WR-001, WR-002, WR-005, WR-006, WR-008, DEL-003, GOV-006 and OPS-006 carry explicit residuals. No inference of completeness follows from a blank change column.
+
+The query text differs from the approved text in precisely two coordinates.
+
+* SEM-003 changed the falsifier from individual tuples to populations. A single ordered triple is determined by its labelled first-second and first-third pairs. Thus no distinct individual triples have all the same labelled pair projections. In contrast, take the even and odd parity subsets of the binary cube. Each prescribed labelled pair has exactly one extension of each parity because the missing bit is uniquely forced. The two four-element populations are disjoint but all three pair histograms coincide. Preserving individual tuple identity without preserving which tuples occur cannot establish the new test.
+* SEM-005 changes the claim to name false and conflict explicitly. Qualification alone cannot recover the distinction. The support pairs (0,1) and (1,1) both fail the positive-only test, while exactly one has positive support. Keeping both coordinates distinguishes them. The present argument establishes a necessary observation distinction, not that the earlier wording prohibited keeping it.
+
+## Applying the countermodel test
+
+Fix a row. Let M be the intended class under all applicable governing clauses, A its exact feasible antecedent and B its required conclusion. For a control application A must be the established assumptions together with the mapped requirement and B the exact outcome, as in review bc80d9db0f575f40 §3. Let N be the historical interpretation class, P and Q the query premise and conclusion, and W the conjunction of witness extras. Twenty-six rows have nonempty extras. The reported premise and countermodel dispositions are separate claims. Even granting a qualified witness of P and W and a qualified proof that no N-model has P and not Q, two bridges remain.
+
+1. Supply an M-model satisfying A, either directly or by an existence-preserving translation from the witness. For joint obligations, the selected witnesses must be compatible on a single interpretation.
+2. Show every M-model satisfying A and not B yields some N-model satisfying P and not Q. The translation may depend on the counterexample. It need not map successful models.
+
+Then A is feasible by the first bridge. If an intended counterexample existed, the second bridge would contradict the qualified historical proof. Conversely, conditional on historical nonexistence, the second bridge is necessary for intended validity since validity makes its source set empty. That observation cannot be used to prove the bridge by assuming the conclusion.
+
+One way to establish the second bridge is to define a translation on A-models, prove P there and prove that Q on the translated model implies B on the original. Contraposition gives the required counterexample. If translation is proved only under another restriction R, one must additionally exclude all A and not R and not B cases, or translate those too. For example with two independent bits b,d take A=b, B=d, R=d. Restricting to R hides (1,0), even though (1,1) witnesses feasibility. Witness extras cannot silently become restrictions on the countermodel class.
+
+For SEM-001 the historical scoped implication follows directly from congruence of the edition function. Equal revisions have equal editions, contradicting distinct editions. Equality of subject is consistent with the two records (s,1) and (s,2) in the abstract pair interpretation. Yet a third distinct record with the same subject and edition as the first and an incompatible meaning is not ruled out by that implication. Model records as triples (s,e,m) with the obvious projections. The implication holds universally even when (s,1,0) and (s,1,1) coexist. This is a counterexample to deriving unique meaning from the scoped implication alone. It is not claimed admissible under all current governing clauses.
+
+All 52 historical premise fields say sat. Fifty-one historical countermodel fields say unsat. GOV-001 says unknown and cannot enter the argument as a qualified nonexistence proof. Equality of two submitted masks can still conceal a shared omission relative to an independent roster. Neither that local equality nor this comparison resolves the independent roster.
+
+The comparison establishes exact traceability and the stated transfer obligations. It establishes zero unrestricted applications by itself. Each row retains its own approved claim, falsifier, restricted historical claim and residual in the attached table. Independent proof of the bridges and joint qualification remain required.

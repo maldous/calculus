@@ -1,0 +1,51 @@
+{
+  "allowedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "base": "37d94f81ea9bda17f3ef81fc20d1107b5f42197c",
+  "catalogueBlob": "5536de6da12f7cb0d86d8ce1dbf2e33ea11dd3e0",
+  "catalogueSha256": "3c8144460b1c25ca09c83be0b297163541d54be4bb0c718f51184ea3ce70a41c",
+  "directKernelReplay": "pass",
+  "exactCurrentEvidenceSourceCount": 2,
+  "freshKernelReplay": "pass",
+  "leanCommit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "leanVersion": "4.36.0",
+  "observedExecutableMatrix": {
+    "asExpected": 14,
+    "cases": 14
+  },
+  "schema": "uif-phase1-sem003-current-evidence-gov001-readback-v1",
+  "scope": "Offline mathematical consumer view only, one exact prospective claim, five applicable criteria, independent attachment and authority, no actual issuance/admission/source authentication/production.",
+  "sha256": {
+    "Phase1SEM003GOV001Readback.lean": "e27e16fdd9786eef6601bf63de03f41d5bc3138186255bfa79ad2bac2ad578f8",
+    "Phase1SEM003GOV001ReadbackAudit.lean": "65d7f3c12365cc145549039fcd0f05d81cd20554c129a83cb3922b99d171df72",
+    "Phase1SEM003GOV001ReadbackAxioms.log": "76f8a266979bad7da6ac4a22c050f9b84fda4895bd7760545f881a48e6c5482c",
+    "Phase1SEM003GOV001ReadbackDirectReplay.log": "7c4e1ebbb09095e60a28d25f14d3040fc7d98889a71fd2c4282209e0df0669f4",
+    "Phase1SEM003GOV001ReadbackFreshReplay.log": "3831fb8fa3dfbed8043afc5fd268be1dc30a185752abaa77be0162560ea43dd5",
+    "Phase1SEM003GOV001ReadbackMatrix.lean": "dabf619580c023e01744136613b01f16226c31af7fc6e54dbe7b853e416be034",
+    "Phase1SEM003GOV001ReadbackMatrix.log": "d9abf4596a7789bb46aa1c06cdb2567ba6c1d893cc5f44c2eb8db453563b39a7",
+    "Phase1SEM003GOV001ReadbackStrict.log": "2645532be0c5fb5bd7fb3582a346ed8ac0e71e5a00b0f211edf08ab9281ff36e",
+    "Phase1SEM003GOV001ReadbackWitnesses.lean": "8986c7507b5bcb51e16b78f19f75ac9a6823d348cbfb72ac56492b1614ead682",
+    "README.md": "7531130442822fe2a1a16b09aac83c84cc539a353b3a483d3c0118b32314eb4f",
+    "StrictBuildOrder.txt": "dcbcc33e5c87aa7fa0be1709a2259d746c28b7fffbbb4480f7ac02492d9bdb9e",
+    "audit.py": "2590b21637fc30027bcffc00cdb836f861a0da031bdc568794851579efddf640",
+    "make_manifest.py": "17312b3552a912756b1702c5cf18b0f2c75e2879ded8f349296ef66fcb3020a5",
+    "upstream-C25C50-manifest.json": "c80da75f5dd3d4f9cd323ead383fb5fb19484b3273dc515981697e88c344cf68",
+    "upstream-source-pins.json": "a04c247b5b1326394d092a576d9cb4c4017af69b1824890871df489e2f3dee1f"
+  },
+  "strictFromCleanBuild": "pass",
+  "strictNewAuditedStatements": 18,
+  "theorems": {
+    "currentMathWarrantNoIssue": "UIF.Phase1SEM003GOV001Readback.legacyConsumptionImpliesExactCheckedTruthAndCurrentQualification",
+    "effectiveTableReadback": "UIF.Phase1SEM003GOV001Readback.legacyAssessmentTableIsReadBackAtThatSameCut",
+    "noCandidateReceipt": "UIF.Phase1SEM003GOV001Readback.derivedInputHasNoCandidateReceipt",
+    "readback": "UIF.Phase1SEM003GOV001Readback.consumedPredicateIsExactRequirementDesired",
+    "sameIdAuthoritySubstitution": "UIF.Phase1SEM003GOV001ReadbackWitnesses.coReplacedGrantWithSameIdStillCannotReachWarrantConsumer",
+    "sameScopeNonvacuity": "UIF.Phase1SEM003GOV001ReadbackWitnesses.legacyProspectiveConsumesExactProspectiveWarrant",
+    "staleEvidenceSeparation": "UIF.Phase1SEM003GOV001ReadbackWitnesses.staleCannotChangeExactSemanticTruth",
+    "warrantDependency": "UIF.Phase1SEM003GOV001ReadbackWitnesses.sameDerivedViewWithoutWarrantCannotPass"
+  },
+  "unchangedPublishedSourceCount": 40
+}

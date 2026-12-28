@@ -1,0 +1,17 @@
+# A signed pair at the journal boundary
+
+The [query projection](query.md) omits assertion polarity. This fresh trial supplies a positive and a negative assertion about the same exact proposition. It is a construction, not a recovery of omitted historical facts. Neither sign is authorized by the experiment.
+
+## Projection and cutoff
+
+Retain Assertion zero's subject links, context, principal, provenance and interval [−12,1). In this trial assign it kind specified and positive polarity. Give a second occurrence a distinct logical identifier, the same links and interval, kind specified and negative polarity. Neither supersedes the other. The four shared mandatory references all have unrestricted incoming upper bounds. Neither assertion is selected, and no old selected body is edited. The earlier 922-entry selection and projected profile compare equal.
+
+Use J-signed with the first 2,611 positions in the former order. Insert Assertion one at 2,612 and shift the later 316 positions by one. Assertion zero is recorded at −1. The row at 2,611 and the new negative occurrence at 2,612 both have recording instant zero. Consequently, with knowledge time zero, increasing the inclusive sequence watermark from 2,611 to 2,612 adds just the negative occurrence. It does not change the recording time cutoff. The [builder](signed_trial.py) reconstructs the projected payload fingerprints, envelope identities and recording positions, the 2,612-member prefix commitment and the three detached views. The smaller cut is a comparison of prefix membership, without substituting that cut into the displayed decision.
+
+## Conditional result and minimality
+
+Fix the selected unary proposition, context zero, baseline zero and valid time zero. Suppose there is independent proof of the complete eligible input population for the cut, with no additional contributing rules or observations. Let p and n denote established eligibility of the respective occurrences, separate from their visibility. Assume all other evaluation steps succeed. By the signed contribution rule the positive bit is the existential test for a visible eligible positive occurrence and the negative bit the analogous negative test. At the larger cut the result is exactly (p,n). At the smaller cut it is (p,false). At effective time one both intervals have expired, and under a fresh completeness hypothesis for that time the pair is (false,false).
+
+A completed conflict in this restricted direct population requires two occurrences. Each has one polarity and contributes only the corresponding bit, so one occurrence cannot witness both existentials. The displayed pair attains the bound when both are independently eligible. A rule producing another signed result would change this premise. The output remains a known pair in the conflict case, without explosion or automatic truth of an unrelated claim.
+
+The checker exercises all four eligibility combinations at the two watermarks and at expiry. It also checks four incomplete cases under the explicit assumption of unresolved evaluation with no invalidity or withholding. C18 and C31 then give unknown, even if a partial scan has encountered a sign. Known zero requires a completed query. Neither the observed prefix nor the hypothetical eligibility bits establish trusted completeness, evidential fitness, origin or grants. In particular the late Completeness record cannot be silently counted among the visible inputs.

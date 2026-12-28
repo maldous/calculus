@@ -1,0 +1,11 @@
+# Separating the scheduling cut from the withdrawal record
+
+Review bcb4a11ffb864941 found that the projected contemporaneous scheduling view lacked four required references. Even the fresh J-count-grants order leaves Term 0 and ValueDomain 0 beyond Revocation 0. Equal time cannot overcome the sequence bound. This lemma concerns the existence of a different **synthetic** order with the required visibility.
+
+In a fresh interpretation J-scheduling, move W, the only Revocation, from 21 to 2615. Keep positions 1 through 20, subtract one from 22 through 2615 and leave the 316 later positions unchanged. These disjoint images together with the new W position partition 1 through 2931. Every comparison between two non-W records is preserved. Every earlier required predecessor of W remains earlier. This construction requires that no other visible row must consume a strictly prior recorded W. In particular it is unsuitable if the historical scheduling rule demands that very W in its own prior view.
+
+At valid and knowledge time zero and watermark 2614, all rows except W and the detached suffix are visible. Scope 0, Term 0, TrustRoot 0 and ValueDomain 0 have positions 5, 2300, 12 and 2501. All 924 selected targets precede W. Its authority, actor, policy and rule also precede it. The act can therefore be evaluated against the prior cut under an independent eligibility hypothesis, recorded at watermark 2615 at time zero and scheduled for effect at one. Visibility of the record is separate from effectiveness. No positive duration of suppression follows when the grant itself ends at one.
+
+The prior overlay uses only the first 2614 rows and its own watermark. The final overlay adds W. Their projected inputs differ. The selection input is preserved because neither target bodies nor selection triples change. The new journal name and order require fresh overlay commitments and regenerated dependent views. The script checks every payload in both visible and detached populations and records both overlay digests.
+
+This proves the sequence repair only. The actual policy set, compatible action meaning, observed scope, provenance, competent authority, reasons and competing history in §9.1 are still needed. No trusted past is reconstructed by reordering a trial.

@@ -1,0 +1,477 @@
+{
+  "R317.D1": [
+    "R317",
+    "bc3ba9a27ef59246",
+    "Construct compatible finite partial interpretations via a precise amalgamation theorem for overlapping records, exact keys, totality, negatives and quantified cross-record constraints. Supply a nontrivial source-typed example from the catalogue, expose any extra global proof conditions and prove necessity or show why merely agreeing on overlaps fails."
+  ],
+  "R317.D2": [
+    "R317",
+    "bc3ba9a27ef59246",
+    "Derive the exact proposition and falsifier correspondence criterion, including many-to-one refinements and guarded quantification. Prove the criterion and instantiate on a concrete SEM parent and a distinct OPS parent using original approved texts."
+  ],
+  "R317.D3": [
+    "R317",
+    "bc3ba9a27ef59246",
+    "Prove a coverage certificate theorem for independently fixed subject, specification, segment and exclusion populations. Construct a finite exact certificate with a gap, duplicate and overlapping exclusion as negative controls. Address the actual C01–C40 cross-references."
+  ],
+  "R317.D4": [
+    "R317",
+    "bc3ba9a27ef59246",
+    "Prove an exact revision-indexed binding lemma from subject via criteria and controls to proofs, with totality, uniqueness only where required, and rejection of cross-revision substitutions. Supply a fully worked finite example."
+  ],
+  "R317.D5": [
+    "R317",
+    "bc3ba9a27ef59246",
+    "Derive the lower bound on distinct applicability revisions from the exact D25 premises and exhibit an explicit indexed construction meeting it on the scoped subproblem. Account for current/prior evidence, resolution, aliasing and cardinality. Distinguish local sharpness from joint satisfiability."
+  ],
+  "R317.D6": [
+    "R317",
+    "bc3ba9a27ef59246",
+    "Prove a grounded justification certificate theorem for independently generated finite AND/OR proof hypergraphs. State exact reachability, least fixed point, alternatives, grounded leaves, ranking and submitted graph equality. Check circular, unsupported and redundant edge cases and state where source requires stronger acyclicity."
+  ],
+  "R317.D7": [
+    "R317",
+    "bc3ba9a27ef59246",
+    "Give exact feasible-decomposition and countermodel transfer conditions for deductive controls. Prove the lifting theorem, with counterexamples to vacuous success, incomplete coverage and inconsistent local witnesses. Instantiate using a concrete source control."
+  ],
+  "R317.D8": [
+    "R317",
+    "bc3ba9a27ef59246",
+    "Provide a standalone ranked lifting proof using independently reconstructed predicates. Bind every premise to the source and the review D8, give nonempty and failing examples. Explicitly separate the mathematical lemma from verification of 52 actual applications."
+  ],
+  "R411.Reflection": [
+    "R411",
+    "bcf1c3e868937f4f",
+    "Integrate the reviewed image inverse, collision and tagged-value transport theorems, including all reviewer structural and outer-status corrections. Prove exact hypotheses for joint observations and loss quotients. Provide distinguishing examples."
+  ],
+  "R508.Joint": [
+    "R508 P0-R10",
+    "bcd6deb682955f44",
+    "Integrate the independently reviewed universal disclosure theorem and its complete nontrivial finite construction with explicit decoders. Include joint and adaptive outputs, denial, invalid and missing cases, and source-scope limitations. Preserve the independent application evidence objection."
+  ],
+  "R508.Source": [
+    "R508 P0-R10",
+    "bcd6deb682955f44",
+    "Determine from the original approved requirements, candidate, actions and acceptance register exactly which quantifiers require actual historical inputs versus universal laws or constructed examples. Give precise evidence and separate those obligations without weakening either. Examine original UIF observer and C51 materials in ~/Documents. Preserve every application qualification condition."
+  ],
+  "R411.Outer": [
+    "R411",
+    "bcf1c3e868937f4f",
+    "Prove the transformation law for outer selection outcomes versus inner evaluation statuses, including partial evaluations, invalid input, ignored branches and status observation. Establish the boundary for fusing tags and demonstrate a separating counterexample with original catalogue names."
+  ],
+  "R507.Finite": [
+    "1.5 R507",
+    "bc64537e158b7d41",
+    "Independently evaluate the simultaneous known-value construction in drafts/collections/finite-profile.md against the exact restricted theorem, including all per-field rows, carrier sizes, and the C32 vs C33 citation. Retain all official and general-case gaps."
+  ],
+  "R507.Status": [
+    "1.5 R507",
+    "bc64537e158b7d41",
+    "Prove the exact status and equality laws permitted by the governing clauses for typed collections with unknown, withheld, invalid and absent operands. Derive necessary distinctions and separating models for any underdetermined rules. Separate structural validity from comparability and equality."
+  ],
+  "Reuse.Map": [
+    "4.1",
+    "bcda1c433a850243",
+    "Reconstruct and correct the D01–D31 historical mapping against every specific objection of the scoped review. Cite each original historical witness and pin. Keep unverified transfer to a future frozen candidate explicitly separate."
+  ],
+  "Incidence.Minimum": [
+    "R317",
+    "bc3ba9a27ef59246",
+    "Prove the exact least positive simultaneous incidence vector for the 355 fixed policies in drafts/incidence/closure.md. Check the derivation from the original catalogue and the bounded arithmetic in drafts/incidence/incidence.py sha256=95dab73c6c62b8d29d6207d15892fe5ba67c65bbc05183d039b3a95a483cffa8. Independently verify code and hand proof. Do not generalise beyond the explicitly projected constraints."
+  ],
+  "Incidence.Eligibility": [
+    "R317",
+    "bc3ba9a27ef59246",
+    "Extend drafts/incidence/closure.md to arbitrary eligible pairs per source and policy. Give a necessary and sufficient finite circulation or matching criterion including lower bounds and zero-edge anchors. Prove both directions including integrality, show exactly which remaining cross-policy conditions must be checked separately, and supply source-grounded counterexamples to cardinality-only sufficiency."
+  ],
+  "Incidence.Dynamic": [
+    "R317",
+    "bc3ba9a27ef59246",
+    "Resolve the 12 dynamic TypedReference cases omitted by drafts/incidence/closure.md. For each give the exact eligibility predicate from pinned source clauses, construct compatible nonempty typed examples where possible and prove the precise extension condition. Preserve all remaining semantic assumptions."
+  ],
+  "Incidence.Time": [
+    "R317",
+    "bc3ba9a27ef59246",
+    "For the fixed-family incidence construction in drafts/incidence/closure.md, prove exact conditions for gluing segment assignments when immutable references persist and logical references are resolved in multiple baseline frames. Include a counterexample with every segment feasible and no global assignment, and a valid nontrivial source example."
+  ],
+  "Atoms.Coding": [
+    "1.3",
+    "bc9115b668e9be48",
+    "Give a unified independently checkable proof of the nine atomic semantic interfaces, mutually inverse coding on the images and operation transport. Incorporate all reviewer corrections, including arithmetic and observable spelling, provenance and commitment. Do not infer full candidate inhabitation."
+  ],
+  "Atoms.Height": [
+    "1.3",
+    "bc9115b668e9be48",
+    "Prove the finite-height characterization of structural witnesses and exact admission conditions for recursive base cases, including effective conjunction, zero-minimum incompatibility and actual finite witnesses. Account for cross-feature constraints and external leaves. Keep concrete catalogue instantiation separate."
+  ],
+  "Atoms.Instances": [
+    "1.3",
+    "bc9115b668e9be48",
+    "Determine from original approved sources exactly which concrete types must be jointly inhabited. Enumerate names, exact declaration evidence and status predicates, distinguishing the catalogue of abstract constructors from actual instance obligations. Supply a source-complete positive register or precise missing bindings. Do not accept arbitrary profiles as substitutes."
+  ],
+  "Incidence.Frame": [
+    "R317",
+    "bc3ba9a27ef59246",
+    "Independent proof check for drafts/incidence/frame.md. Verify the exact projection of administrative closure, arithmetic and digest order, membership and all declared bounds. Script drafts/incidence/frame.py SHA256 12a583e66d0ba011e1df325abc4a717fcdf4a286dccb3a83f00f3968c4767591. Separate the narrowed statement from the complete model."
+  ],
+  "Incidence.Packages": [
+    "R317",
+    "bc3ba9a27ef59246",
+    "Extend the concrete drafts/incidence/frame.md population to satisfy C01, C16 package responsibility distinctions for all families, schema and term declarations and acyclic imports, giving a precise mapping with proof. Use the same labels and preserve field consistency. Check the cross-reference and selection limits explicitly."
+  ],
+  "Incidence.Roots": [
+    "R317",
+    "bc3ba9a27ef59246",
+    "Develop an explicit admissibility relation replacing the kind-only root test in drafts/incidence/frame.md with a field-level schema interpretation. Quantify over all 656 field rows, classify nonordinary records, cover exact targets, multiplicities and variants, and prove the representation theorem for root validation. Identify precise predicate obligations unresolved by structural typing."
+  ],
+  "Policy.Binding": [
+    "1.6 R506",
+    "bcfd2f877aec2f42",
+    "Prove the exact effect versus outcome interpretation in the isolated comparison drafts/wording/comparison.json SHA-256 b06b51dcda26e7ca0a46f4b05dd2308f9dfe7049b13d378ae4f96ee220fe23b5. Verify manifest.json there against original pinned patches. Check for conflicts throughout the candidate and give non-vacuous cases. Separate interpretation correctness from adoption."
+  ],
+  "Replay.Eligibility": [
+    "1.6 R506",
+    "bcfd2f877aec2f42",
+    "Establish the precise necessary and sufficient unique-replay criterion across multiple settled attempts under C10, C33 and C42. Determine if the ambiguity identified in the review is reachable using only histories satisfying all relevant lifecycle constraints. Provide an explicit admissible countermodel or prove uniqueness. Do not silently add a tie-breaker."
+  ],
+  "Collection.Binding": [
+    "1.5 R507",
+    "bc64537e158b7d41",
+    "Verify the bag interpretation and per-field representation against the isolated four-edit comparison drafts/wording/comparison.json SHA-256 b06b51dcda26e7ca0a46f4b05dd2308f9dfe7049b13d378ae4f96ee220fe23b5 and its manifest. Prove what transfers from integrated R507.Finite and what remains conditional. Audit for any remaining incompatible declaration. Preserve original custody."
+  ],
+  "Extension.Pairs": [
+    "NDR-044 NDR-058",
+    "bc0cb59f4e757240",
+    "Verify the paired extension theorem, elimination criterion and restricted NDR-044 and NDR-058 product construction in drafts/extension/paired.md against both independent reviews bc0cb59f4e757240 and bc63f035e070b646. Verify the scope and results of drafts/extension/paired.py, including implicit shared background assumptions. Preserve broader admission objections."
+  ],
+  "Reduction.Transport": [
+    "1.9",
+    "bc3cd0c85c030942",
+    "Integrate the corrected guarded lifting and unique extensional transport results for typed operators and raw side observations. Supply the full theorem, proof and original counterexample, including supplementary information lower bounds. Keep the real carrier qualification obligation separate."
+  ],
+  "Coverage.Instances": [
+    "R317",
+    "bc3ba9a27ef59246",
+    "Check drafts/coverage/instances.md and check.py in the same directory. Test the cardinality theorem and ControlCoverage identity and dependence profile against C22, C37, C45 and the historical 96-family A05 register. Evaluate all active-domain and assignment assumptions and distinguish exact slot coverage from trusted satisfaction."
+  ],
+  "Joint.Table": [
+    "R317",
+    "bc3ba9a27ef59246",
+    "Adversarially check drafts/incidence/joint.md and the joint.json witness SHA256 6d85bbeea4f3376ff3c5e77d00df60a059a33c53ec4e443f79466ba3377b3f06 against the pinned raw catalogue. Independently rederive counts, active versus selected domains, target eligibility limits and historical 113-anchor changes. Scope is the stated projection only. Verify joint.py SHA256 edb0698a6c604ce5ab965f99a790a48ef64879c464f306109b26febda2f69d53."
+  ],
+  "Scenario.N036": [
+    "NDR-036",
+    "bc640e255ccf3841",
+    "Prove a finite paired-model result for ADV B05 on pump evidence association, contradictory evidence omission, four-state support and independent population completeness. Verify exact registered expectations and examples from /home/user/Documents/UIF-qualified.oMRFT3rl/reuse-offline/docs/semantic-authority/01-semantics/qualification/organisational-discovery/adversarial-register.json SHA256 c3e166585a70b887a9fe6abe99d7d0a336142dbe6dd20dd6593c5a1d2cb13a6c /home/user/Documents/UIF-discoveries.oySMnU3M/final/inputs/examples.json SHA256 09b7a8a2ac3d1c7f4a523ff4755bfac42ef11059f45b112bfb4cc5dcb070ee5b. Bind to approved tests and catalogue. Exhibit explicit compatible positive and negative assignments, fixed inputs, evaluated observations and derivation. Where authority is absent prove the exact non-identifiability result and specify the missing premise. Separate registered OPEN/provisional status from the mathematical theorem."
+  ],
+  "Scenario.N039": [
+    "NDR-039",
+    "bc640e255ccf3841",
+    "Prove a finite paired-model result for ADV B02 B04 B27 on role incompatibility, contextual applicability and exact assessment typing across the three tests. Verify exact registered expectations and examples from /home/user/Documents/UIF-qualified.oMRFT3rl/reuse-offline/docs/semantic-authority/01-semantics/qualification/organisational-discovery/adversarial-register.json SHA256 c3e166585a70b887a9fe6abe99d7d0a336142dbe6dd20dd6593c5a1d2cb13a6c /home/user/Documents/UIF-discoveries.oySMnU3M/final/inputs/examples.json SHA256 09b7a8a2ac3d1c7f4a523ff4755bfac42ef11059f45b112bfb4cc5dcb070ee5b. Bind to approved tests and catalogue. Exhibit explicit compatible positive and negative assignments, fixed inputs, evaluated observations and derivation. Where authority is absent prove the exact non-identifiability result and specify the missing premise. Separate registered OPEN/provisional status from the mathematical theorem."
+  ],
+  "Scenario.N040": [
+    "NDR-040",
+    "bc640e255ccf3841",
+    "Prove a finite paired-model result for ADV B16 on D1 revision 2, Harbour North Depot, B7 and distinct June/July determinations, including historical manifest non-identifiability. Verify exact registered expectations and examples from /home/user/Documents/UIF-qualified.oMRFT3rl/reuse-offline/docs/semantic-authority/01-semantics/qualification/organisational-discovery/adversarial-register.json SHA256 c3e166585a70b887a9fe6abe99d7d0a336142dbe6dd20dd6593c5a1d2cb13a6c /home/user/Documents/UIF-discoveries.oySMnU3M/final/inputs/examples.json SHA256 09b7a8a2ac3d1c7f4a523ff4755bfac42ef11059f45b112bfb4cc5dcb070ee5b. Bind to approved tests and catalogue. Exhibit explicit compatible positive and negative assignments, fixed inputs, evaluated observations and derivation. Where authority is absent prove the exact non-identifiability result and specify the missing premise. Separate registered OPEN/provisional status from the mathematical theorem."
+  ],
+  "Scenario.N041": [
+    "NDR-041",
+    "bc640e255ccf3841",
+    "Prove a finite paired-model result for ADV B04 B17 on shared contextual key and scope, including cross-test consistency with NDR-039. Verify exact registered expectations and examples from /home/user/Documents/UIF-qualified.oMRFT3rl/reuse-offline/docs/semantic-authority/01-semantics/qualification/organisational-discovery/adversarial-register.json SHA256 c3e166585a70b887a9fe6abe99d7d0a336142dbe6dd20dd6593c5a1d2cb13a6c /home/user/Documents/UIF-discoveries.oySMnU3M/final/inputs/examples.json SHA256 09b7a8a2ac3d1c7f4a523ff4755bfac42ef11059f45b112bfb4cc5dcb070ee5b. Bind to approved tests and catalogue. Exhibit explicit compatible positive and negative assignments, fixed inputs, evaluated observations and derivation. Where authority is absent prove the exact non-identifiability result and specify the missing premise. Separate registered OPEN/provisional status from the mathematical theorem."
+  ],
+  "Atoms.Greenfield": [
+    "1.3",
+    "bc9115b668e9be48",
+    "Check the bounded C41 greenfield observation proof against the two detached JSON originals and review bc8fbafbbc3b4847 section 9. Verify the exact reconstruction domain, time guards, permutation argument, and I1–I8 residuals. This result does not close the intended population."
+  ],
+  "Lifecycle.Extremes": [
+    "P0-R04",
+    "bca8e936a9bf4647",
+    "Check the exact endpoint equivalence, guard separation, refinement and validation proofs against C39 and all five registered lifecycle templates. Check the exhaustive cross-check scope and limitations. Keep independent source correspondence separate."
+  ],
+  "Policy.Translation": [
+    "P0-R03",
+    "bca8e936a9bf4647",
+    "Derive the exact preservation criterion for native uncertain approval under translation. Reconstruct native C38/C47 outputs, find any required translation in the pinned source including the approved parent examples, exhibit a concrete lossless translation and prove full contextual equivalence or supply distinguishing contexts for any proposed reductions. Resolve the application quantifier explicitly."
+  ],
+  "Seats.Count": [
+    "P0-R02",
+    "bc9de2985543de43",
+    "Check the finite assignment count and witness reconstruction proof, the exercise and officer distinctions and the Finance and Legal controls against the three pinned historical sources. Keep actual decision qualification open where inputs are absent."
+  ],
+  "Roles.Fibres": [
+    "P0-R01",
+    "bc9de2985543de43",
+    "Prove the exact ambiguity and reconstruction theorem for the approved SEM-003 binary three-role example. Use /home/user/Documents/UIF-joint-models.hmEr6L7o/families/SEM/README.md SHA256 e19c0f0914f4721a7a898b3b0ff3d72197b7a450115500e009520c542bb827b5 and the approved scope and examples. Characterize all nonnegative integer triple tables consistent with three labelled pair margins, include prohibited cells induced by the actual shared binding, subtype and registry tests and show precisely when the candidate can be recovered. Distinguish table multiplicity from keyed occurrence identity, give exact counterexamples and delimit the external roster and ancestry evidence needed. Do not duplicate the broad parent proof."
+  ],
+  "Joint.Partition": [
+    "R317",
+    "bc3ba9a27ef59246",
+    "Check the serialized partition correction independently of Joint.Table. Reconstruct both edit lower bounds and all six lookups, check byte changes against the original, and verify whether the stated incidence constraints survive. Review bc477ac88edf2241 and correction bcd92ab39122aa42. Do not infer global admissibility."
+  ],
+  "Support.Transport": [
+    "R411",
+    "bc3e142a17a68d44",
+    "Audit the proposed raw decoder, diagnostics and coverage, all logical support equations, exact two-permutation claim, C40 disambiguation and stratified transfer. Attack nonknown, incomplete and conflicting cases against the pinned source. Keep actual domain and query qualification separate."
+  ],
+  "Warrants.Transfer": [
+    "R317",
+    "bc3ba9a27ef59246",
+    "Independently check the 52 query-to-edition correspondence, historical change classifications, supporting and rejected link roles, SEM counterexamples and transfer proof. Recalculate the inputs without formal tooling. Keep all actual transfer bridges open until established."
+  ],
+  "Coverage.JointSlots": [
+    "R317",
+    "bc3ba9a27ef59246",
+    "Audit the two-subject extension of the corrected table. Independently verify every old edge is preserved, field counts and inverse degrees, ownership, subject-key and criterion correspondences, membership and exact scope limitations. Compare GOV-001 and the Coverage.Instances theorem. Reconstruct independently from JSON and original sources. Do not treat trial control definitions as actual inventory."
+  ],
+  "Coverage.Selection": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Independently reconstruct the proposed 906-member selection and test its closure, root exclusion, scope reassignment, membership uniqueness, edge counts, dependency order and four mutations. Compare C02 C28 C34 C37 C45. Preserve the narrow projection and explicit unresolved qualifications."
+  ],
+  "Coverage.View": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Independently verify the C44 trial journal projection in drafts/incidence/view.md from its declared roster and actual selection table. Recompute inclusion and exclusion cutoffs, all 208 key endpoints, visible displayed reference closure and omission controls. Preserve the stated boundary on chronology, missing commitments and real eligibility."
+  ],
+  "Coverage.Manifest": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Reconstruct the projected C44 overlay bytes and logical inverse independently under C26 and C34. Check exact identity resolution, record and edge census, set order, omissions, negative controls and scope. Distinguish the trial body fields and digest from full payload, selection or eligibility evidence. Read the source view and selection files without invoking formal tooling."
+  ],
+  "Schema.General": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Check the conditional 96-schema lower bound and the enlarged structural model against Incidence.Roots section 6 and the exact source clauses. Independently rederive all endpoint, metadata and count changes and test the 380 mutations. Separate general-use requirements from ordinary procedure types. No parent acceptance."
+  ],
+  "Schema.Journal": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Independently reconstruct the 909-member journal, representations, digest ordering and all 656 field census counts. Check mutation claims and identify scope gaps. Distinguish presence from semantic qualification and causal independence."
+  ],
+  "Bodies.Types": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Construct mathematical field assignments for these families only: TypeDefinition AttributeDefinition CardinalityConstraint. Target all 801 absent positive-lower-bound positions plus applicable guarded and nested duties in drafts/incidence/general-fields.csv, using the 909-member general.json and general-overlay.json interpretation described in general-view.md in that directory. Reconcile relevant family work in analysis_frontier. Give total formulas indexed by exact revision with domain, multiplicity, type, status, cross-record equations and shared interface commitments. Prove each field and applicable contract on the same interpretation. Do not use arbitrary defaults, invented authority or silent omissions. If impossible preserve a minimal counterexample and propose the smallest source-consistent repair. Separate trial existence from historical qualification. Include the human-readable assignment table and proof in your response only."
+  ],
+  "Bodies.Names": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Construct mathematical field assignments for these families only: Namespace Term Package EnumerationDefinition Unit ValueDomain. Target all 232 absent positive-lower-bound positions plus applicable guarded and nested duties in drafts/incidence/general-fields.csv, using the 909-member general.json and general-overlay.json interpretation described in general-view.md in that directory. Reconcile relevant family work in analysis_frontier. Give total formulas indexed by exact revision with domain, multiplicity, type, status, cross-record equations and shared interface commitments. Prove each field and applicable contract on the same interpretation. Do not use arbitrary defaults, invented authority or silent omissions. If impossible preserve a minimal counterexample and propose the smallest source-consistent repair. Separate trial existence from historical qualification. Include the human-readable assignment table and proof in your response only."
+  ],
+  "Bodies.Relations": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Construct mathematical field assignments for these families only: ReferenceContract RoleDefinition RelationType Scope ScopeAssociation ScopeAccess. Target all 28 absent positive-lower-bound positions plus applicable guarded and nested duties in drafts/incidence/general-fields.csv, using the 909-member general.json and general-overlay.json interpretation described in general-view.md in that directory. Reconcile relevant family work in analysis_frontier. Give total formulas indexed by exact revision with domain, multiplicity, type, status, cross-record equations and shared interface commitments. Prove each field and applicable contract on the same interpretation. Do not use arbitrary defaults, invented authority or silent omissions. If impossible preserve a minimal counterexample and propose the smallest source-consistent repair. Separate trial existence from historical qualification. Include the human-readable assignment table and proof in your response only."
+  ],
+  "Bodies.Claims": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Construct mathematical field assignments for these families only: AdmissionClaim AdmissionProfile Requirement Control. Target all 732 absent positive-lower-bound positions plus applicable guarded and nested duties in drafts/incidence/general-fields.csv, using the 909-member general.json and general-overlay.json interpretation described in general-view.md in that directory. Reconcile relevant family work in analysis_frontier. Give total formulas indexed by exact revision with domain, multiplicity, type, status, cross-record equations and shared interface commitments. Prove each field and applicable contract on the same interpretation. Do not use arbitrary defaults, invented authority or silent omissions. If impossible preserve a minimal counterexample and propose the smallest source-consistent repair. Separate trial existence from historical qualification. Include the human-readable assignment table and proof in your response only."
+  ],
+  "Bodies.Criteria": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Construct mathematical field assignments for these families only: Criterion CriterionSpecification Obligation Constraint. Target all 888 absent positive-lower-bound positions plus applicable guarded and nested duties in drafts/incidence/general-fields.csv, using the 909-member general.json and general-overlay.json interpretation described in general-view.md in that directory. Reconcile relevant family work in analysis_frontier. Give total formulas indexed by exact revision with domain, multiplicity, type, status, cross-record equations and shared interface commitments. Prove each field and applicable contract on the same interpretation. Do not use arbitrary defaults, invented authority or silent omissions. If impossible preserve a minimal counterexample and propose the smallest source-consistent repair. Separate trial existence from historical qualification. Include the human-readable assignment table and proof in your response only."
+  ],
+  "Bodies.Outcomes": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Construct mathematical field assignments for these families only: Acceptance ClaimCoverage ControlCoverage CriterionCoverage CoverageAttestation Assessment AssuranceWarrant ExclusionDecision. Target all 332 absent positive-lower-bound positions plus applicable guarded and nested duties in drafts/incidence/general-fields.csv, using the 909-member general.json and general-overlay.json interpretation described in general-view.md in that directory. Reconcile relevant family work in analysis_frontier. Give total formulas indexed by exact revision with domain, multiplicity, type, status, cross-record equations and shared interface commitments. Prove each field and applicable contract on the same interpretation. Do not use arbitrary defaults, invented authority or silent omissions. If impossible preserve a minimal counterexample and propose the smallest source-consistent repair. Separate trial existence from historical qualification. Include the human-readable assignment table and proof in your response only."
+  ],
+  "Bodies.Proof": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Construct mathematical field assignments for these families only: Evidence EvidenceApplicability Verification Completeness Observation Exception Satisfaction Closure. Target all 23 absent positive-lower-bound positions plus applicable guarded and nested duties in drafts/incidence/general-fields.csv, using the 909-member general.json and general-overlay.json interpretation described in general-view.md in that directory. Reconcile relevant family work in analysis_frontier. Give total formulas indexed by exact revision with domain, multiplicity, type, status, cross-record equations and shared interface commitments. Prove each field and applicable contract on the same interpretation. Do not use arbitrary defaults, invented authority or silent omissions. If impossible preserve a minimal counterexample and propose the smallest source-consistent repair. Separate trial existence from historical qualification. Include the human-readable assignment table and proof in your response only."
+  ],
+  "Bodies.Grants": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Construct mathematical field assignments for these families only: IdentityBinding Membership Authority Principal Delegation Revocation TrustRoot Policy PolicyRule. Target all 24 absent positive-lower-bound positions plus applicable guarded and nested duties in drafts/incidence/general-fields.csv, using the 909-member general.json and general-overlay.json interpretation described in general-view.md in that directory. Reconcile relevant family work in analysis_frontier. Give total formulas indexed by exact revision with domain, multiplicity, type, status, cross-record equations and shared interface commitments. Prove each field and applicable contract on the same interpretation. Do not use arbitrary defaults, invented authority or silent omissions. If impossible preserve a minimal counterexample and propose the smallest source-consistent repair. Separate trial existence from historical qualification. Include the human-readable assignment table and proof in your response only."
+  ],
+  "Bodies.Logic": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Construct mathematical field assignments for these families only: Context Predicate Assertion Rule Event State StateDimension Transition StateSnapshot LifecycleDimensionTemplate. Target all 29 absent positive-lower-bound positions plus applicable guarded and nested duties in drafts/incidence/general-fields.csv, using the 909-member general.json and general-overlay.json interpretation described in general-view.md in that directory. Reconcile relevant family work in analysis_frontier. Give total formulas indexed by exact revision with domain, multiplicity, type, status, cross-record equations and shared interface commitments. Prove each field and applicable contract on the same interpretation. Do not use arbitrary defaults, invented authority or silent omissions. If impossible preserve a minimal counterexample and propose the smallest source-consistent repair. Separate trial existence from historical qualification. Include the human-readable assignment table and proof in your response only."
+  ],
+  "Bodies.Integrity": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Construct mathematical field assignments for these families only: Integrity Signature Activity Artifact ExternalReference. Target all 15 absent positive-lower-bound positions plus applicable guarded and nested duties in drafts/incidence/general-fields.csv, using the 909-member general.json and general-overlay.json interpretation described in general-view.md in that directory. Reconcile relevant family work in analysis_frontier. Give total formulas indexed by exact revision with domain, multiplicity, type, status, cross-record equations and shared interface commitments. Prove each field and applicable contract on the same interpretation. Do not use arbitrary defaults, invented authority or silent omissions. If impossible preserve a minimal counterexample and propose the smallest source-consistent repair. Separate trial existence from historical qualification. Include the human-readable assignment table and proof in your response only."
+  ],
+  "Bodies.Change": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Construct mathematical field assignments for these families only: Attempt Mutation Receipt Operation Transformation ModelGap Migration Projection. Target all 20 absent positive-lower-bound positions plus applicable guarded and nested duties in drafts/incidence/general-fields.csv, using the 909-member general.json and general-overlay.json interpretation described in general-view.md in that directory. Reconcile relevant family work in analysis_frontier. Give total formulas indexed by exact revision with domain, multiplicity, type, status, cross-record equations and shared interface commitments. Prove each field and applicable contract on the same interpretation. Do not use arbitrary defaults, invented authority or silent omissions. If impossible preserve a minimal counterexample and propose the smallest source-consistent repair. Separate trial existence from historical qualification. Include the human-readable assignment table and proof in your response only."
+  ],
+  "Bodies.Runtime": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Construct mathematical field assignments for these families only: Lease Environment DeploymentProfile DependencyBinding Resource BootstrapManifest RecoveryPlan FidelityProfile RealisationBinding. Target all 18 absent positive-lower-bound positions plus applicable guarded and nested duties in drafts/incidence/general-fields.csv, using the 909-member general.json and general-overlay.json interpretation described in general-view.md in that directory. Reconcile relevant family work in analysis_frontier. Give total formulas indexed by exact revision with domain, multiplicity, type, status, cross-record equations and shared interface commitments. Prove each field and applicable contract on the same interpretation. Do not use arbitrary defaults, invented authority or silent omissions. If impossible preserve a minimal counterexample and propose the smallest source-consistent repair. Separate trial existence from historical qualification. Include the human-readable assignment table and proof in your response only."
+  ],
+  "Schema.Guards": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Audit the 17-family complement against the general-overlay.json rows, pinned catalogue and field register. Verify the exact four-position theorem under the stated normalization, conditional arity, role, type and capability arguments, omissions and residuals. No universal adoption of test choices."
+  ],
+  "Scope.Boundaries": [
+    "families/16 families/17 families/18 families/19 families/20",
+    "bce44f03c55f824f",
+    "Reconstruct the 163 owner discrepancies in section 5.1 across all four actual pinned tables. Check both equality profiles, all minima, locked and unrestricted conditions, and the two alternative interpretations. Verify limits of administrative equality and unqualified crossings."
+  ],
+  "Reuse.AssurancePaths": [
+    "4.1",
+    "bcd19b13f967e347",
+    "Independently reconstruct D31 joint31.tsv incidence with exact keys. Verify the 52 restricted path bijections, map count under each stated restriction, owner discrepancy and impossibility of direct exact transport into general.json. Check that no trial assignment or historical proof is overclaimed. Use only the non-formal data files."
+  ],
+  "Coverage.Routes": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Check drafts/incidence/routes.md, routes.py and routes.json independently against general.json. Verify route keys, subject alignment, conditional bounds and member closure. Distinguish structural links from C25 and C50 validity."
+  ],
+  "Coverage.RouteJournal": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Independently verify drafts/incidence/routes-view.md, routes_view.py and join_routes.py against routes.json and routes-overlay.json. Check roster, cut, exact detached join, tests, mandatory field arithmetic and limits. Preserve all objections to Coverage.Routes."
+  ],
+  "Coverage.Temporal": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Independently examine drafts/incidence/temporal.md and associated temporal_fragment.py, temporal_view.py and join_temporal.py. Check each UTC assignment and tagged interval, cut and segment, field census and scope against C15 C18 C24 C44 C50. Distinguish projected temporal eligibility from full decision validity and preserve prior open objections."
+  ],
+  "Coverage.Direct": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Independently verify drafts/incidence/direct.md and direct.py against temporal-overlay.json and the catalogue. Check the no-acceptance result for fixed empty lists, minimal edits for the isolated condition, both map bounds, and the distinction between individual and manifest verification. Check C17, C22, C38, C44, C49 and C50 scope."
+  ],
+  "Coverage.DirectView": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Independently examine drafts/incidence/direct-view.md and direct_extension.py, direct_view.py, join_direct.py against temporal-overlay.json and direct-overlay.json. Test direct paths, retained membership, noncircular view construction, the detached reference and census. Distinguish structural paths from established verification under C17 C44 C49 C50. Retain earlier open objections."
+  ],
+  "Coverage.SupportGraph": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Reconstruct the required-premise argument in drafts/incidence/support-graph.md independently from direct-overlay.json. Check support_graph.py, support-fragment.json, all endpoints, ranks, direction, count and propagation assertions under C09 C17 C22 C36 C45. Distinguish the partial all-applicable procedure from an actual complete derivation."
+  ],
+  "Arithmetic.Powers": [
+    "operatorSignatures/13 operatorSignatures/14 operatorSignatures/15",
+    "bccf6fc935dbdd45",
+    "Independently test drafts/arithmetic/powers.md and powers.py against C27 C35 C43 and the exact quantity, duration and dimension definitions. Verify the sharp lower bound, all cases, finite attainment and tick arithmetic. Identify remaining governed prerequisites. Do not extend the claim to all overloads."
+  ],
+  "Arithmetic.Selection": [
+    "operatorSignatures/13 operatorSignatures/14 operatorSignatures/15",
+    "bccf6fc935dbdd45",
+    "Check drafts/incidence/units.md against units-overlay.json, direct-overlay.json and the catalogue. Independently rederive membership minimum, visibility and commitment effects and three unit assignments with the C35/C43 two-input interpretation. Inspect unit_extension.py, units_view.py and join_units.py. Preserve all unproved governed domain and application premises."
+  ],
+  "Arithmetic.Bootstrap": [
+    "operatorSignatures/13 operatorSignatures/14 operatorSignatures/15 operatorSignatures/16",
+    "bccf6fc935dbdd45",
+    "Review drafts/arithmetic/bootstrap.md and bootstrap.py against C02 C27 C29 C30 and EvaluationFrame. Attack the finite dependency criterion, Boolean counterexample and explicitly conditional carrier model. Preserve distinction between primitive and composite, and all unresolved actual authority and binding requirements."
+  ],
+  "Arithmetic.Durations": [
+    "structures/14 structures/15",
+    "bc5763e1dc416a45",
+    "Check drafts/arithmetic/durations.md and durations.py against the actual units-overlay.json. Reconstruct the sharp endpoint and tick bounds, histogram and limits. Distinguish optional representability from mandatory catalogue fields."
+  ],
+  "Arithmetic.Transport": [
+    "R411",
+    "bc61cf7427515a46",
+    "Check drafts/arithmetic/transport.md and transport.py against C29 C30 C31 C35 C43 and R411 failure observations. Reproduce exact counts independently. Attack the non-invalid preservation induction, demanded change algorithm, strict status precedence and conditional boundaries. Distinguish profile transport from exact historical identity."
+  ],
+  "Identity.Membership": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Check the proposed repair to bce6be2385aaa14d section 5 in drafts/incidence/membership-identity.md and membership_identity.py. Reconstruct membership from both projections, verify exact descriptor references, Boolean coding, binding template and minimal width. Preserve actual domain, language and full structural qualification dependencies."
+  ],
+  "Identity.Census": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Independently check drafts/incidence/identity-census.md, identity_census.py and identity-census.csv on units-overlay.json. Verify all 95 group partitions, typed witness validity, pair counts and code-width bounds. Challenge conflations of projected, structural and logical identity. Preserve all unassigned fields and authority obligations."
+  ],
+  "Identity.Bindings": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Independently check drafts/incidence/binding-paths.md, binding_paths.py and selector-paths.json against reviewer bcb57bb6cba05a47 and its author. Test C46 typed equality, path shape, frame boundaries, procedure set cardinalities and all remaining domain assumptions."
+  ],
+  "Identity.Domains": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Check drafts/incidence/domains.md and domain_extension.py, domains_view.py, join_domains.py against J-units and selector-paths.json. Verify exact selection changes, 521 expressions, path bindings, injectivity and bootstrap caveats. Preserve unproved frame, interpretation and historical authority obligations."
+  ],
+  "Identity.EvaluationSites": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Independently check drafts/incidence/evaluation-sites.md, frame_instances.py and evaluation-sites.json against domains-overlay.json. Check C29 C30 C31 C37 C45 lexical and subject bindings, 625 sites, 728 arguments, sharp owner/field reuse counterexample and scope. Preserve all actual domain, grant, evidence and completeness dependencies."
+  ],
+  "Arithmetic.Comparison": [
+    "operatorSignatures/5 operatorSignatures/6 operatorSignatures/7 operatorSignatures/8",
+    "bc67ec186486d244",
+    "Check drafts/arithmetic/comparison.md and comparison.py independently. Challenge the proposed compatibility boundaries, structural inequality, strict status precedence, finite counts, order reflection and fixed-frame transport against the exact signatures. Preserve other domains and unproved joint qualification."
+  ],
+  "Queries.Roster": [
+    "operatorSignatures/17 operatorSignatures/18 operatorSignatures/19 operatorSignatures/20",
+    "bce876e5a60c6f48",
+    "Verify drafts/incidence/query.md, query_extension.py, query_view.py and join_query.py independently against J-domains and the exact signatures. Challenge the conditional four-domain bound, proposition identity, membership and cutoff, support distinctions and remaining prerequisites."
+  ],
+  "Queries.Signed": [
+    "operatorSignatures/20",
+    "bce876e5a60c6f48",
+    "Independently check drafts/incidence/signed.md, signed_trial.py and signed-overlay.json against the original J-query roster and C18 C31 C40 C44. Verify identity, recording instants, boundary effects, support and completeness assumptions, conditional minimality and limits of this separate interpretation."
+  ],
+  "Collection.CountBasis": [
+    "operatorSignatures/11",
+    "bc94d9e10b1aa04e",
+    "Independently examine drafts/collections/count-basis.md and count_basis.py against exact Expression invariant, C32, C46, CountUnit bindings and signature. Verify equivalence construction, bag provenance obstruction, integer sort gap and explicit separation of interpretation from adoption."
+  ],
+  "Collection.Integer": [
+    "operatorSignatures/11",
+    "bc94d9e10b1aa04e",
+    "Verify drafts/incidence/count.md, integer_extension.py, count_view.py and join_count.py independently. Recheck the old population, minimality, sequence positions and the exact integer result behavior under declared conditional carrier and count semantics."
+  ],
+  "Grants.Root": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Read operations/bc35aecda453bb46/result.md and its original Bodies.Grants author. Resolve sections 8.1 and 12.1 root and bootstrap separation only. Construct the exact distinct delegable parent in a fresh interpretation, repair both references, prove minimality and check all affected multiplicities, selected dependencies and authority chains. Do not assume an actual trusted external grant. Preserve all broader outstanding duties."
+  ],
+  "Grants.Time": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Read operations/bc35aecda453bb46/result.md and its original Bodies.Grants author. Resolve section 8.2 only. Reconstruct the exact historical dependency edges of issuance, including issuer and principal visibility, distinguish preassignment and prior visibility, prove an order exists or exhibit a minimal cycle, and construct a fresh explicit chronology with all changed positions and cuts. Parameterize the separate delegable root as G2. Preserve all broader outstanding duties."
+  ],
+  "Grants.Withdrawal": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Read operations/bc35aecda453bb46/result.md and its original Bodies.Grants author. Resolve sections 6.5 and 8.3 only. Derive the scope, action, policy, competent authority and pre-effect scheduling conditions for withdrawal in the same interpretation. Check a witness and an adversarial competing history. Separate policy completeness assumptions, independent evidence and historical authorization. Preserve all broader outstanding duties."
+  ],
+  "Population.Selector": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Check drafts/incidence/population-selector.md and population_selector.py against bc2973a9e31c5e42 section 5. Test parsing, history dependence, empty classes and criterion counterexample. Distinguish conditional input separation from actual completeness or historical evidence."
+  ],
+  "Lifecycle.Trees": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Independently review drafts/incidence/classifier-tree.md and classifier_tree.py against bcbcd07dde523748 sections 9 and 10, C39 and the registered rules. Attack elimination, signatures, contradictory inputs, counts and scope. Separate a typed expression theorem from actual qualified bindings."
+  ],
+  "Grants.CountProjection": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Independently check the enlarged projected chronology in drafts/incidence/grant-count.md, grant_count.py and grant-count.json against J-count and the three grant drafts. Test identity, selection, cut visibility, payload changes, forward identifiers and timing. Distinguish structural compatibility from competent issuance."
+  ],
+  "Grants.SchedulingCut": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Review drafts/incidence/scheduling-cut.md, scheduling_cut.py and scheduling-cut.json against bcb4a11ffb864941. Recompute visibility, ordering and commitments. Test adversarial reliance on the same withdrawal and distinguish projected chronology from trusted evidence."
+  ],
+  "Runtime.RecoveryCut": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Independently test recovery-cut.md, recovery_cut.py and recovery-cuts.json in drafts/incidence against review bcd448abfeaf5648. Reconstruct strict and inclusive boundaries, selected journal memberships, common view, reference identities, timing and decision requirements. Test the prospective-plan cycle. No execution or historical acceptance claim."
+  ],
+  "Journal.Bounds": [
+    "R317",
+    "bc59bf0a5c80494b",
+    "Check drafts/incidence/journal-bounds.md, journal_bounds.py and journal-bounds.json against bca2053a6d3ca04a and the enlarged grant, scheduling and recovery trials. Independently test carrier coverage, overflow, external interpretation and semantic commitment boundary. Distinguish Integer and Instant."
+  ]
+}

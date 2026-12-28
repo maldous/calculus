@@ -1,0 +1,205 @@
+{
+  "profile": {
+    "types": {
+      "local/TypeDefinition/Reading/1": {
+        "term": "local/Term/Reading/1",
+        "extensionPolicy": "specialised",
+        "declaringPackage": "local/Package/example/1",
+        "kind": "value",
+        "classification": "value",
+        "abstract": true,
+        "identityScheme": {
+          "mode": "structural"
+        },
+        "rigidity": "rigid",
+        "unity": "none",
+        "dependence": true,
+        "parents": []
+      },
+      "local/TypeDefinition/ValidatedReading/1": {
+        "term": "local/Term/ValidatedReading/1",
+        "extensionPolicy": "sealed",
+        "declaringPackage": "local/Package/example/1",
+        "kind": "value",
+        "classification": "value",
+        "abstract": false,
+        "identityScheme": {
+          "mode": "structural"
+        },
+        "rigidity": "rigid",
+        "unity": "none",
+        "dependence": true,
+        "parents": [
+          "local/TypeDefinition/Reading/1"
+        ]
+      }
+    },
+    "domains": {
+      "local/ValueDomain/bit/1": {
+        "name": "bit",
+        "sort": "boolean",
+        "predicate": true
+      },
+      "local/ValueDomain/bits/1": {
+        "name": "bits",
+        "sort": "list",
+        "collection": "list",
+        "elementDomain": "local/ValueDomain/bit/1",
+        "predicate": true
+      },
+      "local/ValueDomain/validated/1": {
+        "name": "validated",
+        "sort": "record",
+        "recordType": "local/TypeDefinition/ValidatedReading/1",
+        "predicate": "flag equals first sample"
+      }
+    },
+    "attributes": {
+      "local/AttributeDefinition/samples/1": {
+        "owner": "local/TypeDefinition/Reading/1",
+        "name": "samples",
+        "domain": "local/ValueDomain/bit/1",
+        "min": 1,
+        "max": {
+          "kind": "finite",
+          "maximum": 2
+        },
+        "mutability": "immutable",
+        "sensitivity": "internal",
+        "applicability": true,
+        "ordered": true,
+        "distinct": true,
+        "occurrenceDomain": "local/ValueDomain/bits/1",
+        "representation": "list"
+      },
+      "local/AttributeDefinition/singleSample/1": {
+        "owner": "local/TypeDefinition/ValidatedReading/1",
+        "name": "singleSample",
+        "domain": "local/ValueDomain/bit/1",
+        "min": 1,
+        "max": {
+          "kind": "finite",
+          "maximum": 1
+        },
+        "mutability": "immutable",
+        "sensitivity": "internal",
+        "applicability": true,
+        "ordered": true,
+        "distinct": true,
+        "occurrenceDomain": "local/ValueDomain/bits/1",
+        "representation": "list",
+        "featureOrigin": "local/AttributeDefinition/samples/1",
+        "refines": [
+          "local/AttributeDefinition/samples/1"
+        ]
+      },
+      "local/AttributeDefinition/flag/1": {
+        "owner": "local/TypeDefinition/ValidatedReading/1",
+        "name": "flag",
+        "domain": "local/ValueDomain/bit/1",
+        "min": 1,
+        "max": {
+          "kind": "finite",
+          "maximum": 1
+        },
+        "mutability": "immutable",
+        "sensitivity": "internal",
+        "applicability": true,
+        "ordered": false,
+        "distinct": true,
+        "occurrenceDomain": "local/ValueDomain/bit/1",
+        "representation": "scalar"
+      }
+    },
+    "frame": {
+      "context": "local-test",
+      "baseline": "fixed-1",
+      "validAt": 1,
+      "knownAt": 1,
+      "watermark": 1,
+      "language": "boolean-literal-1"
+    }
+  },
+  "values": [
+    {
+      "domain": "local/ValueDomain/validated/1",
+      "status": "known",
+      "payload": {
+        "type": "local/TypeDefinition/ValidatedReading/1",
+        "features": [
+          {
+            "feature": "local/AttributeDefinition/samples/1",
+            "populationStatus": "known",
+            "occurrences": [
+              {
+                "domain": "local/ValueDomain/bit/1",
+                "status": "known",
+                "payload": false
+              }
+            ]
+          },
+          {
+            "feature": "local/AttributeDefinition/flag/1",
+            "populationStatus": "known",
+            "occurrences": [
+              {
+                "domain": "local/ValueDomain/bit/1",
+                "status": "known",
+                "payload": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "domain": "local/ValueDomain/validated/1",
+      "status": "known",
+      "payload": {
+        "type": "local/TypeDefinition/ValidatedReading/1",
+        "features": [
+          {
+            "feature": "local/AttributeDefinition/samples/1",
+            "populationStatus": "known",
+            "occurrences": [
+              {
+                "domain": "local/ValueDomain/bit/1",
+                "status": "known",
+                "payload": true
+              }
+            ]
+          },
+          {
+            "feature": "local/AttributeDefinition/flag/1",
+            "populationStatus": "known",
+            "occurrences": [
+              {
+                "domain": "local/ValueDomain/bit/1",
+                "status": "known",
+                "payload": true
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "controls": {
+    "cycle": "type or domain",
+    "abstract": "type or domain",
+    "unknown": "applicability",
+    "scalar substitution": "representation",
+    "wrong domain": "representation",
+    "empty bounds": "bounds",
+    "wrong origin": "ancestry",
+    "lost ordering": "flags",
+    "missing population": "population",
+    "unknown child": "typed payload",
+    "duplicate root": "root coverage",
+    "integer alias": "typed payload",
+    "cross mismatch": "joint predicate",
+    "repetition": "distinctness",
+    "narrowed bound": "bounds",
+    "zero": "bounds"
+  }
+}

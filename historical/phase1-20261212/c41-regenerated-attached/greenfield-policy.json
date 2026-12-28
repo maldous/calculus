@@ -1,0 +1,15 @@
+{
+  "scope": "Greenfield one-journal Instance attribute occurrence qualification only. Fixed independently before candidate generation; not a historical or externally authenticated selection.",
+  "commit": "c40ce8c99cc0a26760b797936cb96607db685fd6",
+  "catalogueBlob": "5536de6da12f7cb0d86d8ce1dbf2e33ea11dd3e0",
+  "owner": {"sort":"Instance","index":0,"namespace":0,"logicalId":96,"revisionId":97},
+  "feature": {"sort":"FeatureValue","index":3,"rootIndex":3,"typeIndex":0,"representation":"bag","expectedValues":[0,0,1],"elementDomainIndex":1,"occurrenceDomainIndex":18,"typedPath":[1]},
+  "records": {"envelopeIndex":0,"memberIndex":0,"revisionDescriptorIndex":0,"schemaIndex":0,"namespaceIndex":0,"packageIndex":0,"baselineIndex":0,"contextIndex":0,"scopeIndex":0,"viewIndex":0,"frameIndex":0,"expressionIndex":0},
+  "journal": {"id":0,"watermark":2,"knownAt":2,"validAt":2,
+    "instantMeaning":{"w_S_Instant_0":2,"w_S_Instant_1":1,"w_S_Instant_2":0,"w_S_Instant_3":10},
+    "ownerEnvelopes":[{"envelope":"w_S_Envelope_0","revision":"w_S_Revision_0","sequence":1,"recordedAt":1,"effective":[0,10]}],
+    "selectedOwnersOnly":true
+  },
+  "staticDeclarationAdmission": {"source":"pinned selected greenfield catalogue/type fixture outside data-journal owner population", "journal":0,"sequence":1,"recordedAt":1,"effective":[0,10]},
+  "digestCarrierIndices":{"overlay":1,"ownerPayload":2,"baselineSelection":3}
+}

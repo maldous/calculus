@@ -1,0 +1,5 @@
+Z3 4.8.12.0
+IN variant/greenfield-slice-definitions.smt2 a582c30b2898b28c9bd9e22b35538d498b7a62705df0115954206015f8bdcb3d
+OUT sat TIME 0.008
+IN variant/greenfield-slice-counterexample.smt2 ef50aabd5e64bbd9c0f44b7dd35806b415b77faf4e727a9af91cfc301fe3c46f
+OUT unsat TIME 0.008

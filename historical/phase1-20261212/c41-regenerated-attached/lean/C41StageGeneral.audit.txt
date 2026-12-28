@@ -1,0 +1,8 @@
+'UIF.C41Staged.soleRespectsPermutation' depends on axioms: [propext]
+'UIF.C41Staged.soleMap' depends on axioms: [propext]
+'UIF.C41Staged.insertCellRetainsAllRows' depends on axioms: [propext]
+'UIF.C41Staged.orderCellsRetainsAllRows' depends on axioms: [propext]
+'UIF.C41Staged.stageOrdinalIsUniqueRawRow' depends on axioms: [propext, Quot.sound]
+'UIF.C41Staged.stageRowScopeOnlyChecksIndexShape' depends on axioms: [propext, Quot.sound]
+'UIF.C41Staged.stagedReadScopeOnly' depends on axioms: [propext, Quot.sound]
+'UIF.C41Staged.stageKnownIsPinnedRawObservation' depends on axioms: [propext, Classical.choice, Quot.sound]

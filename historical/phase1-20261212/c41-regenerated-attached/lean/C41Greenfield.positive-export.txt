@@ -1,0 +1,27 @@
+Lean default kernel rejects the solution: while replaying declaration 'UIF.C41Staged.Greenfield.Fixture.exactGreenfieldOwnerReadbackQualifies':
+(kernel) application type mismatch
+  id (Eq.refl Bool.true)
+argument has type
+  Eq Bool.true Bool.true
+but function has type
+  Eq
+      (Decidable.decide
+        (Eq
+          (UIF.C41Staged.Greenfield.qualification UIF.C41Staged.Greenfield.Fixture.greenGraph
+            UIF.C41Staged.Greenfield.Fixture.profile)
+          (Option.some
+            (Prod.mk UIF.C41Staged.Greenfield.Fixture.expectedOwner
+              (Prod.mk UIF.C41Staged.Greenfield.Fixture.expectedDomain
+                UIF.C41Staged.Greenfield.Fixture.expectedPayload)))))
+      Bool.true →
+    Eq
+      (Decidable.decide
+        (Eq
+          (UIF.C41Staged.Greenfield.qualification UIF.C41Staged.Greenfield.Fixture.greenGraph
+            UIF.C41Staged.Greenfield.Fixture.profile)
+          (Option.some
+            (Prod.mk UIF.C41Staged.Greenfield.Fixture.expectedOwner
+              (Prod.mk UIF.C41Staged.Greenfield.Fixture.expectedDomain
+                UIF.C41Staged.Greenfield.Fixture.expectedPayload)))))
+      Bool.true
+export_status=1

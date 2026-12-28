@@ -1,0 +1,34 @@
+# ControlCoverage in a joint population
+
+Local supporting result Coverage.Instances for R317. The historical [A05 review](a05-original.json) comes from maldous/uif revision 21fd6de9467c75175910588e26101cc3ee13f55c, docs/semantic-authority/01-semantics/qualification/a05-ontological-review.json. It explicitly concerns an earlier 96-family catalogue. Comparing family names against the RC4.2 input pinned in sources.json leaves exactly ControlCoverage without a historical family profile. Equality of a name does not establish equivalence of the other 96 definitions.
+
+## Proposed identity and dependence interpretation
+
+A ControlCoverage record is an owned, derived determination entry. It is neither the control definition nor the controlled subject. Its record identity is the scoped identity of C34 with its own edition. Its occupancy of a required slot is keyed by the exact owning CoverageAttestation revision and the six-field AssuranceSubjectKey under C37 and C45. Distinguish the record identity from the slot. Two different records claiming the same slot in one effective population constitute duplication. Neither multiplication of records nor changing their names creates additional independent requirements.
+
+The entry depends on its owning attestation and the evaluated control instance. A complete pass additionally depends on the mapped passing claim and qualified control-specific implication under C22. Exclusion depends on the corresponding qualified decision with an exact matching subject key. Incompleteness does not eliminate the slot. The derived disposition cannot be reassigned by an assertion on the record. This profile characterises the record's structural dependence and its role, without asserting that the underlying business participant is rigid or deriving metaphysical identity from representational syntax.
+
+## Population theorem
+
+Fix one admissible counting slice and a finite set A of exact attestation revisions. For each a in A let K(a) be its independently determined finite set of expected control instance keys. A key comprises the exact control revision, evaluated subject, partition, candidate, context and segment. The candidate and context agree with those of the owner and the remaining components satisfy the selected profile. This statement assumes each key denotes an eligible instance and every referenced endpoint is available. The sets K(a) need not be disjoint. Let E be all active control coverage entries in scope, including entries whose assessment is missing or whose control is excluded. The following equivalence concerns exact slot coverage only.
+
+1. Every entry has one owner in A and exactly one matching expected key of that owner, its control is the normative member of the key, and every expected slot has exactly one entry.
+2. The map taking an entry to (owner, key) is a bijection from E onto the disjoint union of the K(a), and the direct control reference agrees with the key's normative member for every entry.
+
+In (2) the map is required to be well-defined on every entry, including uniqueness of the owner and key components. Under (1) the map is defined, uniqueness of the entry in a slot gives injectivity and existence gives surjectivity. Conversely the codomain enforces membership, surjectivity gives coverage and injectivity excludes duplicates. The direct control condition is carried in both directions because a correct subject key cannot repair an incorrect explicit reference.
+
+In particular the **exact count** is the sum over a of |K(a)|. It is attained for the projected slot problem by introducing one fresh entry identity for each ordered pair, assigning the indicated owner, key and control, with ownership edges from entries to attestations in the child-to-parent convention. No other ownership field is declared on this family. No cycle using one of these edges can occur in this restricted graph, which has no edge from an attestation back to an entry in the ownership direction. Adding slots to a wider graph still requires its ownership union to be checked. The construction does not select dispositions, manufacture evidence or imply that applicable controls qualify.
+
+For extension of the positive-family incidence projection, a zero sum is incompatible with a positive active ControlCoverage seed. A positive sum N requires **exactly** N entries in this slice, not merely a lower bound. The fixed degree policies alone cannot impose this. If a fixed population already contains more entries than N, no assignment of their ownership and keys can satisfy the bijection without changing that population. If A is empty the disjoint union is empty, so exact coverage forces E empty. For an attestation with no controls the corresponding fibre is empty, regardless of other owners. This does not waive a nonempty applicable claim requirement.
+
+## Loss from grouping by control
+
+Write d(a) for the number of distinct control definitions appearing as normative revisions in K(a). The number of additional slots beyond definition-level counting is
+
+    Σ over a and represented controls c of (number of instances of c at a − 1).
+
+This follows by partitioning each K(a) by its normative member. All summands are nonnegative. Consequently equality of the two counts requires and suffices for each represented definition to have exactly one instance at each relevant owner. Even then the definition list need not determine the missing subject coordinates. A profile selecting subject x alone and one selecting y alone can have identical definition lists. Exact recovery from a definition list and given background requires every allowed instance-set assignment inducing that list to agree on the full sets. This is necessary by substitution and sufficient by taking the unique assignment on the image.
+
+Take two attestation revisions a and b with the same candidate and context, and one control c. Use keys kx and ky differing only in their exact evaluated subject. Put K(a)={kx,ky} and K(b)={kx}. There are three slots, two owner-definition pairs and only one control revision. Slot (a,kx) may have qualifying evidence where (a,ky) has no assessment. A qualified exclusion at (a,ky) cannot apply to (a,kx). An assessment for a does not establish any separate authority requirement for b. Duplicating (a,kx) instead of recording (a,ky) preserves total count, owner counts and definition lists. It fails both injectivity and surjectivity. Swapping the owner of (a,ky) to b creates an unexpected slot. Substituting a different direct control without changing the key can preserve the bijection and still fail (1).
+
+This construction addresses the historical O07 coverage concern at the slot level. C17, C22, C37 and C45 still require trusted complete populations, applicability, coverage of mapped obligations, exact warrants and evidence. No business mapping, full A05 or R317 acceptance follows.

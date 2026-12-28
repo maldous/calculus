@@ -1,0 +1,133 @@
+Mon Dec 14 23:13:22 UTC 2026
+10600c06d36a3c880b7fa8787830eed1504ef5b2450d83a6611aebd267de0d7f  ../work31/UIF-D31-Projection.zip
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Z3 version 4.13.3 - 64 bit
+Python 3.12.3
+bash replay.sh
+D26 finite joins: 52 claims, 52 criteria, 52 controls, 104 warrants, 104 subject tokens, 156 coverage rows
+Cross-parent swaps rejected: 10/10
+D31 reproduced the complete row delta, 23 schema and envelope rows, 9 SAT and 21 UNSAT.
+D30 reproduced 52 payloads, 520 cells, 577 controls, 11 SAT and 8 UNSAT.
+D29 separate fixture: 6150 cells, 52/52 criterion links retained, 52 assessedAt changes 13 to 12, two added links (prior and coverage). Decision and coverage time 12. No other incidence changes.
+D29 SMT reproduced 150 SAT and 102 UNSAT, 52 timing and 104 subject cases in scope.
+D29 alternative cut 12/15. Matched 3 grants, 52 assessments, 52 applicability decisions, 104 warrants, 229 intervals, 118 instants and 3 opaque view tokens. Actor 7 and reviewer 8 distinct. Rejected 66 mutations.
+Activity and collection 10, applicability 11, assessment 12. No issuance or external trust inferred.
+D26 finite joins: 52 claims, 52 criteria, 52 controls, 104 warrants, 104 subject tokens, 156 coverage rows
+Cross-parent swaps rejected: 10/10
+D28 Z3 answers matched, 17 SAT and 3 UNSAT. Four link combinations and eight mutations checked.
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Z3 version 4.13.3 - 64 bit
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Z3 version 4.13.3 - 64 bit
+C41 definitions SAT, counterexample UNSAT
+D24 source and register checks passed
+Lean default kernel accepts the solution
+101 new named roots SHA-256 a1b3de7f4c76044bd48627d9c98cf9d7964d6a8653085bd413a82e595849b639
+Lean default kernel accepts the solution
+237 new named roots SHA-256 e8931c69441f3abc93022403c67c28cd9862bc6e8af8d1e24fe89497188134d1
+Lean default kernel accepts the solution
+262 new named roots SHA-256 288173acc24c5e259c4ed5c2caf9f93cb597a6a8e7384f1f8fe96cec9c539574
+Pinned D25 inputs only. 52/52 approved texts and falsifiers matched, 52/52 open source warrants, 0/52 issued demand-criterion-proof mappings. SEM-003 falsifier and SEM-005 claim supersede the earlier disposition. P0-DISC-001 is separate.
+52 source comparisons and direct incidence checks reproduced
+35 signature bindings, 70 selector mismatches and 35 duplicate checks UNSAT, 70 live SAT
+Selection controls: 163 Lean Exclusion.covers executions, 163 SAT inputs, 163 UNSAT discrepancies, 2 accepted orders, 156 omissions and 5 other rejections
+All three Lean outputs and both solver files reproduced byte for byte
+Matched controls accepted by both gates: 52/52
+Control-only substitutions rejected by both gates: 2652/2652
+519 solver results reproduced {'sat': 239, 'unsat': 280}
+D25 scoped replay passed
+Lean default kernel accepts the solution
+40 new named roots SHA-256 0b18a1020f48c5d198497a54e4863afaab44f3198568b4ebe10bf9d23f4635ed
+6 ValueStatus rows, 6 mismatches and 6 duplicate selections UNSAT, 6 live SAT
+52 native, 52 scoped and 52 same-parent specializations typechecked. Falsifier hashes differ only for SEM-003.
+52 applicability requests agree with exact fixture parents and target baseline
+Empty applicability pool rejected with 2 proposed routes and 52 timing entries
+42 additional solver results {'sat': 19, 'unsat': 23}
+Companion checks passed
+Lean default kernel accepts the solution
+66 new named roots SHA-256 2e330b5be0809500c57e6af14020eb17ba82d13b9baa1a91284342999191a1b6
+C50 finite supersession: 19/19 Lean/Z3 matches, 6 accepted, 13 rejected, 38 polarity checks.
+C50 applicability replay passed
+Lean default kernel accepts the solution
+54 new named roots SHA-256 bea84f45a7f4d0d4ab63f44f245d557d2ed3b4ef45d9a9e88d40d9fc689eaec8
+joined	true
+reverse	true
+wrong-subject	false
+wrong-binding	false
+wrong-content	false
+prior-baseline	false
+different-criterion	false
+unknown	false
+future-assessment	false
+missing-applicability	false
+D26 finite joins: 52 claims, 52 criteria, 52 controls, 104 warrants, 104 subject tokens, 156 coverage rows
+Cross-parent swaps rejected: 10/10
+World26 synthetic cut 12/15. Matched 3 grants, 52 assessments, 52 applicability decisions, 104 warrants, 229 intervals, 118 instants and 3 opaque view tokens. Actor 7 and reviewer 8 distinct. Rejected 66 mutations.
+Activity and collection 10, applicability 11, assessment 13. No issuance or external trust inferred.
+Z3 structural witness SAT, six mutations UNSAT, six relaxed controls SAT
+65 exact links in all 12 typed selectors, 4 same-source companion links, all equal to emitted rows
+D26 scoped replay matched
+Lean default kernel accepts the solution
+162 new named roots SHA-256 8f7bd40f3a80e8df52ac4161cc746d118310ce7dad95420642888ad9cd1b2b28
+D27 /structures/48: 104 distinct keys, 312 uses, 52 requirements, 52 controls, 1 evaluated instance
+Rejected 7/7 mutations: unbound, prior, subject alias, normative alias, segment, evidence revision, typed projection
+D27 Z3 answers matched, 3 SAT and 11 UNSAT
+13 changed receipt encodings differ from pinned recomputation
+162 named theorems, 104 exact subject records matched, graph SHA-256 8f7bd40f3a80e8df52ac4161cc746d118310ce7dad95420642888ad9cd1b2b28
+D27 scoped replay matched
+Lean default kernel accepts the solution
+45 new named roots SHA-256 55b13cc1eb64fbb87daf5cfaf6062486f2f4c6ec479273f6f41fad808fb38ed1
+45 D28 theorem declarations, graph SHA-256 55b13cc1eb64fbb87daf5cfaf6062486f2f4c6ec479273f6f41fad808fb38ed1
+D28 scoped replay matched
+Lean default kernel accepts the solution
+78 new named roots SHA-256 ac9ed3447bd82b65ada041bf4bf0a50e12aaa690a30c6b391dcbc73a56ca74f6
+78 D29 theorem declarations, graph SHA-256 ac9ed3447bd82b65ada041bf4bf0a50e12aaa690a30c6b391dcbc73a56ca74f6
+population	cells	product26	timed29	combined29
+frozen	6148	true	false	false
+fresh	6150	true	true	true
+reverse	6150	true	true	true
+same-links-late	6150	true	false	false
+D29 scoped replay matched
+Lean default kernel accepts the solution
+62 new named roots SHA-256 373db88af57947d64ea03d7aacdd94c36a9b3d9c39be934254e293117f421169
+62 D30 theorem declarations, graph SHA-256 373db88af57947d64ea03d7aacdd94c36a9b3d9c39be934254e293117f421169
+case	rows	manifest	time	links	bound	combined
+fresh	6150	52	true	true	true	true
+reverse	6150	52	true	true	true	true
+frozen	6148	52	false	false	false	false
+late	6150	52	false	true	false	false
+early	6150	52	true	true	false	false
+no-links	6148	52	true	false	false	false
+no-prior	6149	52	true	false	false	false
+no-coverage	6149	52	true	false	false	false
+old-body-same-stamp	6150	52	true	true	false	false
+omission	6150	51	true	true	false	false
+duplicate	6150	53	true	true	false	false
+swapped-cell-order-in-manifest	6150	52	true	true	false	false
+D29-early	true
+D29-no-prior	true
+D29-no-coverage	true
+D30 scoped replay matched
+Lean default kernel accepts the solution
+72 new named roots SHA-256 c22a58cd2c21414d60cb8c4fc2341157d8a090ba51692f83623febee71e72f95
+72 D31 theorem declarations, graph SHA-256 c22a58cd2c21414d60cb8c4fc2341157d8a090ba51692f83623febee71e72f95
+case	keys	cells	triples	profile	core	full
+split	878	6163	52	true	true	true
+reversed	878	6163	52	true	true	true
+frozen	876	6150	52	false	false	false
+missing-kind	878	6162	52	false	false	false
+duplicate-kind	878	6164	52	false	false	false
+conflicting-kind	878	6163	52	false	false	false
+classified-general	878	6164	52	false	false	false
+shared-type	878	6163	52	false	false	false
+same-type-code	878	6163	52	false	false	false
+wrong-namespace	878	6163	52	true	false	false
+checksum-collision	878	6163	52	true	false	false
+missing-triple	878	6163	51	true	false	false
+duplicate-triple	878	6163	53	true	false	false
+structural-missing-kind	true
+structural-shared-type	true
+structural-same-type-code	true
+D31 scoped replay matched
+Replay status 0
+Mon Dec 14 23:28:19 UTC 2026

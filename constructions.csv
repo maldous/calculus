@@ -1,0 +1,60 @@
+ID,Sort,Representative depth,Chosen child sorts,Family reference dependencies via selected fields,Construction and additional premises
+structures/1,Identifier,1,,,Scoped nonempty name i with distinct revision r. Supply fresh names where inequality is required.
+structures/2,Text,1,,,Empty scalar string under exact equality. Use a nonempty string for a required edition.
+structures/3,Boolean,1,,,"False and true, with separate tags."
+structures/4,Integer,1,,,Zero in a chosen range containing zero. For arbitrary nonempty bounds choose the lower endpoint.
+structures/5,Decimal,1,,,Zero at positive precision. Identify signed zero.
+structures/6,Instant,1,,,Zero ticks at the pinned epoch on the chosen scale.
+structures/7,URI,1,,,A declared locator such as https://example.org/ with explicit purpose. No grant follows.
+structures/8,RecordKind,1,,,Namespace in the pinned register of families.
+structures/9,IntervalEnd,1,kind=EndpointKind,,Unbounded tag without instant.
+structures/10,Interval,2,start=Instant; end=IntervalEnd,,Epoch start and explicit unbounded end.
+structures/11,Digest,2,algorithm=Identifier; bytes=OctetSequence,,Use the declared algorithm and its actual output on fixed bytes. No claim of authenticity.
+structures/12,Bound,1,kind=BoundKind,,Unbounded tag without maximum.
+structures/13,TypedReference,2,mode=ReferenceMode; kind=RecordKind; logicalId=Identifier; revisionId=Identifier; namespace=Identifier,,"Exact revision branch with namespace, kind, logical and revision IDs. Supply a resolvable target."
+structures/14,Quantity,2,amount=Decimal; unit=Unit; kind=QuantityKind,Unit,Zero difference in a qualified elapsed-time unit.
+structures/15,Duration,3,quantity=Quantity,Unit,The zero time difference above.
+structures/16,LogicalSupport,2,positive=Boolean; negative=Boolean,,"False and false, denoting unknown support."
+structures/17,EnumMember,2,code=Identifier; meaning=Text,,One distinct code and its normative text in a declaration.
+structures/18,MapEntry,3,key=Value; value=Value,ValueDomain,Known Boolean key and Boolean value in compatible domains. Require distinct keys across entries.
+structures/19,RecordPayload,4,type=TypeDefinition; features=FeatureValue,"AttributeDefinition, TypeDefinition, ValueDomain",Concrete structural value type with one mandatory Boolean feature and no further obligations.
+structures/20,Value,2,domain=ValueDomain; status=ValueStatus; payload=Boolean,ValueDomain,Known Boolean false under a Boolean domain.
+structures/21,ValueSequence,1,kind=CollectionKind,,Empty list in a list domain allowing zero length.
+structures/22,ValueMap,1,,,Empty map in a domain permitting zero entries.
+structures/23,FeatureValue,3,feature=AttributeDefinition; populationStatus=ValueStatus; occurrences=Value,"AttributeDefinition, ValueDomain","One known Boolean occurrence with applicable scalar bounds [1,1]."
+structures/24,VariableBinding,2,name=Identifier; domain=ValueDomain,ValueDomain,Fresh lexical binder and matching Boolean domain.
+structures/25,Expression,4,kind=ExpressionNodeKind; resultDomain=ValueDomain; literal=Value; language=LanguageProfile,ValueDomain,Closed Boolean literal in a qualified language. No extra variant fields.
+structures/26,PropositionPattern,1,predicate=Predicate; polarity=Polarity,Predicate,Nullary predicate without qualifiers if permitted. Otherwise supply a finite typed argument per position.
+structures/27,LanguageProfile,3,id=Identifier; edition=Identifier; contractDigest=Digest,,Named immutable language edition and matching artifact fingerprint.
+structures/28,EffectClause,5,id=Identifier; kind=EffectKind; target=TypedReference; action=Action; outcome=Expression; reconciliation=CriterionSpecification,"Action, CriterionSpecification, ValueDomain","One authorised target, declared action, closed true outcome and matching criterion. No predecessors."
+structures/29,EffectSpecification,6,clauses=EffectClause,"Action, CriterionSpecification, ValueDomain","Singleton clause, so no dependency cycle."
+structures/30,WriteIntent,3,kind=WriteKind; logicalId=Identifier; proposed=Revision; valid=Interval; subject=ScopedIdentity; partition=Scope,"Revision, Scope",Create for a fresh scoped ID with matching proposed revision and partition. No expected revision.
+structures/31,IdentityScheme,1,mode=IdentityMode,,Identity-neutral abstract interface with mode none and no key.
+structures/32,LifecycleSubjectKey,3,template=LifecycleDimensionTemplate; anchor=TypedReference,LifecycleDimensionTemplate,"Template admitting a single exact anchor with no qualifiers, such as a qualification key."
+structures/33,LifecycleQualifier,2,name=Identifier; value=Identifier,,One named identifier matching the declared qualifier domain.
+structures/34,LifecycleQualifierDomain,2,name=Identifier; domain=ValueDomain,ValueDomain,One unique name and compatible declared domain.
+structures/35,LifecycleKeyContract,2,anchorKinds=RecordKind,,One permitted anchor kind in a qualifier-free template.
+structures/36,WarrantProofBinding,6,method=WarrantKind; theory=Artifact; theoryDigest=Digest; premises=Expression; premisesDigest=Digest; conclusion=Expression; conclusionDigest=Digest; scope=Text; tool=Identifier; toolEdition=Identifier; resultArtifact=Artifact; resultDigest=Digest; result=ProofResult; nonVacuous=Boolean; proofScope=ProofScope; premiseResult=ProofResult; counterexampleResult=ProofResult,"Artifact, ValueDomain","Supply a verifiable scoped proof with exact artifact, premises, conclusion, verifier and method. A tuple alone does not establish proof."
+structures/37,InterpretationProfile,4,textEquality=TextEquality; unicodeEdition=Text; integerMin=Integer; integerMax=Integer; decimalPrecision=Integer; rounding=RoundingMode; timePrecision=Rational; timeScale=Identifier; digestAlgorithm=Identifier; language=LanguageProfile; meta=MetaInterpretation,,Copy all shared meta settings exactly and supply a matching language profile.
+structures/38,BootstrapSeed,5,author=Identifier; namespace=Identifier; scope=Identifier; interpretation=InterpretationProfile; packages=Package; trustAnchor=Artifact; profile=AdmissionProfile; populationManifest=Digest; candidate=Baseline; selectionDigest=Digest; grant=Authority; actions=Action; valid=Interval,"Action, AdmissionProfile, Artifact, Authority, Baseline, Package","Independent initial package and trust anchor, bounded actions, pinned candidate, nondelegable grant. No self-issuance."
+structures/39,OctetSequence,1,,,Empty byte string. Use exact required length for constrained consumers.
+structures/40,ParameterBinding,3,name=Identifier; value=Value,ValueDomain,Unique parameter name and known Boolean matching its declaration.
+structures/41,EvaluationFrame,4,language=LanguageProfile; baseline=Baseline; context=Context; validAt=Instant; recordedThrough=Instant; parameters=ParameterBinding; view=TemporalView,"Baseline, Context, ValueDomain","Bind all declared root parameters exactly, including selection inputs for disclosure. Supply matching independent baseline, context, cuts and complete temporal view."
+structures/42,VariableRange,5,binder=VariableBinding; source=Expression,ValueDomain,Closed finite Boolean list literal with Boolean binder. Supply completeness evidence where required.
+structures/43,QualifierPattern,5,feature=AttributeDefinition; terms=Expression,"AttributeDefinition, ValueDomain",One Boolean term for an applicable qualifier of multiplicity one.
+structures/44,PropositionKey,3,predicate=Predicate; arguments=Value,"Predicate, ValueDomain",Unary Boolean predicate without qualifiers and one known argument.
+structures/45,ScopedIdentity,2,namespace=Identifier; kind=RecordKind; logicalId=Identifier,,"Namespace, canonical family kind and logical ID."
+structures/46,TemporalView,3,validAt=Instant; knownAt=Instant; overlayDigest=Digest; journal=Identifier; recordedSequence=Integer,,"Pinned cuts, complete overlay and actual digest for a fixed visible population."
+structures/47,Rational,2,numerator=Integer; denominator=Integer,,"Meta pair (1,1) reduced, denominator positive."
+structures/48,MetaInterpretation,3,epoch=Identifier; timeQuantumSeconds=Rational; integerLower=Integer; integerUpper=Integer; decimalDigits=Integer; rounding=RoundingMode; unicodeEdition=Text; digestAlgorithm=Identifier; timeScale=Identifier,,"External epoch and scale, quantum one second, integer range [0,10], positive decimal digits, declared rounding, Unicode and algorithm."
+structures/49,AssuranceSubjectKey,3,normative=Requirement; subject=TypedReference; partition=Scope; candidate=Baseline; context=Context; segment=Interval,"Baseline, Context, Requirement, Scope","One requirement and exact evaluated subject with matching scope, baseline, context and interval."
+structures/50,JustificationEdge,3,conclusion=TypedReference; premise=TypedReference; purpose=JustificationPurpose,,Two distinct resolvable endpoints with a genuine derivation purpose in an acyclic graph.
+structures/51,ReferenceOccurrence,3,owner=ScopedIdentity; ownerRevision=Identifier; path=ReferencePathSegment; target=TypedReference; role=Identifier,,An actual reference field in a pinned revision with matching one-segment field path.
+structures/52,ProofScope,5,theoryDigest=Digest; domain=Text; coverage=Expression,ValueDomain,Qualified general scope with closed predicate and no finite bound. Bind its actual model.
+structures/53,RuleDependency,2,predicate=Predicate; negative=Boolean; kind=RuleDependencyKind,Predicate,A monotone predicate read with absence flag false in a rule having exactly that dependency.
+structures/54,LifecycleInput,3,name=Identifier; support=LogicalSupport,,A required input name and unknown support for missing data.
+structures/55,ReplayResult,3,receipt=Receipt; inputDigest=Digest,Receipt,Existing receipt and matching original fingerprint. Preserve the original outcome.
+structures/56,DimensionPower,2,base=Identifier; exponent=Integer,,One base name and nonzero exponent one.
+structures/57,DimensionVector,1,,,Empty vector for dimensionless quantity.
+structures/58,ReferencePathSegment,2,kind=PathSegmentKind; name=Identifier,,Field selector with the exact field name.
+structures/59,DisclosureFrame,5,observer=Principal; action=Action; sourceScope=Scope; destinationScope=Scope; evaluation=EvaluationFrame; subject=TypedReference; facet=DisclosureFacet,"Action, Baseline, Context, Principal, Scope, ValueDomain","Independently pinned principal, action, scopes, frame, target and facet. Choose existence at the root."

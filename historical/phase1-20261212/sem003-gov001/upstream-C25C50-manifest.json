@@ -1,0 +1,46 @@
+{
+  "SHA256": {
+    "Phase1SEM003CurrentEvidence.lean": "4aebe6b8ac81bdb7ac6111f784a68234749a15f7105e53e38bbfc676b69c2f03",
+    "Phase1SEM003CurrentEvidenceAudit.lean": "708440f594272747bb2300e9c2fe4c33e8807801f789f8945bbb6c64394e80ee",
+    "Phase1SEM003CurrentEvidenceAxioms.log": "2edbd60155cd3f0c1a9cad7d86967bd0f11b2d5b531d240c734776cad79edbaf",
+    "Phase1SEM003CurrentEvidenceDirectReplay.log": "2478ac2b612d3d7b97ee1645d92e07342068454962d15dbc5e27d8c978a9695d",
+    "Phase1SEM003CurrentEvidenceFreshReplay.log": "e166e718b2de88341a064952fc0ddbc32e3669809bb314a343ce1c23c7114932",
+    "Phase1SEM003CurrentEvidenceMatrix.lean": "18c199b97ce82f39d39e20c4445f33dbe5b4217a192e268df84728b4ed36a30c",
+    "Phase1SEM003CurrentEvidenceMatrix.log": "d452448ac93300622f37962072e4936d9c2aa8747a2d045b69a261442cf30962",
+    "Phase1SEM003CurrentEvidenceWitnesses.lean": "9dd6506adcfc2d2df3a7bb333f6c4124be6fe313ec04c263c6f1fd5019989465",
+    "README.md": "5870c8976606e8b891f40a15aed08eec7d6e836c2b055497f6e36958d61dc1af",
+    "audit.py": "74af6140692511f9e77181e614d50c158c50acc41b833a847f80656da5d198d7",
+    "make_manifest.py": "9495c0095fe6198f78815ddc873ad4bced90137ebe3983fa2a3222732f65e259",
+    "prepare.py": "1fbdc2fdd1a3beced4024fda3b8eae64115677081dd91cca741e1855d5656d09",
+    "published-build-order.txt": "dfcb2d4b07d7a3ba2f6b59e31a6b1a4000d5d392dcc0e7f595260019e1dfbbe2",
+    "published-source-pins.json": "a04c247b5b1326394d092a576d9cb4c4017af69b1824890871df489e2f3dee1f"
+  },
+  "allowedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "base": "37d94f81ea9bda17f3ef81fc20d1107b5f42197c",
+  "catalogueBlob": "5536de6da12f7cb0d86d8ce1dbf2e33ea11dd3e0",
+  "catalogueSha256": "3c8144460b1c25ca09c83be0b297163541d54be4bb0c718f51184ea3ce70a41c",
+  "directKernelReplay": "pass",
+  "freshKernelReplay": "pass",
+  "leanCommit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "leanVersion": "4.36.0",
+  "limitations": "Prospective, independently decoded and scoped input. No issuance, raw decoder/authentication, full SEM-003 or acceptance.",
+  "observedExecutableMatrix": {
+    "asExpected": 13,
+    "cases": 13
+  },
+  "pinnedPublishedSourceCount": 40,
+  "schema": "uif-phase1-sem003-c25-c50-typed-current-v1",
+  "strictCheckedStatements": 18,
+  "theorems": {
+    "actualCurrentVerifier": "UIF.Phase1SEM003CurrentEvidence.joinedCurrentVerifierIsOfThatVeryObservation",
+    "boundCriterionReadback": "UIF.Phase1SEM003CurrentEvidence.sameScopeReadbackIncludesTheActualBoundPredicate",
+    "coRepinRejects": "UIF.Phase1SEM003CurrentEvidenceWitnesses.sameIdAndVerifierOctetRepinNotAProofOfActualCriterion",
+    "jointArgument": "UIF.Phase1SEM003CurrentEvidence.qualifyingJointArgumentIsMathAndCurrent",
+    "nonvacuity": "UIF.Phase1SEM003CurrentEvidenceWitnesses.sameScopeNonvacuityWithCurrentC50",
+    "staleVerificationSeparation": "UIF.Phase1SEM003CurrentEvidenceWitnesses.expiredVerificationDoesNotRefuteSEM003"
+  }
+}

@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.sqlite-wal
+*.sqlite-shm
+.venv/
+.lean/
+.lake/
+.env
